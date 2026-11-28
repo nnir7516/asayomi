@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+<rect width="400" height="240" fill="#ffffff" />
+<text x="16" y="28" font-size="18" font-weight="bold" fill="#1f2937">乾き限界長さ（片側から給液）</text>
+<text x="16" y="66" font-size="16" fill="#374151">液体窒素（77 K）</text>
+<rect x="16" y="76" width="36" height="24" fill="#2563eb" />
+<text x="60" y="94" font-size="16" fill="#1d4ed8" font-weight="bold">約2.7 mm</text>
+<text x="16" y="131" font-size="16" fill="#374151">水（373 K）</text>
+<rect x="16" y="141" width="240" height="24" fill="#9ca3af" />
+<text x="264" y="159" font-size="16" fill="#111827">約18.1 mm</text>
+<text x="16" y="200" font-size="16" fill="#6b7280">同じピラー形状・20 W/cm²の計算値</text>
+<text x="16" y="224" font-size="16" fill="#6b7280">比は約0.15（簡易式では0.16）</text>
+</svg>

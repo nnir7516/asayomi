@@ -1,7 +1,36 @@
 {
  "version": 1,
- "updated": "2026-11-29T07:18:23+09:00",
+ "updated": "2026-11-29T07:22:09+09:00",
  "issues": [
+  {
+   "id": "2026-11-29-thermal",
+   "date": "2026-11-29",
+   "series": "thermal",
+   "title": "極低温チップを液体窒素の毛細管蒸発で冷やす：温度上昇2.7 K、ただし乾かずに冷やせるのは約2.7 mm",
+   "lead": [
+    "シリコンの微小な柱のすき間に液体窒素を毛細管で引き込み、薄い液膜から蒸発させて77 Kのチップを冷やす方式を数値解析した研究（2026年、査読前）。",
+    "20 W/cm²での温度上昇は約2.7 Kで、In箔を挟む伝導冷却（約12 K）や平滑面の液浸（CHFに近い）より有利。",
+    "一方、片側給液で乾かずに冷やせる長さは約2.7 mm（水なら約18.1 mm）で、面積を広げるには多点給液などの工夫が要る。"
+   ],
+   "items": [
+    {
+     "id": "20261129-thermal-01",
+     "category": "液冷・コールドプレート",
+     "title": "液体窒素マイクロピラーウィックによる極低温エレクトロニクスの冷却 ― 熱性能と毛細管による乾き限界の数値解析",
+     "url": "https://arxiv.org/abs/2609.21639",
+     "keywords": [
+      "二相冷却",
+      "マイクロピラー",
+      "薄膜蒸発",
+      "ドライアウト",
+      "極低温エレクトロニクス",
+      "液体窒素"
+     ],
+     "paperId": "arXiv:2609.21639",
+     "titleOriginal": "Liquid-Nitrogen Micropillar-Wick Cooling for Cryogenic Electronics: A Numerical Study of Thermal Performance and Capillary Dry-Out Limits"
+    }
+   ]
+  },
   {
    "id": "2026-11-29-ai",
    "date": "2026-11-29",

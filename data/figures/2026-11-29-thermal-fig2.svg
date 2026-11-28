@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270">
+<rect width="400" height="270" fill="#ffffff" />
+<text x="16" y="28" font-size="18" font-weight="bold" fill="#1f2937">20 W/cm²でのチップ温度上昇</text>
+<text x="16" y="66" font-size="16" fill="#374151">伝導冷却（In箔＋Cu）</text>
+<rect x="16" y="76" width="240" height="24" fill="#9ca3af" />
+<text x="264" y="94" font-size="16" fill="#111827">約12 K</text>
+<text x="16" y="131" font-size="16" fill="#374151">平滑面の液体N₂浸漬</text>
+<rect x="16" y="141" width="166" height="24" fill="#9ca3af" />
+<text x="190" y="159" font-size="16" fill="#111827">約8.3 K※</text>
+<text x="16" y="196" font-size="16" fill="#374151">マイクロピラーウィック</text>
+<rect x="16" y="206" width="54" height="24" fill="#2563eb" />
+<text x="78" y="224" font-size="16" fill="#1d4ed8" font-weight="bold">約2.7 K</text>
+<text x="16" y="258" font-size="16" fill="#6b7280">※壁面過熱度。CHF約19 W/cm²に近い</text>
+</svg>
