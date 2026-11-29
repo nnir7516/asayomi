@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="sans-serif">
+<rect width="400" height="340" fill="#fff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">平滑管に対する変化率（%）</text>
+<text x="200" y="46" font-size="16" text-anchor="middle" fill="#555">Re 4,300〜13,000 の範囲</text>
+<line x1="150" y1="60" x2="150" y2="290" stroke="#444" />
+<line x1="150" y1="290" x2="150" y2="296" stroke="#444" /><text x="150" y="314" font-size="16" text-anchor="middle" fill="#444">0</text>
+<line x1="240" y1="290" x2="240" y2="296" stroke="#444" /><text x="240" y="314" font-size="16" text-anchor="middle" fill="#444">100</text>
+<line x1="330" y1="290" x2="330" y2="296" stroke="#444" /><text x="330" y="314" font-size="16" text-anchor="middle" fill="#444">200</text>
+<rect x="174" y="80" width="3" height="22" fill="#999" />
+<text x="142" y="97" font-size="16" text-anchor="end" fill="#222">ねじりテープ</text>
+<text x="142" y="74" font-size="16" text-anchor="end" font-weight="bold" fill="#222">熱通過率U</text>
+<text x="183" y="97" font-size="16" fill="#222">26.7〜30</text>
+<rect x="193" y="128" width="17" height="22" fill="#2a7" />
+<text x="142" y="145" font-size="16" text-anchor="end" fill="#222">最適化形状</text>
+<text x="216" y="145" font-size="16" fill="#222">47.4〜66.7</text>
+<rect x="216" y="196" width="93" height="22" fill="#999" />
+<text x="142" y="213" font-size="16" text-anchor="end" fill="#222">ねじりテープ</text>
+<text x="142" y="190" font-size="16" text-anchor="end" font-weight="bold" fill="#222">総圧損</text>
+<text x="216" y="238" font-size="16" fill="#222">73.7〜177</text>
+<rect x="251" y="244" width="63" height="22" fill="#2a7" />
+<text x="142" y="261" font-size="16" text-anchor="end" fill="#222">最適化形状</text>
+<text x="251" y="286" font-size="16" fill="#222">112〜182</text>
+<text x="200" y="334" font-size="16" text-anchor="middle" fill="#555">最適化形状は Re=13,000 で最適化したもの</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" font-family="sans-serif">
+<rect width="400" height="330" fill="#fff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">多忠実度の流れ</text>
+<rect x="30" y="40" width="340" height="62" rx="8" fill="#eef4fb" stroke="#468" />
+<text x="200" y="66" font-size="16" text-anchor="middle" fill="#222">① 低忠実度（ダルシー流）で</text>
+<text x="200" y="88" font-size="16" text-anchor="middle" fill="#222">25通りのトポロジー最適化</text>
+<path d="M200 104 L200 124" stroke="#444" stroke-width="2.5" /><path d="M193 118 L200 128 L207 118" fill="#444" />
+<rect x="30" y="130" width="340" height="62" rx="8" fill="#fdf1e6" stroke="#b74" />
+<text x="200" y="156" font-size="16" text-anchor="middle" fill="#222">② 高忠実度（RANS k-ω）で</text>
+<text x="200" y="178" font-size="16" text-anchor="middle" fill="#222">性能を評価し直す</text>
+<path d="M200 194 L200 214" stroke="#444" stroke-width="2.5" /><path d="M193 208 L200 218 L207 208" fill="#444" />
+<rect x="30" y="220" width="340" height="62" rx="8" fill="#eaf6ee" stroke="#4a6" />
+<text x="200" y="246" font-size="16" text-anchor="middle" fill="#222">③ PECの高い設計を選び</text>
+<text x="200" y="268" font-size="16" text-anchor="middle" fill="#222">5条件のReで確認</text>
+<text x="200" y="312" font-size="16" text-anchor="middle" fill="#a33">注：①は圧損を平均41〜72%過小評価</text>
+</svg>

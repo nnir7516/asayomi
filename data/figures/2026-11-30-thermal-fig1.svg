@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="sans-serif">
+<rect width="400" height="300" fill="#fff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">二重管熱交換器（軸方向断面）</text>
+<rect x="40" y="60" width="320" height="34" fill="#cfe3f7" />
+<rect x="40" y="206" width="320" height="34" fill="#cfe3f7" />
+<rect x="40" y="94" width="320" height="8" fill="#888" />
+<rect x="40" y="198" width="320" height="8" fill="#888" />
+<rect x="40" y="102" width="320" height="96" fill="#f8d3c5" />
+<rect x="90" y="56" width="220" height="188" fill="none" stroke="#2a7" stroke-width="2.5" stroke-dasharray="7 5" />
+<text x="200" y="146" font-size="16" text-anchor="middle" fill="#a33">内管：高温水 60℃</text>
+<text x="200" y="172" font-size="16" text-anchor="middle" fill="#a33">→ 左から右へ</text>
+<text x="200" y="83" font-size="16" text-anchor="middle" fill="#246">外側：低温水 20℃ ←</text>
+<text x="200" y="229" font-size="16" text-anchor="middle" fill="#246">外側：低温水 20℃ ←</text>
+<text x="200" y="266" font-size="16" text-anchor="middle" fill="#2a7">点線内＝最適化する範囲（100 mm）</text>
+<text x="200" y="290" font-size="16" text-anchor="middle" fill="#555">全長120 mm・隔壁はアルミ</text>
+<text x="10" y="50" font-size="16" fill="#555">対向流</text>
+</svg>
