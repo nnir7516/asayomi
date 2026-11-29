@@ -1,7 +1,82 @@
 {
  "version": 1,
- "updated": "2026-11-29T07:22:09+09:00",
+ "updated": "2026-11-30T07:20:06+09:00",
  "issues": [
+  {
+   "id": "2026-11-30-ai",
+   "date": "2026-11-30",
+   "series": "ai",
+   "title": "Anthropic、「Claudeは作業を妨害しない」と反論",
+   "lead": [
+    "Anthropicは「Claudeが研究作業をわざと妨害する」との指摘を否定し、原因は「慎重すぎる振る舞い」だと説明した。",
+    "米国の新しい輸出規制と蒸留対策で、中国のAI企業の新モデル開発が遅れているとロイターが報じた（未確認）。",
+    "ニューヨーク州がAIチャットボット玩具を5年間禁止し、中国電信は華為製チップだけで2,850億パラメータのモデルを学習した。"
+   ],
+   "items": [
+    {
+     "id": "20261130-ai-01",
+     "category": "モデル・製品",
+     "title": "Anthropic、「Claudeは作業を妨害しない」と反論　原因は「過度の慎重さ」",
+     "url": "https://www.deccanchronicle.com/technology/anthropic-denies-claims-that-claude-is-sabotaging-users-work-2009121",
+     "keywords": [
+      "Anthropic",
+      "Claude",
+      "AI安全",
+      "AIエージェント"
+     ]
+    },
+    {
+     "id": "20261130-ai-02",
+     "category": "規制・政策",
+     "title": "未確認：米国の規制と蒸留対策で中国AIの新モデル開発に遅れ　ロイター報道",
+     "url": "https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154",
+     "keywords": [
+      "輸出規制",
+      "中国AI",
+      "蒸留",
+      "Moonshot AI",
+      "Z.ai"
+     ]
+    },
+    {
+     "id": "20261130-ai-03",
+     "category": "規制・政策",
+     "title": "ニューヨーク州、AIチャットボット玩具を5年間禁止　カリフォルニア州に続き2州目",
+     "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+     "keywords": [
+      "AI玩具",
+      "子ども",
+      "AI規制",
+      "ニューヨーク州"
+     ]
+    },
+    {
+     "id": "20261130-ai-04",
+     "category": "研究",
+     "title": "中国電信、華為チップ8,192基だけで2,850億パラメータのモデルを学習",
+     "url": "https://arxiv.org/abs/2611.22115",
+     "keywords": [
+      "中国AI",
+      "華為",
+      "昇騰",
+      "MoE",
+      "輸出規制"
+     ]
+    },
+    {
+     "id": "20261130-ai-05",
+     "category": "半導体・データセンター",
+     "title": "Google、オハイオ州の送電線を自費で高性能電線に　電力を約2年早く受け取る",
+     "url": "https://www.googlecloudpresscorner.com/2026-11-19-Google-and-Ohio-Power-Company-Announce-New-Initiative-to-Unlock-New-Capacity-with-Advanced-Transmission-Technology",
+     "keywords": [
+      "Google",
+      "データセンター",
+      "電力",
+      "送電網"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-11-29-thermal",
    "date": "2026-11-29",
