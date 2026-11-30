@@ -1,7 +1,92 @@
 {
  "version": 1,
- "updated": "2026-11-30T07:22:11+09:00",
+ "updated": "2026-12-01T07:18:03+09:00",
  "issues": [
+  {
+   "id": "2026-12-01-ai",
+   "date": "2026-12-01",
+   "series": "ai",
+   "title": "Anthropicが次世代モデルを延期、OpenAIは超知能に上限を提案",
+   "lead": [
+    "Anthropicが次世代モデルの事前学習を少なくとも6週間延期し、アモデイCEOは開発ペースを法で抑える枠組みを提案。",
+    "OpenAIも同日、超知能の能力に安全策と連動した段階的な上限を設けるべきだと声明。",
+    "AmazonはTrainiumの外部販売へ、CursorはGrok Buildに改名、Googleは検索データのAI学習拒否設定を導入へ。"
+   ],
+   "items": [
+    {
+     "id": "20261201-ai-01",
+     "category": "規制・政策",
+     "title": "Anthropic、次世代モデルの事前学習を少なくとも6週間延期　アモデイCEOは開発ペースを法で抑えるよう提案",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+     "keywords": [
+      "Anthropic",
+      "フロンティアAI",
+      "AI安全",
+      "AI規制"
+     ]
+    },
+    {
+     "id": "20261201-ai-02",
+     "category": "規制・政策",
+     "title": "OpenAI、「人が未来の主導権を持ち続けるべき」と声明　超知能の能力に段階的な上限を提案",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+     "keywords": [
+      "OpenAI",
+      "超知能",
+      "AI安全",
+      "AI規制"
+     ]
+    },
+    {
+     "id": "20261201-ai-03",
+     "category": "半導体・データセンター",
+     "title": "Amazon、自社AI半導体「Trainium」を他社のデータセンターにも販売へ　2027年後半から",
+     "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+     "keywords": [
+      "Amazon",
+      "Trainium",
+      "AI半導体",
+      "Nvidia"
+     ]
+    },
+    {
+     "id": "20261201-ai-04",
+     "category": "モデル・製品",
+     "title": "SpaceX、買収したコード作成ツール「Cursor」を「Grok Build」に改名",
+     "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+     "keywords": [
+      "Cursor",
+      "Grok Build",
+      "SpaceX",
+      "AIコーディング"
+     ]
+    },
+    {
+     "id": "20261201-ai-05",
+     "category": "規制・政策",
+     "title": "Google、検索履歴を残したままAI学習だけを拒否できる設定を導入へ",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "keywords": [
+      "Google",
+      "AI学習",
+      "データ保護",
+      "検索"
+     ]
+    },
+    {
+     "id": "20261201-ai-06",
+     "category": "日本の動き",
+     "title": "未確認：東京電力、AI向けの送電網・原発に2035年度までに10.2兆円と日経報道",
+     "url": "https://www.nikkei.com/article/DGXZQOUA048R70U6A101C2000000/",
+     "keywords": [
+      "東京電力",
+      "データセンター",
+      "電力",
+      "原子力"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-11-30-thermal",
    "date": "2026-11-30",

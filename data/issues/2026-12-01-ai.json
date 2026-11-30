@@ -1,0 +1,230 @@
+{
+ "id": "2026-12-01-ai",
+ "date": "2026-12-01",
+ "series": "ai",
+ "title": "Anthropicが次世代モデルを延期、OpenAIは超知能に上限を提案",
+ "lead": [
+  "Anthropicが次世代モデルの事前学習を少なくとも6週間延期し、アモデイCEOは開発ペースを法で抑える枠組みを提案。",
+  "OpenAIも同日、超知能の能力に安全策と連動した段階的な上限を設けるべきだと声明。",
+  "AmazonはTrainiumの外部販売へ、CursorはGrok Buildに改名、Googleは検索データのAI学習拒否設定を導入へ。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. Anthropic、次世代モデルの事前学習を少なくとも6週間延期\nアモデイCEOは11月30日のエッセイで、次世代モデルの事前学習の開始を11月から1月へ遅らせたと明かした。事故が理由ではなく、重みを守る対策とアラインメント研究を進めるためで、必要なら延長する。最先端モデルで次のモデルを作る際の待機期間など、開発ペースを法律で抑える枠組みも提案した。\n\n**なぜ重要か**：首位級の企業が自ら速度を落とし、業界全体のルール化を求めた。\n\n**確かさ：高**（本人のエッセイで確認、TechCrunchなども報道）　出典：[Dario Amodei](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)\n\n### 2. OpenAI、超知能の能力に「段階的な上限」を提案\nOpenAIはアルトマン氏・ブロックマン氏の連名で、超知能の賢さに上限を設け、安全策の進歩に合わせて引き上げるべきだとする声明を出した。各段階を超える前に安全策の証拠を示すべきだとし、人の制御を手放すくらいなら超知能をつくらない方がよいとした。\n\n**なぜ重要か**：主要2社が同じ日に開発ペースの抑制に触れ、共通基準づくりが現実の議題になった。\n\n**確かさ：高**（公式ページで確認）　出典：[OpenAI](https://openai.com/index/people-must-remain-in-control-of-the-future/)\n\n### 3. Amazon、AI半導体「Trainium」を他社データセンターにも販売へ\nBloombergなどによると、2027年後半からAWS外の顧客のデータセンターへ出荷する計画。まずはすぐ使えるシステムとして売る。TSMCの生産能力が制約になる。\n\n**なぜ重要か**：Nvidia・AMDとの競争がクラウドの外にも広がる。\n\n**確かさ：中**（Bloomberg報道を複数社が伝達、正式発表はまだ）　出典：[The Decoder](https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/)\n\n### 4. SpaceX、「Cursor」を「Grok Build」に改名\nAIコード作成ツールCursorのデスクトップアプリがGrok Buildに。ターミナル版はAnthropicやGoogleのモデルにも対応する。12月7日からSlackやGitHubでの呼び出しは@Buildになる。\n\n**なぜ重要か**：開発者向けAIの陣取り合戦が一段と進んだ。\n\n**確かさ：高**（同社発表を複数メディアが報道）　出典：[9to5Mac](https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/)\n\n### 5. Google、履歴を残したままAI学習だけ拒否できる設定へ\n検索・マップ・ショッピングの履歴を保存したまま、今後のデータを生成AIの学習に使わせない設定を数か月かけて導入する。これまでは履歴を止めるしかなかった。\n\n**なぜ重要か**：AI学習へのデータ利用を本人が選べる流れが強まる。\n\n**確かさ：高**（公式ブログで確認）　出典：[Google](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)\n\n## 注目：AI × データセンター・電力\n\n### 未確認：東京電力、AI向け送電網・原発に10.2兆円と日経報道\n日経は11月27日、東京電力HDが2035年度までに送電網と原発の増強へ10.2兆円を投じ、米大手クラウドなどのデータセンターを誘致する方針だと報じた。外部からの出資も受け入れるという。\n\n**なぜ重要か**：首都圏の電力の余力が、日本のAI計算基盤の立地を左右する。\n\n**確かさ：低**（日経の単独報道、会社発表なし）　出典：[日本経済新聞](https://www.nikkei.com/article/DGXZQOUA048R70U6A101C2000000/)\n\n## 今日のトレンド\nAnthropicとOpenAIがそろって「速度と上限」を語り、AI開発の焦点が性能競争から「どこまで、どの速さで進めてよいか」のルールづくりへ移り始めている。\n",
+ "items": [
+  {
+   "id": "20261201-ai-01",
+   "category": "規制・政策",
+   "title": "Anthropic、次世代モデルの事前学習を少なくとも6週間延期　アモデイCEOは開発ペースを法で抑えるよう提案",
+   "summary": "アモデイCEOは11月30日のエッセイ「We Must Pace the Frontier, Part 2」で、次世代モデルの事前学習の開始を11月から1月へ、少なくとも6週間遅らせたと明かした。安全上の事故が理由ではなく、モデルの重みを守る対策とアラインメント研究を進めるためで、進み具合に満足できなければ延長するという。あわせて、最先端モデルを使って次のモデルを作る際に待機期間を設けるなど、開発ペースを法律で抑える枠組みを提案した。",
+   "why": "首位級の開発企業が自ら開発を遅らせ、業界全体へのルール化を求めたことで、AIの開発競争と規制の議論の行方に影響する。",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "source": "Dario Amodei（本人のエッセイ）／TechCrunch",
+   "keywords": [
+    "Anthropic",
+    "フロンティアAI",
+    "AI安全",
+    "AI規制"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "CEO本人のエッセイで確認でき、TechCrunchなどが報道",
+    "checks": [
+     "一次情報：アモデイCEOのエッセイ（11月30日）",
+     "報道：TechCrunch、Yahoo Techなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Anthropicが次世代モデルの事前学習を延期した理由として、エッセイで説明されたものはどれ？",
+     "choices": [
+      "GPUの調達が間に合わなかったため",
+      "安全上の事故が起きたため",
+      "規制当局から停止を命じられたため",
+      "重みを守る対策とアラインメント研究を進めるため"
+     ],
+     "answer": 3,
+     "explain": "事故が理由ではなく、重みのセキュリティとアラインメントの作業を進めるための予防的な延期だと説明している。"
+    }
+   ]
+  },
+  {
+   "id": "20261201-ai-02",
+   "category": "規制・政策",
+   "title": "OpenAI、「人が未来の主導権を持ち続けるべき」と声明　超知能の能力に段階的な上限を提案",
+   "summary": "OpenAIは11月30日、アルトマンCEOとブロックマン社長の連名で「People must remain in control of the future」を公開した。超知能が人間と比べてどこまで賢くなってよいかに、安全策の進歩に合わせて引き上げる「上限」を設け、各段階を超える前に安全策の証拠を示すべきだと提案した。人の制御を手放す形でつくるくらいなら超知能をつくらない方がよい、とも書いている。",
+   "why": "AnthropicとOpenAIが同じ日に開発ペースの抑制に触れたことで、業界共通の基準づくりが現実の議題になってきた。",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "source": "OpenAI公式",
+   "keywords": [
+    "OpenAI",
+    "超知能",
+    "AI安全",
+    "AI規制"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "OpenAIの公式ページで確認",
+    "checks": [
+     "一次情報：OpenAI公式ブログ（11月30日）",
+     "報道：複数のテック系メディアが報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "OpenAIの声明が提案した「上限」の考え方として正しいものはどれ？",
+     "choices": [
+      "安全策の進歩に合わせて段階的に引き上げる",
+      "一度決めたら永久に固定する",
+      "各国政府が個別に自由に決める",
+      "計算量だけで一律に決める"
+     ],
+     "answer": 0,
+     "explain": "安全策への信頼や人間の能力の向上に応じて上限を引き上げ、各段階を超える前に安全策の証拠を示すべきだとした。"
+    }
+   ]
+  },
+  {
+   "id": "20261201-ai-03",
+   "category": "半導体・データセンター",
+   "title": "Amazon、自社AI半導体「Trainium」を他社のデータセンターにも販売へ　2027年後半から",
+   "summary": "Bloombergなどによると、Amazonは自社開発のAI半導体Trainiumを、AWSの外にある顧客のデータセンター向けに販売する計画で、最初の出荷は2027年後半の見込み。まずは単体のチップではなく、すぐ使えるシステムとして売る。課題はTSMCの生産能力で、限られた供給を自社クラウドと外部顧客でどう分けるかは毎年判断するという。",
+   "why": "クラウド専用だった自社チップを外に売ることで、Nvidia・AMDとの競争がクラウドの外にも広がる。",
+   "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+   "source": "The Decoder（Bloomberg報道を引用）",
+   "keywords": [
+    "Amazon",
+    "Trainium",
+    "AI半導体",
+    "Nvidia"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "Bloombergの報道を複数メディアが伝えている（Amazonの正式発表はまだ）",
+    "checks": [
+     "一次情報：Amazonの正式発表は未確認",
+     "報道：Bloomberg、Quartz、Dataconomyなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "AmazonがTrainiumの外部販売で最初に売るとされる形はどれ？",
+     "choices": [
+      "チップ単体",
+      "すぐ使えるシステム",
+      "AWS上の時間貸しのみ",
+      "設計図のライセンス"
+     ],
+     "answer": 1,
+     "explain": "まずはチップ単体ではなく、すぐ使えるTrainiumのシステムとして販売すると報じられた。"
+    }
+   ]
+  },
+  {
+   "id": "20261201-ai-04",
+   "category": "モデル・製品",
+   "title": "SpaceX、買収したコード作成ツール「Cursor」を「Grok Build」に改名",
+   "summary": "SpaceXのAI部門は11月30日、AIコード作成ツールCursorのデスクトップアプリを「Grok Build」に改名すると発表した。既存のターミナル版Grok Buildは姉妹アプリになり、Anthropic・Googleやオープンモデルにも対応する。12月7日からはSlackやGitHubで@Cursorではなく@Buildと呼び出す形に変わる。",
+   "why": "人気のAIコーディングツールが巨大企業のブランドに組み込まれ、開発者向けAIの陣取り合戦が一段と進んだ。",
+   "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+   "source": "9to5Mac",
+   "keywords": [
+    "Cursor",
+    "Grok Build",
+    "SpaceX",
+    "AIコーディング"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "SpaceX側の発表として複数メディアが同日に報道",
+    "checks": [
+     "一次情報：SpaceXのAI部門による発表",
+     "報道：9to5Mac、Engadget、The Decoder"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "12月7日から利用者側で変わることとして報じられたのはどれ？",
+     "choices": [
+      "Cursorの提供が終了する",
+      "有料プランが無料になる",
+      "SlackやGitHubでの呼び出し名が@Buildになる",
+      "Grokのモデルしか使えなくなる"
+     ],
+     "answer": 2,
+     "explain": "12月7日からは@Cursorではなく@Buildで呼び出す。コマンドラインやAPIの自動化は引き続き動くとされる。"
+    }
+   ]
+  },
+  {
+   "id": "20261201-ai-05",
+   "category": "規制・政策",
+   "title": "Google、検索履歴を残したままAI学習だけを拒否できる設定を導入へ",
+   "summary": "Googleは11月30日、検索・マップ・ショッピングの履歴を保存したまま、今後の利用データを生成AIの学習に使わせない設定を追加すると発表した。これまでは履歴そのものを止めるしかなかった。拒否は今後のデータにだけ効き、数か月かけて世界で順次提供する。",
+   "why": "利用者のデータをAI学習に使う範囲を本人が選べるようになり、他社のデータ方針にも影響しうる。",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google公式ブログ",
+   "keywords": [
+    "Google",
+    "AI学習",
+    "データ保護",
+    "検索"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Googleの公式ブログで確認",
+    "checks": [
+     "一次情報：Google公式ブログ（11月30日）",
+     "報道：Android Authority、Android Centralなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Googleの新しい設定でできるようになることはどれ？",
+     "choices": [
+      "過去の全データを学習から取り消す",
+      "履歴を残したまま、今後のデータをAI学習に使わせない",
+      "AI Overviewsを完全に非表示にする",
+      "検索履歴を他社に移す"
+     ],
+     "answer": 1,
+     "explain": "履歴を保存したまま、今後の利用データの生成AI学習への利用だけを拒否できる。過去分には効かない。"
+    }
+   ]
+  },
+  {
+   "id": "20261201-ai-06",
+   "category": "日本の動き",
+   "title": "未確認：東京電力、AI向けの送電網・原発に2035年度までに10.2兆円と日経報道",
+   "summary": "日本経済新聞は11月27日、東京電力ホールディングスが2035年度までの9年間で送電網と原子力発電所の増強に10.2兆円を投じ、米大手クラウドなどのデータセンターを誘致する方針だと報じた。データセンター向けの電力販売を大きく増やし、外部からの出資も受け入れるという。会社の正式発表はまだ。",
+   "why": "首都圏でデータセンター向け電力をどれだけ用意できるかが、日本のAI計算基盤の立地を左右する。",
+   "url": "https://www.nikkei.com/article/DGXZQOUA048R70U6A101C2000000/",
+   "source": "日本経済新聞",
+   "keywords": [
+    "東京電力",
+    "データセンター",
+    "電力",
+    "原子力"
+   ],
+   "credibility": {
+    "level": "低",
+    "summary": "日経の単独報道で、他社はその引用にとどまり、会社の発表はない",
+    "checks": [
+     "一次情報：東京電力の正式発表は未確認",
+     "報道：日本経済新聞（他社は日経報道を引用）"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "報道された東京電力の投資の主な狙いはどれ？",
+     "choices": [
+      "電気料金を一律に下げる",
+      "火力発電所を全廃する",
+      "海外の電力会社を買収する",
+      "送電網と原発を増強しデータセンターを誘致する"
+     ],
+     "answer": 3,
+     "explain": "送電網と原子力発電所を増強し、米大手クラウドなどのデータセンターを呼び込む方針と報じられた（未確認）。"
+    }
+   ]
+  }
+ ]
+}
