@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-02-ai",
+ "date": "2026-12-02",
+ "series": "ai",
+ "title": "カナダと英国、政府へのサイバー攻撃に「AIが使われた」と相次いで公表",
+ "lead": [
+  "カナダ政府と英国首相が、政府システムへの攻撃にAIツールが使われたと相次いで公表した。",
+  "Anthropicは、未公開のClaudeが見つけた格子暗号への量子攻撃の論文4本を公開したが、実用上の脅威はないとされる。",
+  "Nvidiaは米国の製造拡大と、データセンターの電気・冷却を担う技術者の育成策を発表した。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. カナダと英国、政府へのサイバー攻撃に「AIが使われた」と公表\nカナダ政府の最高情報責任者室は11月30日、数週間にわたり政府ネットワークで不正な活動を検知し、攻撃者は「AIを使ったツール」を用いたとみられると発表した。輸出許可のシステム「NEXCOL」が侵入を受けて一時停止し、他の公開サイトも予防的に止める可能性があるという。英国のバーナム首相も同日、議会の委員会で、雇用年金省（DWP）への攻撃は「AIを使ったもの」だと述べた。\n\n**なぜ重要か：** 11月の欧州委員会に続き、政府がAIによる攻撃を公式に認める例が増え、防御側の体制づくりが急がれている。\n\n**確かさ：中**（両政府の発言をBloomberg、TechCrunchなど複数社が報道。政府の原文は未確認。攻撃者やAIツールの名前は非公表）\n\n出典：[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach)\n\n### 2. Anthropic、Claudeが見つけた格子暗号への量子攻撃の論文を公開\nAnthropicは11月30日、未公開の研究用Claudeが見つけたとする、格子暗号に関する理論論文4本を、Lean 4による証明の形式化とともにGitHubで公開した。中心の成果は、Ring-LWEなど一部の格子問題を量子計算機で解く新しい算法。ただし、標準のML-KEMやML-DSAを実際に破るには桁違いの計算量が必要で、実用上の脅威はないとされる。\n\n**なぜ重要か：** AIが暗号理論の新しい結果を見つけ、その証明を機械で検証できる形まで仕上げた例として注目される。\n\n**確かさ：中**（Security Affairsなど複数の報道と専門家の解説で一致。リポジトリ本体は直接未確認）\n\n出典：[Security Affairs](https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html)\n\n### 3. 未確認：Nscale、TencentとByteDanceに約30億ドルの計算資源を貸す契約\n英国のAIデータセンター企業Nscaleが、中国のTencentやByteDanceと約30億ドル分の計算資源の貸し出し契約を結んだと、英FTが報じた。TencentはインドネシアでNvidiaのGB300を約6,000基使う見込みという。\n\n**なぜ重要か：** 11月19日施行の米国の新ルールでは、こうした貸し出しに90日以内の米国の許可が必要で、規制の実効性が試される。\n\n**確かさ：低**（FTの単独報道で、各社はコメントせず）\n\n出典：[TokenPost（FT報道の要約）](https://www.tokenpost.com/news/technology/65865)\n\n### 4. 未確認：国交省、自動運転のリコール対象をソフト開発者にも広げる方針\n国土交通省が、レベル4の自動運転について、車のメーカーだけでなく運転ソフトの開発者もリコール命令の対象にする方針だと日経が報じた。1件の不具合でも対応を求められる仕組みにし、1月からの通常国会に改正案を出す計画という。\n\n**なぜ重要か：** 2027年のロボタクシー開始を前に、AIの不具合の責任を誰が負うかを決める動きとなる。\n\n**確かさ：低**（日経の報道のみで、政府の正式発表はまだ）\n\n出典：[Nikkei Asia](https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers)\n\n## 注目：AI × データセンター・電力・冷却\n\n### Nvidia、米国での製造拡大と「電気・冷却」技術者の育成を発表\nNvidiaは12月1日、TSMCやMicronなどと米国での工場を広げると発表した。Foxconnは、組み立て式のAIデータセンター用コンテナ（DSX POD）をヒューストンで作る。電気工の労働組合IBEWと組み、データセンターの電気設備や冷却を扱う技術者の訓練も試す。\n\n**なぜ重要か：** AIデータセンターづくりで、半導体だけでなく電気・冷却を担う人の不足が課題になっていることを示す。\n\n**確かさ：高**（Nvidiaの公式発表で確認）\n\n出典：[NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers)\n\n## 今日のトレンド\nAIは攻撃にも研究にも使われる段階に入り、各国は「誰が責任を負い、どう管理するか」のルールづくりを急いでいる。",
+ "items": [
+  {
+   "id": "20261202-ai-01",
+   "category": "規制・政策",
+   "title": "カナダと英国、政府へのサイバー攻撃に「AIが使われた」と相次いで公表",
+   "summary": "カナダ政府は、数週間にわたって政府ネットワークで不正な活動を検知し、攻撃者はAIを使ったツールを用いたとみられると発表した。輸出許可システム「NEXCOL」が侵入を受けて一時停止し、他の公開サイトも予防的に止める可能性がある。英国のバーナム首相も、雇用年金省（DWP）への攻撃はAIを使ったものだと議会で述べた。",
+   "why": "欧州委員会に続き、政府がAIによる攻撃を公式に認める例が増え、防御側の体制づくりが急がれている。",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach",
+   "source": "Bloomberg",
+   "keywords": [
+    "サイバー攻撃",
+    "AIセキュリティ",
+    "カナダ",
+    "英国政府"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "両政府の発言を複数の報道機関が伝えているが、政府の原文は直接確認できていない。",
+    "checks": [
+     "一次情報：カナダ最高情報責任者室の声明と英首相の議会答弁（報道経由で確認）",
+     "報道：Bloomberg、TechCrunch、Infosecurity Magazineなど複数社",
+     "不明点：攻撃者や使われたAIツールは非公表"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "カナダ政府が今回の攻撃について説明した内容として正しいものはどれ？",
+     "choices": [
+      "攻撃者を中国の国家組織と特定した",
+      "被害は英国政府のシステムだけだった",
+      "攻撃者はAIを使ったツールを用いたとみられる",
+      "すべての政府サイトを1か月停止した"
+     ],
+     "answer": 2,
+     "explain": "カナダ政府は攻撃者を特定していないが、AIを使ったツールが用いられたとみられると説明した。公開サイトは予防的に一時停止する可能性があるとした。"
+    }
+   ]
+  },
+  {
+   "id": "20261202-ai-02",
+   "category": "研究",
+   "title": "Anthropic、Claudeが見つけた格子暗号への量子攻撃の論文4本を公開",
+   "summary": "Anthropicは、未公開の研究用Claudeが見つけたとする格子暗号の理論論文4本を、Lean 4による証明の形式化とともに公開した。一部の格子問題を量子計算機で解く新しい算法が中心だが、標準のML-KEMやML-DSAを実際に破るには桁違いの計算量が必要とされる。",
+   "why": "AIが暗号理論の新しい結果を見つけ、証明を機械で検証できる形まで仕上げた例として注目される。",
+   "url": "https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html",
+   "source": "Security Affairs",
+   "keywords": [
+    "Anthropic",
+    "Claude",
+    "耐量子暗号",
+    "Lean",
+    "AIセキュリティ"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "複数の報道と専門家の解説で内容が一致しているが、公開リポジトリ本体は直接確認できていない。",
+    "checks": [
+     "一次情報：AnthropicのGitHubリポジトリ（報道経由で確認）",
+     "報道：Security Affairs、BetaNews、technology.orgなど",
+     "専門家：実用的な脅威ではないとの評価で一致"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Anthropicが公開した格子暗号の論文について、正しい説明はどれ？",
+     "choices": [
+      "理論的な量子攻撃だが、標準の暗号を実際に破るには桁違いの計算量が必要",
+      "ML-KEMをすぐに破れることを示し、利用停止が勧告された",
+      "人間の研究者だけで書かれ、AIは関わっていない",
+      "古典計算機で格子暗号全般を破る方法を示した"
+     ],
+     "answer": 0,
+     "explain": "論文は一部の格子問題への理論的な量子攻撃を示したもので、ML-KEMやML-DSAへの実用的な脅威はないとされる。成果は未公開のClaudeが見つけたとされている。"
+    }
+   ]
+  },
+  {
+   "id": "20261202-ai-03",
+   "category": "半導体・データセンター",
+   "title": "未確認：Nscale、TencentとByteDanceに約30億ドルの計算資源を貸す契約とFT報道",
+   "summary": "英国のAIデータセンター企業Nscaleが、中国のTencentやByteDanceと約30億ドル分の計算資源の貸し出し契約を結んだと英FTが報じた。TencentはインドネシアでNvidiaのGB300を約6,000基使う見込みという。",
+   "why": "11月19日施行の米国の新ルールでは、こうした貸し出しに90日以内の許可が必要で、規制の実効性が試される。",
+   "url": "https://www.tokenpost.com/news/technology/65865",
+   "source": "TokenPost（Financial Times報道の要約）",
+   "keywords": [
+    "Nscale",
+    "輸出規制",
+    "中国AI",
+    "データセンター",
+    "GPU"
+   ],
+   "credibility": {
+    "level": "低",
+    "summary": "FTの単独報道で、各社はコメントしていない。",
+    "checks": [
+     "一次情報：なし（Nscaleはコメントを拒否）",
+     "報道：FTの報道を各社が引用",
+     "関連：米商務省の遠隔利用規制（11月施行）は公表済み"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Nscaleの中国企業向け契約が注目される理由として、記事が挙げたものはどれ？",
+     "choices": [
+      "Nscaleが中国の国有企業に買収されたから",
+      "Nvidiaが契約の取り消しを求めたから",
+      "インドネシア政府が契約を禁止したから",
+      "米国の新ルールで、こうした貸し出しに米国の許可が必要になったから"
+     ],
+     "answer": 3,
+     "explain": "11月19日施行の米国のルールで、中国企業による海外データセンター経由のAI半導体利用に許可が必要になった。報道は、その実効性が試されると伝えている。"
+    }
+   ]
+  },
+  {
+   "id": "20261202-ai-04",
+   "category": "日本の動き",
+   "title": "未確認：国交省、自動運転のリコール対象をソフト開発者にも広げる方針と日経報道",
+   "summary": "国土交通省が、レベル4の自動運転について、運転ソフトの開発者もリコール命令の対象にする方針だと日経が報じた。1件の不具合でも対応を求められる仕組みにし、通常国会に改正案を出す計画という。",
+   "why": "2027年のロボタクシー開始を前に、AIの不具合の責任を誰が負うかを決める動きとなる。",
+   "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers",
+   "source": "Nikkei Asia",
+   "keywords": [
+    "自動運転",
+    "国土交通省",
+    "リコール",
+    "AI規制"
+   ],
+   "credibility": {
+    "level": "低",
+    "summary": "日経の報道のみで、政府の正式発表はまだない。",
+    "checks": [
+     "一次情報：なし（国交省の発表は未確認）",
+     "報道：日経の報道を海外メディアが引用"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "国交省が検討しているとされる見直しの中身はどれ？",
+     "choices": [
+      "自動運転の公道走行を全面禁止する",
+      "運転ソフトの開発者もリコール命令の対象にする",
+      "リコールを車メーカーだけの責任に限る",
+      "ロボタクシーの開始を2030年に延期する"
+     ],
+     "answer": 1,
+     "explain": "報道によると、レベル4の自動運転で、車メーカーだけでなく運転ソフトの開発者もリコール命令の対象にする方針。2027年のロボタクシー開始が背景にある。"
+    }
+   ]
+  },
+  {
+   "id": "20261202-ai-05",
+   "category": "半導体・データセンター",
+   "title": "Nvidia、米国での製造拡大とデータセンターの電気・冷却技術者の育成を発表",
+   "summary": "Nvidiaは、TSMCやMicronなどと米国での工場を広げると発表した。Foxconnは組み立て式のAIデータセンター用コンテナ（DSX POD）をヒューストンで作る。電気工の労働組合IBEWと組み、データセンターの電気設備や冷却を扱う技術者の訓練も試す。",
+   "why": "AIデータセンターづくりで、電気・冷却を担う人の不足が課題になっていることを示す。",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+   "source": "NVIDIA Newsroom",
+   "keywords": [
+    "Nvidia",
+    "データセンター",
+    "電力",
+    "人材育成"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Nvidiaの公式発表で確認。",
+    "checks": [
+     "一次情報：NVIDIA Newsroomの発表（12月1日）",
+     "報道：GlobeNewswire経由で複数メディアが掲載"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Nvidiaの発表で、データセンターの人材について示された取り組みはどれ？",
+     "choices": [
+      "AIロボットで電気工事をすべて自動化する",
+      "海外から技術者を大量に招く",
+      "電気工の労働組合と組み、電気・冷却を扱う技術者の訓練を試す",
+      "データセンターの建設を2年間止める"
+     ],
+     "answer": 2,
+     "explain": "Nvidiaは電気工の労働組合IBEWと組み、データセンターの電気設備や冷却を担う技術者の訓練を試すとした。人手不足への対応策の一つ。"
+    }
+   ]
+  }
+ ]
+}

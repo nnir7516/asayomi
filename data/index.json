@@ -1,7 +1,82 @@
 {
  "version": 1,
- "updated": "2026-12-01T07:18:03+09:00",
+ "updated": "2026-12-02T07:18:37+09:00",
  "issues": [
+  {
+   "id": "2026-12-02-ai",
+   "date": "2026-12-02",
+   "series": "ai",
+   "title": "カナダと英国、政府へのサイバー攻撃に「AIが使われた」と相次いで公表",
+   "lead": [
+    "カナダ政府と英国首相が、政府システムへの攻撃にAIツールが使われたと相次いで公表した。",
+    "Anthropicは、未公開のClaudeが見つけた格子暗号への量子攻撃の論文4本を公開したが、実用上の脅威はないとされる。",
+    "Nvidiaは米国の製造拡大と、データセンターの電気・冷却を担う技術者の育成策を発表した。"
+   ],
+   "items": [
+    {
+     "id": "20261202-ai-01",
+     "category": "規制・政策",
+     "title": "カナダと英国、政府へのサイバー攻撃に「AIが使われた」と相次いで公表",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach",
+     "keywords": [
+      "サイバー攻撃",
+      "AIセキュリティ",
+      "カナダ",
+      "英国政府"
+     ]
+    },
+    {
+     "id": "20261202-ai-02",
+     "category": "研究",
+     "title": "Anthropic、Claudeが見つけた格子暗号への量子攻撃の論文4本を公開",
+     "url": "https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html",
+     "keywords": [
+      "Anthropic",
+      "Claude",
+      "耐量子暗号",
+      "Lean",
+      "AIセキュリティ"
+     ]
+    },
+    {
+     "id": "20261202-ai-03",
+     "category": "半導体・データセンター",
+     "title": "未確認：Nscale、TencentとByteDanceに約30億ドルの計算資源を貸す契約とFT報道",
+     "url": "https://www.tokenpost.com/news/technology/65865",
+     "keywords": [
+      "Nscale",
+      "輸出規制",
+      "中国AI",
+      "データセンター",
+      "GPU"
+     ]
+    },
+    {
+     "id": "20261202-ai-04",
+     "category": "日本の動き",
+     "title": "未確認：国交省、自動運転のリコール対象をソフト開発者にも広げる方針と日経報道",
+     "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers",
+     "keywords": [
+      "自動運転",
+      "国土交通省",
+      "リコール",
+      "AI規制"
+     ]
+    },
+    {
+     "id": "20261202-ai-05",
+     "category": "半導体・データセンター",
+     "title": "Nvidia、米国での製造拡大とデータセンターの電気・冷却技術者の育成を発表",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+     "keywords": [
+      "Nvidia",
+      "データセンター",
+      "電力",
+      "人材育成"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-01-ai",
    "date": "2026-12-01",
