@@ -1,7 +1,83 @@
 {
  "version": 1,
- "updated": "2026-12-02T07:18:37+09:00",
+ "updated": "2026-12-03T07:18:52+09:00",
  "issues": [
+  {
+   "id": "2026-12-03-ai",
+   "date": "2026-12-03",
+   "series": "ai",
+   "title": "Amazon、1.1兆パラメータのオープンモデル「Ergo」を公開",
+   "lead": [
+    "Amazonがre:Inventで初のオープンウェイトモデル「Ergo」を公開し、OpenAIもサイバー防御向けモデルをAWSで提供へ。",
+    "米カリフォルニア州のニューサム知事は、AI安全法の成立前から州機関に準備させる行政命令を来週出すと表明。",
+    "日本政府はAIデータセンターを電力に余裕のある地域へ誘導する「優先誘導エリア」の創設方針を示した。"
+   ],
+   "items": [
+    {
+     "id": "20261203-ai-01",
+     "category": "モデル・製品",
+     "title": "Amazon、初のオープンウェイトモデル「Ergo」を公開　1.1兆パラメータ",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "keywords": [
+      "Amazon",
+      "オープンウェイト",
+      "MoE",
+      "Trainium",
+      "AIエージェント"
+     ]
+    },
+    {
+     "id": "20261203-ai-02",
+     "category": "規制・政策",
+     "title": "ニューサム加州知事、AI安全法の成立前に準備を進める行政命令を来週出すと表明",
+     "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/",
+     "keywords": [
+      "カリフォルニア州",
+      "AI規制",
+      "AI安全",
+      "行政命令"
+     ]
+    },
+    {
+     "id": "20261203-ai-03",
+     "category": "日本の動き",
+     "title": "政府、AIデータセンターの「優先誘導エリア」を創設へ　電力に余裕のある地域に",
+     "url": "https://news.yahoo.co.jp/articles/790266acb652e2b5c5eaba2e3b2236a522522d76",
+     "keywords": [
+      "データセンター",
+      "電力",
+      "GX",
+      "日本政府",
+      "立地"
+     ]
+    },
+    {
+     "id": "20261203-ai-04",
+     "category": "ビジネス・投資",
+     "title": "OpenAIのサイバー防御向けモデル、AWSのBedrockで提供　アルトマン氏がre:Inventに登壇",
+     "url": "https://www.roic.ai/news/openai-aws-expand-partnership-at-reinvent-altman-shares-stage-with-garman-12-01-2026",
+     "keywords": [
+      "OpenAI",
+      "AWS",
+      "AIセキュリティ",
+      "Trainium"
+     ]
+    },
+    {
+     "id": "20261203-ai-05",
+     "category": "半導体・データセンター",
+     "title": "NvidiaとSpaceX、宇宙データセンター用のAIサーバー「Kyber Galaxy」を発表",
+     "url": "https://aviationweek.com/space/commercial-space/spacex-nvidia-announce-co-designed-orbital-data-center-hardware",
+     "keywords": [
+      "Nvidia",
+      "SpaceX",
+      "宇宙データセンター",
+      "冷却",
+      "GPU"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-02-ai",
    "date": "2026-12-02",
