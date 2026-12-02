@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="sans-serif">
+<rect width="400" height="340" fill="#ffffff" />
+<text x="12" y="26" font-size="18" font-weight="bold" fill="#222">ESCなし：端が浮いて冷える</text>
+<text x="12" y="52" font-size="16" fill="#c0392b">端：すき間で熱が伝わりにくい</text>
+<path d="M40,62 Q200,118 360,62" fill="none" stroke="#2c3e50" stroke-width="4" />
+<rect x="30" y="94" width="340" height="36" fill="#f5b041" />
+<text x="200" y="118" font-size="16" text-anchor="middle" fill="#222">AlNヒーター（550℃設定）</text>
+<text x="12" y="156" font-size="16" fill="#222">中心 約524〜525℃</text>
+<text x="215" y="156" font-size="16" fill="#c0392b">端 約517〜519℃</text>
+<line x1="0" y1="174" x2="400" y2="174" stroke="#bbb" stroke-width="1" />
+<text x="12" y="204" font-size="18" font-weight="bold" fill="#222">ESCあり（+1000 V）：密着</text>
+<line x1="40" y1="236" x2="360" y2="236" stroke="#2c3e50" stroke-width="4" />
+<rect x="30" y="240" width="340" height="36" fill="#f5b041" />
+<text x="200" y="264" font-size="16" text-anchor="middle" fill="#222">AlNヒーター＋ESC電極</text>
+<text x="12" y="302" font-size="16" fill="#222">端（点17）：517.2→521.5℃</text>
+<text x="12" y="328" font-size="16" fill="#1e8449">中心と端の差 7〜8℃ → 2〜3℃</text>
+</svg>

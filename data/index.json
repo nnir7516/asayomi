@@ -1,7 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-03T07:18:52+09:00",
+ "updated": "2026-12-03T07:21:01+09:00",
  "issues": [
+  {
+   "id": "2026-12-03-thermal",
+   "date": "2026-12-03",
+   "series": "thermal",
+   "title": "ウェハをヒーターに静電吸着すると、端の温度低下が7〜8℃から2〜3℃に縮む",
+   "lead": [
+    "550℃の成膜中、反ったウェハの端がヒーターから浮き、端だけ温度が下がる問題を扱った実験研究。",
+    "ヒーターに静電チャックを組み込み+1000Vで吸着すると、中心と端の温度差が7〜8℃から2〜3℃に縮み、膜厚差も1Å未満になった。",
+    "温調の均一性はヒーター単体ではなく「ワークの密着」まで含めて決まる、という水冷板の平面度管理にも通じる教訓。"
+   ],
+   "items": [
+    {
+     "id": "20261203-thermal-01",
+     "category": "半導体装置の熱",
+     "title": "単極型ESCヒーターのチャッキング機能を使って成膜したSiN薄膜の成膜特性",
+     "url": "https://www.mdpi.com/2079-6412/16/3/302",
+     "keywords": [
+      "静電チャック",
+      "ウェハ温度均一性",
+      "接触熱抵抗",
+      "ウェハ反り",
+      "PE-ALD"
+     ],
+     "paperId": "10.3390/coatings16030302",
+     "titleOriginal": "Deposition Characteristics of SiN Thin Film Deposited by Applying the Chucking Function in a Mono Polar ESC Heater"
+    }
+   ]
+  },
   {
    "id": "2026-12-03-ai",
    "date": "2026-12-03",

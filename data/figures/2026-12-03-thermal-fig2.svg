@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" font-family="sans-serif">
+<rect width="400" height="260" fill="#ffffff" />
+<text x="12" y="26" font-size="18" font-weight="bold" fill="#222">ウェハ内の温度差（中心−端）</text>
+<text x="12" y="52" font-size="16" fill="#555">550℃設定・SiN成膜中</text>
+<text x="12" y="106" font-size="16" fill="#222">ESCなし</text>
+<rect x="120" y="85" width="154" height="30" fill="#c0392b" />
+<rect x="274" y="85" width="22" height="30" fill="#f1948a" />
+<text x="304" y="106" font-size="16" fill="#222">7〜8℃</text>
+<text x="12" y="166" font-size="16" fill="#222">ESCあり</text>
+<rect x="120" y="145" width="44" height="30" fill="#1e8449" />
+<rect x="164" y="145" width="22" height="30" fill="#82e0aa" />
+<text x="194" y="166" font-size="16" fill="#222">2〜3℃</text>
+<line x1="120" y1="190" x2="340" y2="190" stroke="#555" stroke-width="1.5" />
+<line x1="120" y1="190" x2="120" y2="196" stroke="#555" />
+<line x1="230" y1="190" x2="230" y2="196" stroke="#555" />
+<line x1="340" y1="190" x2="340" y2="196" stroke="#555" />
+<text x="120" y="214" font-size="16" text-anchor="middle" fill="#555">0</text>
+<text x="230" y="214" font-size="16" text-anchor="middle" fill="#555">5</text>
+<text x="340" y="214" font-size="16" text-anchor="middle" fill="#555">10℃</text>
+<rect x="12" y="232" width="18" height="14" fill="#f1948a" />
+<rect x="30" y="232" width="18" height="14" fill="#82e0aa" />
+<text x="56" y="245" font-size="16" fill="#555">薄い部分＝報告値の幅</text>
+</svg>
