@@ -1,0 +1,239 @@
+{
+ "id": "2026-12-04-ai",
+ "date": "2026-12-04",
+ "series": "ai",
+ "title": "AWS、Claudeを顧客のデータセンターで提供へ",
+ "lead": [
+  "AWSがClaudeを顧客自身のデータセンターで動かす提供を発表し、Googleは応答が3倍超速い音声AI「Gemini 4 Live」を公開。",
+  "NvidiaのフアンCEOが米上院で証言し、中国へのチップ密輸が起きていると認めつつ会社の直接責任は否定した。",
+  "OpenAI・Anthropic・Googleなど8社が耐量子暗号への早期移行を求め、AIが暗号の世界も動かし始めた。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. AWS、Claudeを顧客自身のデータセンターで動かす提供を発表　初のオンプレミス\n顧客が場所と電力を用意し、AWSが機材と運用を担う。新しいNitro v7でデータはAWSにもAnthropicにも見えないという。\n- **なぜ重要か：** データを外に出せない金融・エネルギー・政府機関でも、最先端モデルを使える道が開く。\n- **確かさ：高**（AWS公式発表と複数報道）\n- 出典：[About Amazon（AWS公式）](https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents)\n\n### 2. NvidiaのフアンCEO、米上院で証言　中国へのチップ密輸は「起きている」と認める\n上院銀行委員会で、Nvidia製チップが中国に密輸されていると思うと述べた。一方で会社の直接責任は否定し、供給網の「漏れ」だとした。\n- **なぜ重要か：** 輸出規制の実効性が議会で問われ、Nvidiaの販売管理や今後の規制強化に影響しうる。\n- **確かさ：中**（公開公聴会を複数社が報道）\n- 出典：[NPR](https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony)\n\n### 3. 続報：OpenAI・Anthropic・Googleなど8社、耐量子暗号への早期移行を求める共同声明\n8社がNISTの耐量子暗号標準へ早く移るよう求めた。米NSAなどはAI企業から暗号に関わる発見の報告を受けたと公表していた。\n- **なぜ重要か：** AIによる暗号研究の進歩が、社会全体の暗号の切り替えを前倒しさせ始めている。\n- **確かさ：高**（8社の声明本文と米政府の声明）\n- 出典：[OpenAI（共同声明）](https://openai.com/index/joint-statement-post-quantum-cryptography/)\n\n### 4. Google、音声AI「Gemini 4 Live」を公開　応答が3倍超速く\n最初の応答まで0.39秒と前世代の3倍超速い。映像の変化を自分から知らせる機能や、70以上の言語の通訳モデルも出した。\n- **なぜ重要か：** 12月10日発売のスマートグラスを前に、目と耳で常に手伝うAIの土台がそろってきた。\n- **確かさ：高**（Google公式ブログ。速度はGoogleの測定）\n- 出典：[Google公式ブログ](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)\n\n### 5. 元Googleのジェフ・ディーン氏の新会社、シード段階で12億ドルを調達\nDiscovery Loopが、AIエージェントで研究を自動化する基盤づくりに12億ドルを集めた。Alphabetも出資し計算資源を出す。\n- **なぜ重要か：** AIで研究そのものを自動化する競争に、トップ研究者と巨額の資金が流れ込んでいる。\n- **確かさ：中**（複数社の報道。公式発表は未確認）\n- 出典：[TechCrunch](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/)\n\n## 注目：AI × データセンター・電力・冷却\n\n### Nvidia、Vera Rubinの出荷が月1,000ラック超に　液冷ラック入りの箱型DCも\nVera Rubinを月1,000ラック超つくる。液冷ラック7台入りのコンテナ「DSX POD」は届いて最短14日で動くとし、2027年初めに出荷する。\n- **なぜ重要か：** 電力・冷却込みで工場出荷する方式が、AIデータセンターの立ち上げを数か月から数週間に縮めうる。\n- **確かさ：高**（Nvidia幹部の発表。数字はNvidia自身のもの）\n- 出典：[Analytics India Magazine](https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month)\n\n## 今日のトレンド\n\nAIは「どこで動かすか」（顧客の施設、液冷コンテナ）と「何を守るか」（輸出規制、暗号）の両面で、現実の制度やインフラとの調整が一気に進んでいる。\n",
+ "items": [
+  {
+   "id": "20261204-ai-01",
+   "category": "モデル・製品",
+   "title": "AWS、Claudeを顧客自身のデータセンターで動かす提供を発表　初のオンプレミス",
+   "summary": "AWSとAnthropicはre:Inventで、Claudeを顧客企業のデータセンター内で動かせるようにすると発表した。顧客は場所と電力を用意し、機材の提供と運用はAWSが担う。新しいNitro v7でデータをAWSにもAnthropicにも見せない仕組みとし、AkbankやPetrobrasなどが導入を検討している。",
+   "why": "データを外に出せない金融・エネルギー・政府機関でも、最先端モデルを使える道が開く。",
+   "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+   "source": "About Amazon（AWS公式）",
+   "keywords": [
+    "Anthropic",
+    "Claude",
+    "AWS",
+    "オンプレミス",
+    "AIエージェント"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "AWSの公式発表で確認し、TechCrunchなど複数社も報じている。",
+    "checks": [
+     "一次情報：About Amazon（AWS公式）の発表",
+     "報道：TechCrunch、Techzineなど複数"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "AWSが発表したClaudeのオンプレミス提供で、顧客企業が用意するものはどれ？",
+     "choices": [
+      "Claudeのモデルの重みを自社で学習する計算資源",
+      "データセンターの場所と電力",
+      "AWSに渡すための全データの複製",
+      "Anthropicの技術者の常駐費用"
+     ],
+     "answer": 1,
+     "explain": "顧客は場所と電力を用意し、機材の提供と運用はAWSが行う。データはAWSにもAnthropicにも見えない仕組みにする。"
+    }
+   ]
+  },
+  {
+   "id": "20261204-ai-02",
+   "category": "規制・政策",
+   "title": "NvidiaのフアンCEO、米上院で証言　中国へのチップ密輸は「起きている」と認める",
+   "summary": "フアン氏は12月3日、米上院銀行委員会の公聴会で証言した。書面では仲介業者Megaspeedの横流しを信じていなかったとしたが、質疑ではNvidia製チップが中国に密輸されていると思うと述べた。ただ、会社の直接の責任は否定し、供給網の「漏れ」だと説明した。",
+   "why": "輸出規制の実効性が議会で問われ、Nvidiaの販売管理や今後の規制強化に影響しうる。",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+   "source": "NPR",
+   "keywords": [
+    "Nvidia",
+    "輸出規制",
+    "米議会",
+    "GPU",
+    "中国AI"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "公開の公聴会を、NPR・ワシントン・ポスト・CNBCなど複数社が伝えている。",
+    "checks": [
+     "一次情報：上院銀行委員会の公開公聴会（議事録は未確認）",
+     "報道：NPR、ワシントン・ポスト、CNBC、NBCなど複数"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "上院公聴会でのフアンCEOの説明として正しいものはどれ？",
+     "choices": [
+      "密輸は一切起きていないと全面否定した",
+      "密輸はNvidia自身が指示したと認めた",
+      "中国向けの販売を全面停止すると約束した",
+      "密輸は起きていると思うが、原因は供給網の「漏れ」で会社の直接責任ではないとした"
+     ],
+     "answer": 3,
+     "explain": "フアン氏は密輸の存在を認めつつ、Nvidiaはサーバーメーカーに売っており、その先での横流しだとして直接の責任は否定した。"
+    }
+   ]
+  },
+  {
+   "id": "20261204-ai-03",
+   "category": "規制・政策",
+   "title": "続報：OpenAI・Anthropic・Googleなど8社、耐量子暗号への早期移行を求める共同声明",
+   "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社が、NISTの耐量子暗号（PQC）標準へできるだけ早く移るよう求める共同声明を出した。直前に米NSA・CISAなどが、複数のAI企業から「使われている暗号の安全性に関わる発見」の報告を受けたと公表していた。新しい点は、政府と大手各社が足並みをそろえて移行を急ぐよう呼びかけたことだ。",
+   "why": "AIによる暗号研究の進歩が、社会全体の暗号の切り替えを前倒しさせ始めている。",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "source": "OpenAI（共同声明）",
+   "keywords": [
+    "耐量子暗号",
+    "AIセキュリティ",
+    "NIST",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "OpenAIとAnthropicのサイトに声明本文が掲載され、米政府機関の声明もある。",
+    "checks": [
+     "一次情報：8社の共同声明、NSA・CISA・国家サイバー長官室の声明",
+     "報道：CNBC、The Recordなど複数",
+     "注意：政府は「差し迫った広範な脅威ではない」としている"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "8社の共同声明が求めた内容はどれ？",
+     "choices": [
+      "NISTの耐量子暗号の標準へ、できるだけ早く移ること",
+      "量子コンピューターの研究を一時停止すること",
+      "AIによる暗号研究の論文を非公開にすること",
+      "政府が新しい独自の暗号方式を作ること"
+     ],
+     "answer": 0,
+     "explain": "声明は、既にあるNISTのPQC標準への移行を急ぐよう組織や政府に呼びかけた。具体的な期限は示していない。"
+    }
+   ]
+  },
+  {
+   "id": "20261204-ai-04",
+   "category": "モデル・製品",
+   "title": "Google、音声AI「Gemini 4 Live」を公開　応答が3倍超速く",
+   "summary": "Googleは音声モデル「Gemini 4 Live」と通訳用の「Gemini 4 Live Translate」を発表した。Gemini 4 Liveは最初の応答まで0.39秒と前世代の3倍超速く、カメラや画面の映像を見て変化があれば自分から知らせる機能も試せる。翻訳は70以上の言語に対応し、Google翻訳やMeetで提供が始まる。",
+   "why": "12月10日発売のスマートグラスを前に、目と耳で常に手伝うAIの土台がそろってきた。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "Google公式ブログ",
+   "keywords": [
+    "Google",
+    "Gemini",
+    "音声AI",
+    "リアルタイム翻訳",
+    "スマートグラス"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Googleの公式ブログで確認した。",
+    "checks": [
+     "一次情報：Google公式ブログ",
+     "報道：Android Headlinesなど複数",
+     "注意：速度の数字はGoogle自身の測定"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Gemini 4 Liveの新しい点として記事が伝えたものはどれ？",
+     "choices": [
+      "文字入力だけに対応した軽量モデルになった",
+      "有料の法人向けだけで提供される",
+      "応答が速くなり、映像の変化を自分から知らせる機能も試せる",
+      "画像生成の専用モデルとして登場した"
+     ],
+     "answer": 2,
+     "explain": "Gemini 4 Liveは応答が前世代の3倍超速く、カメラや画面を見て変化を自分から知らせる機能が加わった。"
+    }
+   ]
+  },
+  {
+   "id": "20261204-ai-05",
+   "category": "ビジネス・投資",
+   "title": "元Googleのジェフ・ディーン氏の新会社、シード段階で12億ドルを調達",
+   "summary": "ディーン氏らが創業した「Discovery Loop」が、シードラウンドで12億ドルを集めた。Radical VenturesとKhosla Venturesが主導し、Alphabetも少数株を持って計算資源を提供する。AIエージェントが人の手をほとんど借りずに実験を回し、研究を自動化する基盤をつくる。",
+   "why": "AIで研究そのものを自動化する競争に、トップ研究者と巨額の資金が流れ込んでいる。",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "source": "TechCrunch",
+   "keywords": [
+    "Discovery Loop",
+    "研究の自動化",
+    "AIエージェント",
+    "資金調達",
+    "Alphabet"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "TechCrunch、The Next Webなど複数社が伝えている（会社の公式発表は未確認）。",
+    "checks": [
+     "報道：TechCrunch、The Next Web、Seeking Alphaなど複数",
+     "注意：評価額は非公表"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Discovery Loopが目指しているものはどれ？",
+     "choices": [
+      "スマホ向けの対話AIアプリ",
+      "AIエージェントが実験を回して研究を自動化する基盤",
+      "AI用の独自半導体の製造",
+      "検索エンジンの開発"
+     ],
+     "answer": 1,
+     "explain": "同社はAIエージェントが人の介入を少なく実験を行い、改善していく研究自動化の基盤をつくるとしている。"
+    }
+   ]
+  },
+  {
+   "id": "20261204-ai-06",
+   "category": "半導体・データセンター",
+   "title": "Nvidia、Vera Rubinの出荷が月1,000ラック超に　液冷ラック入りの箱型DCも",
+   "summary": "NvidiaのIan Buck氏はGTCワシントンで、次世代のVera Rubinラックを月1,000ラック以上つくっており、生産はさらに増えていると述べた。液冷のVera Rubinラック7台を配線・試験済みで収めたコンテナ型「DSX POD」は、届いてから最短14日で動かせるとし、2027年初めに出荷を始める。",
+   "why": "電力・冷却込みで工場出荷する方式が、AIデータセンターの立ち上げを数か月から数週間に縮めうる。",
+   "url": "https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month",
+   "source": "Analytics India Magazine",
+   "keywords": [
+    "Nvidia",
+    "Vera Rubin",
+    "液冷",
+    "データセンター",
+    "GPU"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "NvidiaのBuck氏がGTCワシントンで発表し、複数社が伝えている。",
+    "checks": [
+     "一次情報：GTCワシントンでのNvidia幹部の発言",
+     "報道：Analytics India Magazine、PC Guideなど複数",
+     "注意：出荷数はNvidia自身の数字で、第三者の確認はない"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Nvidiaの「DSX POD」の特徴はどれ？",
+     "choices": [
+      "空冷専用の小型サーバー",
+      "宇宙用の衛星",
+      "スマホ向けのAIチップ",
+      "液冷ラックを配線・試験済みで収め、短期間で動かせるコンテナ"
+     ],
+     "answer": 3,
+     "explain": "DSX PODは液冷のVera Rubinラック7台を工場で配線・試験して収め、届いてから最短14日で稼働できるとしている。"
+    }
+   ]
+  }
+ ]
+}

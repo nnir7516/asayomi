@@ -1,7 +1,98 @@
 {
  "version": 1,
- "updated": "2026-12-03T07:21:01+09:00",
+ "updated": "2026-12-04T07:18:12+09:00",
  "issues": [
+  {
+   "id": "2026-12-04-ai",
+   "date": "2026-12-04",
+   "series": "ai",
+   "title": "AWS、Claudeを顧客のデータセンターで提供へ",
+   "lead": [
+    "AWSがClaudeを顧客自身のデータセンターで動かす提供を発表し、Googleは応答が3倍超速い音声AI「Gemini 4 Live」を公開。",
+    "NvidiaのフアンCEOが米上院で証言し、中国へのチップ密輸が起きていると認めつつ会社の直接責任は否定した。",
+    "OpenAI・Anthropic・Googleなど8社が耐量子暗号への早期移行を求め、AIが暗号の世界も動かし始めた。"
+   ],
+   "items": [
+    {
+     "id": "20261204-ai-01",
+     "category": "モデル・製品",
+     "title": "AWS、Claudeを顧客自身のデータセンターで動かす提供を発表　初のオンプレミス",
+     "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+     "keywords": [
+      "Anthropic",
+      "Claude",
+      "AWS",
+      "オンプレミス",
+      "AIエージェント"
+     ]
+    },
+    {
+     "id": "20261204-ai-02",
+     "category": "規制・政策",
+     "title": "NvidiaのフアンCEO、米上院で証言　中国へのチップ密輸は「起きている」と認める",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+     "keywords": [
+      "Nvidia",
+      "輸出規制",
+      "米議会",
+      "GPU",
+      "中国AI"
+     ]
+    },
+    {
+     "id": "20261204-ai-03",
+     "category": "規制・政策",
+     "title": "続報：OpenAI・Anthropic・Googleなど8社、耐量子暗号への早期移行を求める共同声明",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+     "keywords": [
+      "耐量子暗号",
+      "AIセキュリティ",
+      "NIST",
+      "OpenAI",
+      "Anthropic"
+     ]
+    },
+    {
+     "id": "20261204-ai-04",
+     "category": "モデル・製品",
+     "title": "Google、音声AI「Gemini 4 Live」を公開　応答が3倍超速く",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "keywords": [
+      "Google",
+      "Gemini",
+      "音声AI",
+      "リアルタイム翻訳",
+      "スマートグラス"
+     ]
+    },
+    {
+     "id": "20261204-ai-05",
+     "category": "ビジネス・投資",
+     "title": "元Googleのジェフ・ディーン氏の新会社、シード段階で12億ドルを調達",
+     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+     "keywords": [
+      "Discovery Loop",
+      "研究の自動化",
+      "AIエージェント",
+      "資金調達",
+      "Alphabet"
+     ]
+    },
+    {
+     "id": "20261204-ai-06",
+     "category": "半導体・データセンター",
+     "title": "Nvidia、Vera Rubinの出荷が月1,000ラック超に　液冷ラック入りの箱型DCも",
+     "url": "https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month",
+     "keywords": [
+      "Nvidia",
+      "Vera Rubin",
+      "液冷",
+      "データセンター",
+      "GPU"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-03-thermal",
    "date": "2026-12-03",
