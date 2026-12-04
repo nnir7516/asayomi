@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="sans-serif">
+<rect width="400" height="340" fill="#ffffff" />
+<text x="10" y="24" font-size="18" font-weight="bold" fill="#222">(a) 有機的な樹状流路（試作・実験）</text>
+<rect x="50" y="36" width="300" height="110" fill="#eef3f8" stroke="#555" stroke-width="2" />
+<g fill="none" stroke="#1f6fb2" stroke-linecap="round">
+<path d="M50 91 C90 91 110 91 140 91" stroke-width="10" />
+<path d="M140 91 C165 70 180 58 200 52" stroke-width="6" />
+<path d="M140 91 C165 112 180 124 200 130" stroke-width="6" />
+<path d="M140 91 C170 91 185 91 200 91" stroke-width="5" />
+<path d="M200 52 C230 58 245 70 260 91" stroke-width="6" />
+<path d="M200 130 C230 124 245 112 260 91" stroke-width="6" />
+<path d="M200 91 C230 91 245 91 260 91" stroke-width="5" />
+<path d="M170 66 C178 78 188 84 200 91" stroke-width="3" />
+<path d="M170 116 C178 104 188 98 200 91" stroke-width="3" />
+<path d="M200 91 C212 84 222 78 230 66" stroke-width="3" />
+<path d="M200 91 C212 98 222 104 230 116" stroke-width="3" />
+<path d="M260 91 C290 91 320 91 350 91" stroke-width="10" />
+</g>
+<text x="4" y="86" font-size="16" fill="#222">入口</text>
+<text x="356" y="86" font-size="16" fill="#222">出口</text>
+<text x="10" y="180" font-size="18" font-weight="bold" fill="#222">(b) 直線化した再構成（計算のみ）</text>
+<rect x="50" y="192" width="300" height="110" fill="#eef3f8" stroke="#555" stroke-width="2" />
+<g fill="none" stroke="#c0392b" stroke-linecap="square">
+<polyline points="50,247 140,247" stroke-width="10" />
+<polyline points="140,247 170,208 200,208" stroke-width="6" />
+<polyline points="140,247 170,286 200,286" stroke-width="6" />
+<polyline points="140,247 260,247" stroke-width="3" />
+<polyline points="200,208 230,208 260,247" stroke-width="6" />
+<polyline points="200,286 230,286 260,247" stroke-width="6" />
+<polyline points="170,208 200,247 230,208" stroke-width="3" />
+<polyline points="170,286 200,247 230,286" stroke-width="3" />
+<polyline points="260,247 350,247" stroke-width="10" />
+</g>
+<text x="4" y="242" font-size="16" fill="#222">入口</text>
+<text x="356" y="242" font-size="16" fill="#222">出口</text>
+<text x="10" y="330" font-size="16" fill="#444">流路幅を工具径に合わせ3種類に統一</text>
+</svg>

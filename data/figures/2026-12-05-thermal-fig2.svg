@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" font-family="sans-serif">
+<rect width="400" height="330" fill="#ffffff" />
+<text x="10" y="26" font-size="18" font-weight="bold" fill="#222">熱の通り道（厚さ方向の断面）</text>
+<rect x="20" y="44" width="240" height="56" fill="#f6d7a7" stroke="#8a5a00" stroke-width="2" />
+<text x="40" y="63" font-size="16" fill="#222">パウチ電池（不均一に発熱）</text>
+<rect x="20" y="100" width="240" height="18" fill="#c9c9c9" stroke="#555" stroke-width="1.5" />
+<text x="270" y="115" font-size="16" fill="#222">TIM＋接触</text>
+<rect x="20" y="118" width="240" height="62" fill="#d5dde6" stroke="#555" stroke-width="2" />
+<rect x="40" y="136" width="30" height="26" fill="#1f6fb2" />
+<rect x="105" y="136" width="30" height="26" fill="#1f6fb2" />
+<rect x="170" y="136" width="30" height="26" fill="#1f6fb2" />
+<text x="270" y="155" font-size="16" fill="#222">冷却板(Al)</text>
+<text x="270" y="176" font-size="16" fill="#1f6fb2">青＝流路</text>
+<g stroke="#c0392b" stroke-width="3" fill="#c0392b">
+<line x1="85" y1="82" x2="85" y2="128" /><polygon points="79,124 91,124 85,134" />
+<line x1="150" y1="82" x2="150" y2="128" /><polygon points="144,124 156,124 150,134" />
+<line x1="215" y1="82" x2="215" y2="128" /><polygon points="209,124 221,124 215,134" />
+</g>
+<text x="270" y="72" font-size="16" fill="#c0392b">赤＝熱の流れ</text>
+<line x1="10" y1="200" x2="390" y2="200" stroke="#aaa" stroke-width="1" />
+<text x="10" y="226" font-size="18" font-weight="bold" fill="#222">界面抵抗で最適な流路が変わる</text>
+<text x="10" y="256" font-size="16" fill="#222">抵抗が小さい → 細い枝を多く</text>
+<text x="10" y="282" font-size="16" fill="#222">抵抗が大きい → 太く少ない流路</text>
+<text x="10" y="312" font-size="16" fill="#666">※冷却液の温度では差が見えない</text>
+</svg>

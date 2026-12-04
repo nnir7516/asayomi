@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="sans-serif">
+<rect width="400" height="300" fill="#ffffff" />
+<text x="8" y="26" font-size="18" font-weight="bold" fill="#222">T24：最大温度上昇（入口基準）</text>
+<line x1="80" y1="50" x2="80" y2="250" stroke="#555" stroke-width="1.5" />
+<text x="8" y="79" font-size="16" fill="#222">0.1 g/s</text><rect x="80" y="58" width="209.9" height="30" fill="#1f6fb2" /><text x="295.9" y="79" font-size="16" fill="#222">6.77℃</text><text x="8" y="129" font-size="16" fill="#222">1.5 g/s</text><rect x="80" y="108" width="191.6" height="30" fill="#1f6fb2" /><text x="277.6" y="129" font-size="16" fill="#222">6.18℃</text><text x="8" y="179" font-size="16" fill="#222">3.0 g/s</text><rect x="80" y="158" width="182.0" height="30" fill="#1f6fb2" /><text x="268.0" y="179" font-size="16" fill="#222">5.87℃</text><text x="8" y="229" font-size="16" fill="#222">4.5 g/s</text><rect x="80" y="208" width="172.4" height="30" fill="#1f6fb2" /><text x="258.4" y="229" font-size="16" fill="#222">5.56℃</text>
+<text x="8" y="282" font-size="16" fill="#444">冷却液の流量（設定値）、試作板1枚</text>
+</svg>
