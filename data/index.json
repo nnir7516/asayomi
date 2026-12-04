@@ -1,7 +1,92 @@
 {
  "version": 1,
- "updated": "2026-12-04T07:18:12+09:00",
+ "updated": "2026-12-05T07:17:58+09:00",
  "issues": [
+  {
+   "id": "2026-12-05-ai",
+   "date": "2026-12-05",
+   "series": "ai",
+   "title": "OpenAIの売上が目標に届かずとWSJ報道、AI株が下落",
+   "lead": [
+    "未確認：OpenAIの年換算売上が社内目標を約2割下回るとWSJが報じ、AI株が世界的に下落。",
+    "米政府のAIタスクフォースが大手6社に年末までの安全チーム・外部監査人の期限を設定、議会は対中チップ規制を国防権限法へ。",
+    "Cognitionが評価額780億ドルで30億ドル超を調達、Anthropicは12月21日からナスダック100入り。"
+   ],
+   "items": [
+    {
+     "id": "20261205-ai-01",
+     "category": "ビジネス・投資",
+     "title": "未確認：OpenAI、10〜12月期の売上目標に約2割届かずとWSJ報道　AI株が世界で下落",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+     "keywords": [
+      "OpenAI",
+      "売上",
+      "GPT-6.2",
+      "AI株"
+     ]
+    },
+    {
+     "id": "20261205-ai-02",
+     "category": "規制・政策",
+     "title": "米政府のAIタスクフォース、大手6社に安全対策の初の期限　年末までに外部監査人",
+     "url": "https://politicalwire.com/2026/12/04/trump-ai-task-force-sets-first-safety-control-deadlines/",
+     "keywords": [
+      "AI安全",
+      "ホワイトハウス",
+      "外部監査",
+      "自主協定"
+     ]
+    },
+    {
+     "id": "20261205-ai-03",
+     "category": "規制・政策",
+     "title": "米議会、対中AI半導体の規制3法案を国防権限法に盛り込む方向",
+     "url": "https://oodaloop.com/briefs/technology/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs/",
+     "keywords": [
+      "輸出規制",
+      "中国AI",
+      "NDAA",
+      "半導体製造装置"
+     ]
+    },
+    {
+     "id": "20261205-ai-04",
+     "category": "ビジネス・投資",
+     "title": "AIコーディングのCognition、30億ドル超を調達　評価額780億ドルに",
+     "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+     "keywords": [
+      "Cognition",
+      "Devin",
+      "AIコーディング",
+      "資金調達"
+     ]
+    },
+    {
+     "id": "20261205-ai-05",
+     "category": "ビジネス・投資",
+     "title": "Anthropic、12月21日からナスダック100の構成銘柄に",
+     "url": "https://www.streetinsider.com/Corporate+News/Anthropic+to+join+Nasdaq-100+Index+in+December+reconstitution/27436574.html",
+     "keywords": [
+      "Anthropic",
+      "ナスダック100",
+      "株式市場",
+      "上場"
+     ]
+    },
+    {
+     "id": "20261205-ai-06",
+     "category": "半導体・データセンター",
+     "title": "SpaceX、テキサスのAIデータセンターにBloomの燃料電池4.3GW分を計画",
+     "url": "https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/",
+     "keywords": [
+      "データセンター",
+      "燃料電池",
+      "電力",
+      "SpaceX"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-04-ai",
    "date": "2026-12-04",

@@ -1,0 +1,230 @@
+{
+ "id": "2026-12-05-ai",
+ "date": "2026-12-05",
+ "series": "ai",
+ "title": "OpenAIの売上が目標に届かずとWSJ報道、AI株が下落",
+ "lead": [
+  "未確認：OpenAIの年換算売上が社内目標を約2割下回るとWSJが報じ、AI株が世界的に下落。",
+  "米政府のAIタスクフォースが大手6社に年末までの安全チーム・外部監査人の期限を設定、議会は対中チップ規制を国防権限法へ。",
+  "Cognitionが評価額780億ドルで30億ドル超を調達、Anthropicは12月21日からナスダック100入り。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. 未確認：OpenAI、10〜12月期の売上目標に約2割届かずとWSJ報道　AI株が世界で下落\nWSJによると、OpenAIの年換算売上は11月末で約500億ドルと社内目標を約2割下回った。GPT-6.2の伸び悩みが背景とされ、4日はAI株が世界的に下落。\n\n**なぜ重要か：** AI投資を支える成長の前提が揺らぐ。\n\n**確かさ：** 低（WSJの単独報道。OpenAIは未コメント）\n\n出典：[Bloomberg（WSJ報道を引用）](https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says)\n\n### 2. 米政府のAIタスクフォース、大手6社に安全対策の初の期限　年末までに外部監査人\n米政府のAIタスクフォースと自主協定の署名6社が、12月31日までに社内安全チームと外部監査人をそろえることで合意。\n\n**なぜ重要か：** あいまいだった自主協定に初めて期限が付いた。\n\n**確かさ：** 中（Semaforほか複数が報道。罰則なし）\n\n出典：[Political Wire（Semafor報道を引用）](https://politicalwire.com/2026/12/04/trump-ai-task-force-sets-first-safety-control-deadlines/)\n\n### 3. 米議会、対中AI半導体の規制3法案を国防権限法に盛り込む方向\n上院銀行委員長が12月3日、対中チップ規制3法案を国防権限法に入れることを了承。チップの所在追跡や、同盟国の装置規制の足並みも求める。\n\n**なぜ重要か：** 日本の装置メーカーにも影響しうる。\n\n**確かさ：** 中（Bloombergの報道を複数社が伝える）\n\n出典：[OODAloop（Bloomberg報道を引用）](https://oodaloop.com/briefs/technology/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs/)\n\n### 4. AIコーディングのCognition、30億ドル超を調達　評価額780億ドルに\n「Devin」のCognitionが評価額780億ドルで30億ドル超を調達。年換算売上は14億ドル超に。\n\n**なぜ重要か：** 資金はAIコーディングに集まり続けている。\n\n**確かさ：** 高（同社の公式発表）\n\n出典：[TechCrunch](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)\n\n### 5. Anthropic、12月21日からナスダック100の構成銘柄に\nナスダックが12月3日、Anthropicを12月21日から指数に加えると発表。指数連動の買いは120億ドル超との予想も。\n\n**なぜ重要か：** 株の需要と注目度がさらに高まる。\n\n**確かさ：** 高（ナスダックの公式発表）\n\n出典：[StreetInsider（ナスダック発表）](https://www.streetinsider.com/Corporate+News/Anthropic+to+join+Nasdaq-100+Index+in+December+reconstitution/27436574.html)\n\n## 注目：AI × データセンター・電力・冷却\n\n### SpaceX、テキサスのAIデータセンターにBloomの燃料電池4.3GW分を計画\nSpaceXのテキサス州への許可申請に、スターベースのデータセンター用としてBloomの燃料電池約4.3GW分が記載。天然ガスで現地発電する。\n\n**なぜ重要か：** 送電網を待たず自前で発電する流れが加速。\n\n**確かさ：** 中（申請書の内容を複数社が報道）\n\n出典：[POWER Magazine](https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/)\n\n## 今日のトレンドを一文で\nOpenAIの売上不安でAI株が揺れる一方、資金は成果の見える分野へ集まり、米政府は安全と輸出管理に「期限」と「法律」を付け始めています。\n",
+ "items": [
+  {
+   "category": "ビジネス・投資",
+   "title": "未確認：OpenAI、10〜12月期の売上目標に約2割届かずとWSJ報道　AI株が世界で下落",
+   "summary": "米WSJは12月3日、OpenAIの年換算売上高が11月末時点で約500億ドルにとどまり、社内の四半期目標を約20%下回っていると報じた。最新モデルGPT-6.2の伸び悩みやAnthropicとの競争が背景とされる。報道を受けて4日はNvidiaが8%超下がるなど、AI関連株が世界的に売られた。",
+   "why": "AIへの巨額投資を支える「売上が急増し続ける」という前提に疑問符が付き、市場全体の評価に響くため。",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+   "source": "Bloomberg（WSJ報道を引用）",
+   "keywords": [
+    "OpenAI",
+    "売上",
+    "GPT-6.2",
+    "AI株"
+   ],
+   "credibility": {
+    "level": "低",
+    "summary": "WSJの関係者取材による単独報道で、OpenAIの公式発表はない。",
+    "checks": [
+     "一次情報：なし（OpenAIはコメントせず）",
+     "報道：WSJが報じ、Bloombergなどは引用のみ"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "WSJの報道で、OpenAIの売上が目標に届かない理由として挙げられたのは？",
+     "choices": [
+      "データセンターの停電",
+      "GPT-6.2の伸び悩みと競争",
+      "政府による利用禁止",
+      "価格の大幅値上げ"
+     ],
+     "answer": 1,
+     "explain": "報道では、最新モデルGPT-6.2の出だしの鈍さやAnthropicとの競争が背景とされました。"
+    }
+   ],
+   "id": "20261205-ai-01"
+  },
+  {
+   "category": "規制・政策",
+   "title": "米政府のAIタスクフォース、大手6社に安全対策の初の期限　年末までに外部監査人",
+   "summary": "ホワイトハウスのAIタスクフォースと、自主的なAI協定に署名したSpaceX・Google・Meta・Nvidia・OpenAI・Anthropicの6社が、初めて期限付きの目標を決めた。12月31日までに社内の安全チームを置き、外部の監査人を雇う。2027年1月31日までに社内統制の最低基準と取締役会レベルの点検も整える。",
+   "why": "これまで中身があいまいだった自主協定に初めて日付が入り、守れたかを外から確かめられるようになるため。",
+   "url": "https://politicalwire.com/2026/12/04/trump-ai-task-force-sets-first-safety-control-deadlines/",
+   "source": "Political Wire（Semafor報道を引用）",
+   "keywords": [
+    "AI安全",
+    "ホワイトハウス",
+    "外部監査",
+    "自主協定"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "Semaforが最初に報じ、複数のメディアが伝えている。罰則はなく、対象分野の定義も未確定。",
+    "checks": [
+     "一次情報：ホワイトハウス声明に触れる報道はあるが原文は未確認",
+     "報道：Semaforほか複数社"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "今回決まった期限について正しいものは？",
+     "choices": [
+      "守らない企業には罰金が科される",
+      "対象はOpenAIとAnthropicの2社だけ",
+      "年末までに安全チームと外部監査人をそろえる",
+      "議会が法律として可決した"
+     ],
+     "answer": 2,
+     "explain": "12月31日までに社内安全チームと外部監査人をそろえる目標です。あくまで自主的な約束で、罰則はありません。"
+    }
+   ],
+   "id": "20261205-ai-02"
+  },
+  {
+   "category": "規制・政策",
+   "title": "米議会、対中AI半導体の規制3法案を国防権限法に盛り込む方向",
+   "summary": "米上院銀行委員会のティム・スコット委員長は12月3日、対中国のAI半導体輸出を厳しくする3法案を国防権限法（NDAA）に入れることを了承したとBloombergが報じた。議会の監督を強める「AI Overwatch法」、チップの所在追跡を求める「Chip Security法」、同盟国にも製造装置の規制をそろえさせる「MATCH法」が対象。",
+   "why": "成立すればNvidiaなどの最先端チップの対中販売や、東京エレクトロンなど日本の装置メーカーにも影響が及ぶため。",
+   "url": "https://oodaloop.com/briefs/technology/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs/",
+   "source": "OODAloop（Bloomberg報道を引用）",
+   "keywords": [
+    "輸出規制",
+    "中国AI",
+    "NDAA",
+    "半導体製造装置"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "Bloombergの報道を複数のメディアが伝えている。法案の最終文言は未公表。",
+    "checks": [
+     "一次情報：議会の公式文書は未確認",
+     "報道：Bloombergほか複数社"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "3法案のうち「MATCH法」のねらいは？",
+     "choices": [
+      "国内のAI研究に補助金を出す",
+      "同盟国にも製造装置の輸出規制をそろえさせる",
+      "AIチャットボットの年齢確認を義務づける",
+      "データセンターの電気代を下げる"
+     ],
+     "answer": 1,
+     "explain": "MATCH法は、ASMLや東京エレクトロンなど同盟国の装置メーカーにも米国並みの規制を求めるものです。"
+    }
+   ],
+   "id": "20261205-ai-03"
+  },
+  {
+   "category": "ビジネス・投資",
+   "title": "AIコーディングのCognition、30億ドル超を調達　評価額780億ドルに",
+   "summary": "AIエージェント「Devin」を開発する米Cognitionは12月3日、評価額780億ドルで30億ドル超を調達したと発表した。Founders FundやGeneral Catalystなどが出資。9月の調達（評価額480億ドル）から3か月で評価が大きく上がり、年換算売上高は約9億ドルから14億ドル超に伸びたという。",
+   "why": "OpenAIの売上不安が出る一方で、成果が見えやすいAIコーディング分野には資金が集まり続けていることを示すため。",
+   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "source": "TechCrunch",
+   "keywords": [
+    "Cognition",
+    "Devin",
+    "AIコーディング",
+    "資金調達"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Cognitionの公式発表（Xへの投稿）で確認。",
+    "checks": [
+     "一次情報：Cognition公式アカウントの発表",
+     "報道：TechCrunch、Investing.comなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Cognitionが今回の発表で示した事業の伸びは？",
+     "choices": [
+      "社員数が10倍になった",
+      "年換算売上高が14億ドルを超えた",
+      "株式を上場した",
+      "SpaceXに買収された"
+     ],
+     "answer": 1,
+     "explain": "9月から年換算売上高が約9億ドルから14億ドル超に伸びたとしています。"
+    }
+   ],
+   "id": "20261205-ai-04"
+  },
+  {
+   "category": "ビジネス・投資",
+   "title": "Anthropic、12月21日からナスダック100の構成銘柄に",
+   "summary": "米ナスダックは12月3日、Anthropicが年1回の入れ替えに合わせ、12月21日の取引開始前からナスダック100指数に加わると発表した。上場から日の浅い企業を早く入れる「ファストエントリー」の条件を満たした。JPMorganのアナリストは、指数連動の買いが120億ドルを超えると見込む。",
+   "why": "指数に連動する投資信託などが自動的に株を買うため、Anthropic株の需要と注目度が一段と高まるため。",
+   "url": "https://www.streetinsider.com/Corporate+News/Anthropic+to+join+Nasdaq-100+Index+in+December+reconstitution/27436574.html",
+   "source": "StreetInsider（ナスダック発表）",
+   "keywords": [
+    "Anthropic",
+    "ナスダック100",
+    "株式市場",
+    "上場"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "ナスダックの公式発表で確認。",
+    "checks": [
+     "一次情報：ナスダックのプレスリリース",
+     "報道：Seeking Alpha、Yahoo Financeなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Anthropicが上場から間もなくナスダック100に入れる理由は？",
+     "choices": [
+      "ファストエントリーの条件を満たしたため",
+      "政府が指定したため",
+      "Nvidiaが推薦したため",
+      "売上高が世界一になったため"
+     ],
+     "answer": 0,
+     "explain": "上場後の短い期間でも条件を満たせば加われる「ファストエントリー」の規則によるものです。"
+    }
+   ],
+   "id": "20261205-ai-05"
+  },
+  {
+   "category": "半導体・データセンター",
+   "title": "SpaceX、テキサスのAIデータセンターにBloomの燃料電池4.3GW分を計画",
+   "summary": "SpaceXがテキサス州の規制当局に出した大気許可の申請に、スターベースのデータセンター用としてBloom Energyの燃料電池約4.3GW分が記載されていることが分かった。Bloombergが最初に報じた。事業費は約240億ドルとされ、送電網に頼らず天然ガスで現地発電する。",
+   "why": "送電網の接続待ちを避けるため、データセンターが自前の発電設備を持つ流れが一段と大きくなっていることを示すため。",
+   "url": "https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/",
+   "source": "POWER Magazine",
+   "keywords": [
+    "データセンター",
+    "燃料電池",
+    "電力",
+    "SpaceX"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "許可申請書の記載を複数の報道が伝えている。契約の有無や金額は未確定。",
+    "checks": [
+     "一次情報：テキサス州環境品質委員会への申請書（原本は未確認）",
+     "報道：Bloomberg、POWER、DCDなど複数社"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "今回わかったSpaceXの計画の特徴は？",
+     "choices": [
+      "原子力発電所を新設する",
+      "天然ガスの燃料電池で現地発電する",
+      "海水で冷却する海上データセンター",
+      "太陽光だけで動かす"
+     ],
+     "answer": 1,
+     "explain": "Bloomの固体酸化物形燃料電池で、天然ガスから現地で電気を作る計画です。"
+    }
+   ],
+   "id": "20261205-ai-06"
+  }
+ ]
+}
