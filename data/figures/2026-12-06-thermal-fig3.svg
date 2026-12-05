@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="sans-serif">
+<rect width="400" height="320" fill="#ffffff" />
+<text x="20" y="26" font-size="18" font-weight="bold" fill="#111">熱の通り道と膜の位置（例）</text>
+<rect x="20" y="44" width="230" height="30" fill="#bfdbfe" stroke="#1e3a8a" />
+<text x="258" y="65" font-size="16" fill="#111">コールドプレート</text>
+<rect x="20" y="74" width="230" height="12" fill="#fde68a" />
+<text x="258" y="88" font-size="16" fill="#111">TIM</text>
+<rect x="20" y="86" width="230" height="84" fill="#e5e7eb" stroke="#6b7280" />
+<text x="258" y="134" font-size="16" fill="#111">Siチップ</text>
+<rect x="20" y="170" width="230" height="30" fill="#fecaca" />
+<text x="258" y="190" font-size="16" fill="#111">配線層(BEOL)</text>
+<rect x="20" y="200" width="230" height="8" fill="#2563eb" />
+<text x="258" y="214" font-size="16" fill="#2563eb">ダイヤモンド膜</text>
+<g fill="#9ca3af"><circle cx="45" cy="216" r="7" /><circle cx="95" cy="216" r="7" /><circle cx="145" cy="216" r="7" /><circle cx="195" cy="216" r="7" /><circle cx="235" cy="216" r="7" /></g>
+<rect x="20" y="224" width="230" height="26" fill="#d1fae5" stroke="#065f46" />
+<text x="258" y="243" font-size="16" fill="#111">パッケージ基板</text>
+<circle cx="135" cy="188" r="8" fill="#dc2626" />
+<g stroke="#dc2626" stroke-width="3" fill="none">
+<line x1="125" y1="204" x2="52" y2="204" /><line x1="145" y1="204" x2="218" y2="204" />
+<line x1="60" y1="166" x2="60" y2="96" /><line x1="135" y1="176" x2="135" y2="96" /><line x1="210" y1="166" x2="210" y2="96" />
+</g>
+<g fill="#dc2626"><polygon points="44,204 54,198 54,210" /><polygon points="226,204 216,198 216,210" /><polygon points="60,88 54,98 66,98" /><polygon points="135,88 129,98 141,98" /><polygon points="210,88 204,98 216,98" /></g>
+<text x="20" y="280" font-size="16" fill="#333">配線の局所発熱(赤丸)を膜で横に広げ、</text>
+<text x="20" y="302" font-size="16" fill="#333">Siを通して冷却側へ逃がすイメージ</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="sans-serif">
+<rect width="400" height="320" fill="#ffffff" />
+<text x="20" y="26" font-size="18" font-weight="bold" fill="#111">TDTR測定の試料構成</text>
+<text x="20" y="56" font-size="16" fill="#333">レーザー（加熱と測温）</text>
+<line x1="200" y1="62" x2="200" y2="76" stroke="#dc2626" stroke-width="3" />
+<polygon points="193,74 207,74 200,80" fill="#dc2626" />
+<rect x="20" y="80" width="230" height="22" fill="#9ca3af" />
+<text x="258" y="97" font-size="16" fill="#111">Al膜 約80nm</text>
+<rect x="20" y="102" width="230" height="112" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1" />
+<g stroke="#1e3a8a" stroke-width="1">
+<line x1="20" y1="134" x2="250" y2="134" />
+<line x1="32" y1="102" x2="32" y2="134" /><line x1="46" y1="102" x2="46" y2="134" /><line x1="58" y1="102" x2="58" y2="134" /><line x1="72" y1="102" x2="72" y2="134" /><line x1="86" y1="102" x2="86" y2="134" /><line x1="98" y1="102" x2="98" y2="134" /><line x1="112" y1="102" x2="112" y2="134" /><line x1="126" y1="102" x2="126" y2="134" /><line x1="140" y1="102" x2="140" y2="134" /><line x1="152" y1="102" x2="152" y2="134" /><line x1="166" y1="102" x2="166" y2="134" /><line x1="180" y1="102" x2="180" y2="134" /><line x1="194" y1="102" x2="194" y2="134" /><line x1="208" y1="102" x2="208" y2="134" /><line x1="222" y1="102" x2="222" y2="134" /><line x1="236" y1="102" x2="236" y2="134" />
+<line x1="70" y1="134" x2="62" y2="214" /><line x1="130" y1="134" x2="138" y2="214" /><line x1="192" y1="134" x2="200" y2="214" />
+</g>
+<text x="258" y="124" font-size="16" fill="#1e3a8a">核生成側</text>
+<text x="258" y="162" font-size="16" fill="#111">ダイヤモンド膜</text>
+<text x="258" y="182" font-size="16" fill="#111">760/1000nm</text>
+<text x="258" y="206" font-size="16" fill="#1e3a8a">成長側</text>
+<rect x="20" y="214" width="230" height="22" fill="#fde68a" />
+<text x="258" y="231" font-size="16" fill="#111">カプトンテープ</text>
+<rect x="20" y="236" width="230" height="28" fill="#e5e7eb" stroke="#6b7280" stroke-width="1" />
+<text x="258" y="256" font-size="16" fill="#111">ガラス基板</text>
+<text x="20" y="292" font-size="16" fill="#333">Siから剥がして裏返し、</text>
+<text x="20" y="312" font-size="16" fill="#333">細かい粒の多い核生成側を測定</text>
+</svg>
