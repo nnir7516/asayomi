@@ -1,7 +1,81 @@
 {
  "version": 1,
- "updated": "2026-12-05T07:20:15+09:00",
+ "updated": "2026-12-06T07:18:24+09:00",
  "issues": [
+  {
+   "id": "2026-12-06-ai",
+   "date": "2026-12-06",
+   "series": "ai",
+   "title": "Nvidia、四半期報告書の提出を延期　内部統制に「重大な欠陥」",
+   "lead": [
+    "Nvidiaが四半期報告書の提出を遅らせ、フアンCEOを巡る調査に関連して内部統制の「重大な欠陥」2件を開示した。",
+    "EUがAI法に基づきOpenAIとAnthropicへの正式調査を準備とBloombergが報じた（欧州委員会は未確認）。",
+    "米控訴裁がOpenAIへのニュース社の訴えを復活させ、GoogleとインドSoket AIはオープンモデルを公開した。"
+   ],
+   "items": [
+    {
+     "id": "20261206-ai-01",
+     "category": "ビジネス・投資",
+     "title": "続報：Nvidia、四半期報告書の提出を延期　内部統制に「重大な欠陥」2件",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm",
+     "keywords": [
+      "Nvidia",
+      "内部統制",
+      "SEC",
+      "企業統治"
+     ]
+    },
+    {
+     "id": "20261206-ai-02",
+     "category": "規制・政策",
+     "title": "未確認：EU、AI法でOpenAIとAnthropicへの正式調査を準備とBloomberg報道",
+     "url": "https://dealroom.co/news/179106-eu-readies-formal-ai-act-probes-into-anthropic-and-openai/",
+     "keywords": [
+      "EU AI法",
+      "欧州委員会",
+      "OpenAI",
+      "Anthropic",
+      "AIエージェント"
+     ]
+    },
+    {
+     "id": "20261206-ai-03",
+     "category": "規制・政策",
+     "title": "米控訴裁、OpenAIへのニュース社の訴えを復活　著者名などの削除が争点",
+     "url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/",
+     "keywords": [
+      "OpenAI",
+      "著作権",
+      "AI学習",
+      "訴訟"
+     ]
+    },
+    {
+     "id": "20261206-ai-04",
+     "category": "モデル・製品",
+     "title": "Google、医療向けオープンモデル「MedGemma 2」を公開",
+     "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+     "keywords": [
+      "Google",
+      "MedGemma",
+      "医療AI",
+      "オープンウェイト"
+     ]
+    },
+    {
+     "id": "20261206-ai-05",
+     "category": "モデル・製品",
+     "title": "インドのSoket AI、自国製の基盤モデル「EKA-1」の重みを公開",
+     "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission",
+     "keywords": [
+      "インド",
+      "ソブリンAI",
+      "オープンウェイト",
+      "基盤モデル"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-05-thermal",
    "date": "2026-12-05",
