@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="sans-serif">
+<rect x="0" y="0" width="400" height="300" fill="#ffffff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">解析した流路（側面図）</text>
+<line x1="60" y1="60" x2="340" y2="60" stroke="#555" stroke-width="1.5" />
+<line x1="60" y1="54" x2="60" y2="66" stroke="#555" stroke-width="1.5" />
+<line x1="340" y1="54" x2="340" y2="66" stroke="#555" stroke-width="1.5" />
+<text x="200" y="52" font-size="16" text-anchor="middle" fill="#333">長さ 60 mm</text>
+<rect x="60" y="72" width="280" height="70" fill="#d6ecfa" stroke="#3a7ca5" stroke-width="2" />
+<text x="200" y="113" font-size="16" text-anchor="middle" fill="#1d4e6e">HFE-7100（液）</text>
+<rect x="60" y="142" width="280" height="24" fill="#f0c08f" stroke="#b5651d" stroke-width="2" />
+<text x="200" y="160" font-size="16" text-anchor="middle" fill="#6b3a0a">銅基板</text>
+<line x1="10" y1="107" x2="52" y2="107" stroke="#3a7ca5" stroke-width="3" />
+<polygon points="52,101 60,107 52,113" fill="#3a7ca5" />
+<text x="10" y="94" font-size="16" fill="#1d4e6e">入口</text>
+<line x1="344" y1="107" x2="384" y2="107" stroke="#3a7ca5" stroke-width="3" />
+<polygon points="384,101 392,107 384,113" fill="#3a7ca5" />
+<text x="350" y="94" font-size="16" fill="#1d4e6e">出口</text>
+<g stroke="#d62728" stroke-width="3" fill="#d62728">
+<line x1="100" y1="200" x2="100" y2="178" /><polygon points="94,180 100,170 106,180" />
+<line x1="160" y1="200" x2="160" y2="178" /><polygon points="154,180 160,170 166,180" />
+<line x1="240" y1="200" x2="240" y2="178" /><polygon points="234,180 240,170 246,180" />
+<line x1="300" y1="200" x2="300" y2="178" /><polygon points="294,180 300,170 306,180" />
+</g>
+<text x="200" y="226" font-size="16" text-anchor="middle" fill="#a01818">底面を一定温度 Tb に保つ</text>
+<text x="200" y="250" font-size="16" text-anchor="middle" fill="#333">Tb＝340〜420 K（飽和 339 K）</text>
+<text x="200" y="282" font-size="16" text-anchor="middle" fill="#333">流路断面 3×3 mm／銅 1 mm 厚</text>
+</svg>

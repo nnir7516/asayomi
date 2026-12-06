@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="sans-serif">
+<rect x="0" y="0" width="400" height="340" fill="#ffffff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">Re による2つの遷移の道筋</text>
+<text x="20" y="60" font-size="16" fill="#1f5fa8" font-weight="bold">低Re（1000〜2000）：液枯れ型</text>
+<rect x="20" y="72" width="360" height="50" fill="#d6ecfa" stroke="#3a7ca5" stroke-width="2" />
+<rect x="220" y="73" width="159" height="48" fill="#e2e2e2" />
+<g fill="#ffffff" stroke="#3a7ca5" stroke-width="1.5">
+<circle cx="45" cy="112" r="7" /><circle cx="75" cy="108" r="10" /><circle cx="110" cy="111" r="8" />
+<circle cx="145" cy="105" r="13" /><circle cx="185" cy="104" r="14" />
+</g>
+<text x="300" y="103" font-size="16" text-anchor="middle" fill="#444">乾いた壁面</text>
+<line x1="20" y1="122" x2="380" y2="122" stroke="#d62728" stroke-width="4" />
+<text x="20" y="148" font-size="16" fill="#333">上流で液が蒸発し、下流に液が届かない</text>
+<text x="20" y="192" font-size="16" fill="#c2570c" font-weight="bold">高Re（3000〜5000）：蒸気伸長型</text>
+<rect x="20" y="204" width="360" height="50" fill="#d6ecfa" stroke="#3a7ca5" stroke-width="2" />
+<g fill="#ffffff" stroke="#3a7ca5" stroke-width="1.5">
+<rect x="36" y="238" width="60" height="14" rx="7" />
+<rect x="110" y="234" width="100" height="18" rx="9" />
+<rect x="224" y="230" width="150" height="22" rx="10" />
+</g>
+<line x1="20" y1="254" x2="380" y2="254" stroke="#d62728" stroke-width="4" />
+<text x="20" y="280" font-size="16" fill="#333">細長い蒸気塊が壁に張り付き膜になる</text>
+<text x="200" y="322" font-size="16" text-anchor="middle" fill="#666">流れは左→右、赤線が加熱壁</text>
+</svg>

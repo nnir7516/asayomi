@@ -1,7 +1,36 @@
 {
  "version": 1,
- "updated": "2026-12-07T07:18:35+09:00",
+ "updated": "2026-12-07T07:21:44+09:00",
  "issues": [
+  {
+   "id": "2026-12-07-thermal",
+   "date": "2026-12-07",
+   "series": "thermal",
+   "title": "流量を上げると限界熱流束が下がる？ ミニチャネル沸騰の2つの崩れ方",
+   "lead": [
+    "3 mm角・長さ60 mmの銅底ミニチャネルでHFE-7100の飽和流動沸騰を3次元CFDで解析し、入口Reによって沸騰の崩れ方が2通りに分かれることを示した（2026年公開、IJHMT掲載）。",
+    "低Re（1000〜2000）は下流の液枯れで乾き、CHFは約12.1・11.7 kW/m²。高Re（3000〜5000）は蒸気が引き伸ばされて膜になり、CHFは約9.6→8.0 kW/m²とReとともに下がった。",
+    "二相コールドプレートでは「流量を増やせば安全」とは限らず、壁の乾き方まで見る評価が要る。ただし熱流束は実用チップより低く、傾向の参考として扱うべき。"
+   ],
+   "items": [
+    {
+     "id": "20261207-thermal-01",
+     "category": "シミュレーション",
+     "title": "入口レイノルズ数が角形ミニチャネル内の沸騰遷移に与える影響 ― 局所的な乾きから、流れに引き伸ばされた蒸気構造へ",
+     "url": "https://arxiv.org/abs/2608.29240",
+     "keywords": [
+      "二相冷却",
+      "流動沸騰",
+      "ミニチャネル",
+      "限界熱流束",
+      "ドライアウト",
+      "CFD"
+     ],
+     "paperId": "arXiv:2608.29240",
+     "titleOriginal": "From localized dryout to convective elongated vapor structures: Reynolds number effects on boiling transition in a rectangular mini-channel"
+    }
+   ]
+  },
   {
    "id": "2026-12-07-ai",
    "date": "2026-12-07",
