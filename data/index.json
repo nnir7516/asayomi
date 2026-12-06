@@ -1,7 +1,84 @@
 {
  "version": 1,
- "updated": "2026-12-06T07:19:21+09:00",
+ "updated": "2026-12-07T07:18:35+09:00",
  "issues": [
+  {
+   "id": "2026-12-07-ai",
+   "date": "2026-12-07",
+   "series": "ai",
+   "title": "CIAやFBIへの侵入にAIツール「Artex」か　NYT報道",
+   "lead": [
+    "米政府のCIA・FBI・農務省のシステム侵入に、中国系とみられる集団がAIエージェント「Artex」を使った疑いとNYTが報道。",
+    "OpenAIとAnthropicは暗号の弱点発見は「差し迫った脅威ではない」とし、自社の耐量子暗号移行を2027年前半に前倒し。",
+    "英MI6長官がAIの「破局的リスク」を警告し、YouTubeは完全AI生成曲を定額配信の分配から外した。"
+   ],
+   "items": [
+    {
+     "id": "20261207-ai-01",
+     "category": "規制・政策",
+     "title": "CIAやFBIへの侵入にAIツール「Artex」か　NYT報道",
+     "url": "https://theprint.in/world/chinese-linked-hackers-said-to-have-hacked-several-us-agencies-nyt-reports/3118213/",
+     "keywords": [
+      "AIエージェント",
+      "サイバー攻撃",
+      "Artex",
+      "中国",
+      "米政府"
+     ]
+    },
+    {
+     "id": "20261207-ai-02",
+     "category": "研究",
+     "title": "続報：OpenAIとAnthropic、暗号の弱点は「差し迫った脅威ではない」　自社の移行は2027年前半に",
+     "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems",
+     "keywords": [
+      "耐量子暗号",
+      "OpenAI",
+      "Anthropic",
+      "暗号",
+      "AIセキュリティ"
+     ]
+    },
+    {
+     "id": "20261207-ai-03",
+     "category": "規制・政策",
+     "title": "英MI6長官、AIの「破局的リスク」を警告　公開前の外部試験を要請",
+     "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/",
+     "keywords": [
+      "MI6",
+      "AI安全",
+      "サイバー攻撃",
+      "国際協調",
+      "英国"
+     ]
+    },
+    {
+     "id": "20261207-ai-04",
+     "category": "ビジネス・投資",
+     "title": "YouTube、完全にAIで作った曲を定額配信の分配から除外",
+     "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+     "keywords": [
+      "YouTube",
+      "AI生成音楽",
+      "著作権",
+      "音声クローン"
+     ]
+    },
+    {
+     "id": "20261207-ai-05",
+     "category": "半導体・データセンター",
+     "title": "続報：トランプ大統領、データセンターに電力費用の自己負担を求める許認可改革法に署名",
+     "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/",
+     "keywords": [
+      "データセンター",
+      "電力",
+      "送電網",
+      "米議会",
+      "FERC"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-06-thermal",
    "date": "2026-12-06",
