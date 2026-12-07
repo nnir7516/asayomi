@@ -1,0 +1,238 @@
+{
+ "id": "2026-12-08-ai",
+ "date": "2026-12-08",
+ "series": "ai",
+ "title": "Nvidia・OpenAIなど4社、AIエージェント間のデータ受け渡しで連合",
+ "lead": [
+  "Nvidia・OpenAI・Microsoft・Notionが、AIエージェント同士で文脈やデータを受け渡す標準づくりの連合を作ったとBloombergが報道。",
+  "MetaはAIエージェント「Muse」をEUで公開し、OpenAIは未公開モデルが4次元ポアンカレ予想の滑らか版を反証したと主張（検証はこれから）。",
+  "FBIはAIで自動化した攻撃に注意喚起し、ARC-AGI-2では初の大賞。中国Moore Threadsは自社GPU2万基のクラスタを納入。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. Nvidia・OpenAI・Microsoft・Notion、エージェント間のデータ受け渡しで連合\nBloombergによると、4社はAIエージェント同士が文脈やデータを受け渡せるようにする連合を作った。書簡ではMCPやAGENTS.mdなど既存標準への対応を広げ、足りない部分は新たに作るとした。\n\n**なぜ重要か：** エージェントの作業データを他社サービスへ持ち運べるかが、乗り換えや併用のしやすさを決める。\n\n**確かさ：中**（Bloomberg報道を複数社が伝達。書簡原文は未確認）\n\n出典：[Quartz](https://qz.com/nvidia-openai-microsoft-consortium-ai-agents-120726)\n\n### 2. Meta、AIエージェント「Muse」をEUで提供開始\nウェブ操作や予約を代行するMuseを、EUの18歳以上向けにアプリ・ウェブ・WhatsAppで公開した。基本無料で、欧州委員会には事前に通知したという。\n\n**なぜ重要か：** 規制の厳しいEUで、作業代行型エージェントの一般提供が始まった。\n\n**確かさ：高**（Metaの発表。欧州委員会も事前通知を確認）\n\n出典：[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry)\n\n### 3. OpenAI、「4次元ポアンカレ予想」の滑らか版を反証したと主張\n未公開の社内モデルによる論文6本（主論文177ページ）とLeanの形式化を公開した。専門家の確認は始まったばかりで、OpenAIも未形式化の部分に誤りがありうるとしている。\n\n**なぜ重要か：** 正しければ数学の長年の難問をAIが解いたことになるが、検証の行方を見守る必要がある。\n\n**確かさ：中**（公開は確認できるが、主張の正しさは未検証）\n\n出典：[Unite.AI](https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/)\n\n### 4. 続報：FBI、AIで自動化したサイバー攻撃に注意喚起\nFBIは12月5日、AIエージェントで侵入を自動化した攻撃が政府や重要インフラを狙っていると警告し、「ARTEX」への11月の警告を更新した。認証情報の無効化や隔離の自動化を勧めている。\n\n**なぜ重要か：** 政府機関への侵入疑いの報道に続き、当局が防御の自動化を公式に求めた。\n\n**確かさ：高**（FBIの注意喚起。複数社が報道）\n\n出典：[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets)\n\n### 5. ARC Prize 2026、ARC-AGI-2で初の大賞\n計算資源の制限のもとで4チームが非公開のARC-AGI-2で85%を超え、初めて大賞が出た。新しいARC-AGI-3の大賞は該当者なし。\n\n**なぜ重要か：** 初見の問題への推論で、限られた計算資源でも基準に届いた。\n\n**確かさ：高**（主催者の公式発表）\n\n出典：[ARC Prize（公式X）](https://x.com/arcprize/status/2128934871607214359)\n\n## 注目：AI × データセンター・電力・冷却\n\n### 中国Moore Threads、自社GPU2万基を1つの学習クラスタに納入\n12月6日の取引所開示で、MTT S5000を2万基、1つのクラスタ向けに納入し終えたと明らかにした。同社最大の単一クラスタで、顧客名や契約額は非公表。\n\n**なぜ重要か：** 輸出規制下で、中国製GPUだけの大規模学習基盤が現実になりつつある。\n\n**確かさ：高**（同社の取引所開示）\n\n出典：[Wccftech](https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/)\n\n## 今日のトレンドを一文で\nAIエージェントは「作業を代行する道具」として広がる一方、データの受け渡しのルールづくりと、攻撃への悪用への備えが同時に進んでいる。\n",
+ "items": [
+  {
+   "id": "20261208-ai-01",
+   "category": "モデル・製品",
+   "title": "Nvidia・OpenAI・Microsoft・Notion、AIエージェント間でデータを受け渡す標準づくりの連合",
+   "summary": "Bloombergは12月7日、4社がAIエージェント同士で文脈やデータを受け渡せるようにする連合を作ったと報じた。創設企業は書簡で、MCPやAGENTS.md、Agent Skillsなど既存の標準への対応を広げ、足りない部分は新たな標準を作るとしている。",
+   "why": "会社ごとに閉じがちなエージェントの作業データを持ち運べるかどうかが、利用者の乗り換えや併用のしやすさを左右する。",
+   "url": "https://qz.com/nvidia-openai-microsoft-consortium-ai-agents-120726",
+   "source": "Quartz（Bloomberg報道を引用）",
+   "keywords": [
+    "AIエージェント",
+    "標準化",
+    "MCP",
+    "OpenAI",
+    "Nvidia"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "Bloombergの報道を複数社が伝え、創設企業の書簡の内容も引用されているが、書簡の原文は確認できなかった。",
+    "checks": [
+     "一次情報：創設企業の書簡（報道が引用、原文は未確認）",
+     "報道：Bloomberg、Quartz、The Next Webなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "この連合が目指していることとして正しいものはどれか。",
+     "choices": [
+      "4社のAIモデルを1つに統合する",
+      "AIエージェントの開発を一時停止する",
+      "異なる会社のAIエージェント間で文脈やデータを受け渡しやすくする",
+      "AIエージェントの利用料金を統一する"
+     ],
+     "answer": 2,
+     "explain": "連合は、エージェント同士が文脈やデータを受け渡せる標準を広げることを目的としている。MCPなど既存の標準への対応拡大も掲げた。"
+    }
+   ]
+  },
+  {
+   "id": "20261208-ai-02",
+   "category": "モデル・製品",
+   "title": "Meta、AIエージェント「Muse」をEUで提供開始",
+   "summary": "Metaは12月7日、ウェブ操作やフォーム入力、旅行予約などを代行するAIエージェント「Muse」をEUの18歳以上向けに公開した。iOS・Android・ウェブとWhatsAppで使え、基本無料で利用量の多い人向けの有料プランもある。欧州委員会は事前に通知を受けたとしている。",
+   "why": "規制の厳しいEUで、作業を代行する本格的なAIエージェントの一般提供が始まった。",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry",
+   "source": "Bloomberg",
+   "keywords": [
+    "Meta",
+    "Muse",
+    "AIエージェント",
+    "EU",
+    "WhatsApp"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Metaの発表で、欧州委員会も事前通知を受けたと説明している。",
+    "checks": [
+     "一次情報：Metaの発表",
+     "報道：Bloomberg、ロイターなど",
+     "規制当局：欧州委員会が事前通知を確認"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "EUで公開されたMuseについて正しいものはどれか。",
+     "choices": [
+      "ウェブ操作や予約などの作業を代行でき、WhatsAppからも使える",
+      "EU域内では有料プランのみで提供される",
+      "Museの会話データは広告に使うと明記された",
+      "専用端末を買わないと使えない"
+     ],
+     "answer": 0,
+     "explain": "Museはウェブ操作や予約などを代行するエージェントで、アプリ・ウェブ・WhatsAppで使える。基本無料で、会話は広告システムに共有しないとMetaは説明している。"
+    }
+   ]
+  },
+  {
+   "id": "20261208-ai-03",
+   "category": "研究",
+   "title": "OpenAI、未公開モデルが「4次元ポアンカレ予想」の滑らか版を反証したと主張　検証はこれから",
+   "summary": "OpenAIは12月4日、未公開の社内モデルが4次元の滑らかなポアンカレ予想を反証したとする論文6本と、Lean（証明を機械で確かめる言語）による形式化を公開リポジトリに載せた。主論文は177ページで、専門家による確認は始まったばかり。OpenAI自身も、形式化されていない部分には誤りがありうるとしている。",
+   "why": "正しければトポロジーの長年の難問がAIによって解かれたことになるが、10月には同社の数学論文の一部が撤回されており、検証の行方が注目される。",
+   "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
+   "source": "Unite.AI",
+   "keywords": [
+    "OpenAI",
+    "数学",
+    "ポアンカレ予想",
+    "Lean",
+    "AI研究"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "OpenAIが論文を公開したことは確かだが、主張の正しさは外部の数学者がまだ検証していない。",
+    "checks": [
+     "一次情報：OpenAIの公開リポジトリ（openai/math）",
+     "報道：Nature、The Next Webなどが専門家の慎重な反応を伝える",
+     "検証：外部の専門家による査読は未了"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "この発表の現時点での位置づけとして最も適切なものはどれか。",
+     "choices": [
+      "数学界が正しいと認め、賞が決まった",
+      "OpenAIが反証を主張し、論文を公開したが、外部の検証はこれから",
+      "Leanで全論文の内容が完全に確認済みとなった",
+      "OpenAIが誤りを認めて撤回した"
+     ],
+     "answer": 1,
+     "explain": "OpenAIは論文とLeanの形式化を公開したが、専門家の確認は始まったばかりで、同社も形式化されていない部分に誤りがありうると認めている。"
+    }
+   ]
+  },
+  {
+   "id": "20261208-ai-04",
+   "category": "規制・政策",
+   "title": "続報：FBI、AIで自動化したサイバー攻撃に注意喚起　防御側も自動化を",
+   "summary": "FBIは12月5日、ハッカーがAIエージェントで侵入を自動化し、政府や警察、重要インフラを狙っているとする注意喚起を出した。少なくとも10月から続くとし、11月に出した「ARTEX」への警告を更新した。侵害された認証情報の無効化やシステム隔離の自動化、AIエージェントへの間接的なプロンプト注入への警戒を勧めている。",
+   "why": "NYTが報じた政府機関への侵入疑いに続き、捜査当局が公式に防御の自動化を求めた。",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+   "source": "Bloomberg",
+   "keywords": [
+    "FBI",
+    "サイバー攻撃",
+    "AIエージェント",
+    "Artex",
+    "AIセキュリティ"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "FBIの公的な注意喚起で、複数の報道機関が内容を伝えている。",
+    "checks": [
+     "一次情報：FBIの注意喚起（12月5日）",
+     "報道：Bloomberg、BleepingComputer、The Hacker Newsなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "FBIが防御側に勧めた対策として正しいものはどれか。",
+     "choices": [
+      "AIエージェントの業務利用を全面禁止する",
+      "インターネット接続を常時遮断する",
+      "認証情報の無効化や隔離などの封じ込めを自動化する",
+      "攻撃に使われたツールを自社でも導入して反撃する"
+     ],
+     "answer": 2,
+     "explain": "攻撃が自動化で速くなっているため、FBIは認証情報の無効化やシステム隔離などの封じ込めの自動化を勧めた。人間以外のIDの監査も挙げている。"
+    }
+   ]
+  },
+  {
+   "id": "20261208-ai-05",
+   "category": "研究",
+   "title": "ARC Prize 2026、推論テスト「ARC-AGI-2」で初の大賞",
+   "summary": "汎用的な推論力を測るコンテストARC Prizeは12月4日、2026年の結果を発表した。計算資源の制限のもとで4チームが非公開のARC-AGI-2で85%を超え、初めて大賞が授与された。大賞はFields ModelのYi-Chia Chen氏。新しいARC-AGI-3の大賞は該当者なしだった。",
+   "why": "AIが苦手とされてきた初見の問題への推論で、限られた計算資源でも人間並みの基準に届いた。",
+   "url": "https://x.com/arcprize/status/2128934871607214359",
+   "source": "ARC Prize（公式X）",
+   "keywords": [
+    "ARC-AGI",
+    "推論",
+    "ベンチマーク",
+    "AI研究"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "主催者ARC Prizeの公式発表で確認。",
+    "checks": [
+     "一次情報：ARC Prizeの公式発表",
+     "報道：TLDR、DEV Communityなどが伝える"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "今回のARC Prize 2026の結果として正しいものはどれか。",
+     "choices": [
+      "ARC-AGI-2で初めて大賞が出た一方、ARC-AGI-3の大賞は出なかった",
+      "ARC-AGI-2とARC-AGI-3の両方で大賞が出た",
+      "どのチームも85%に届かず大賞は見送られた",
+      "大手AI企業の巨大モデルが計算資源の制限なしで優勝した"
+     ],
+     "answer": 0,
+     "explain": "計算資源の制限のもとで4チームがARC-AGI-2の85%を超え、初の大賞が授与された。新しいARC-AGI-3の大賞は該当者なしだった。"
+    }
+   ]
+  },
+  {
+   "id": "20261208-ai-06",
+   "category": "半導体・データセンター",
+   "title": "中国Moore Threads、自社GPU2万基を1つのAI学習クラスタに納入",
+   "summary": "中国のGPUメーカーMoore Threadsは12月6日の取引所への開示で、自社のMTT S5000を2万基、1つのAI計算クラスタ向けに納入し終えたと明らかにした。同社として最大の単一クラスタで、主に大規模モデルの学習に使う。顧客名や契約額、設置場所は公表していない。",
+   "why": "米国の輸出規制が強まるなか、中国製GPUだけで大規模な学習基盤を組む動きが具体化している。",
+   "url": "https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/",
+   "source": "Wccftech",
+   "keywords": [
+    "Moore Threads",
+    "中国AI",
+    "GPU",
+    "データセンター",
+    "輸出規制"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "同社の取引所への開示に基づき、複数の報道機関が伝えている。",
+    "checks": [
+     "一次情報：Moore Threadsの取引所開示（12月6日）",
+     "報道：Wccftech、KuCoin Newsなど",
+     "未公表：顧客名・契約額・性能"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Moore Threadsの開示について正しいものはどれか。",
+     "choices": [
+      "NvidiaのGPU2万基を中国に輸入した",
+      "自社製GPU2万基を1つの学習クラスタ向けに納入した",
+      "顧客名と契約額を詳しく公表した",
+      "クラスタは推論専用で学習には使わない"
+     ],
+     "answer": 1,
+     "explain": "同社は自社製のMTT S5000を2万基、1つのクラスタ向けに納入したと開示した。主な用途は大規模モデルの学習で、顧客名や契約額は明かしていない。"
+    }
+   ]
+  }
+ ]
+}

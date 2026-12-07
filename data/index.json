@@ -1,7 +1,97 @@
 {
  "version": 1,
- "updated": "2026-12-07T07:21:44+09:00",
+ "updated": "2026-12-08T07:18:10+09:00",
  "issues": [
+  {
+   "id": "2026-12-08-ai",
+   "date": "2026-12-08",
+   "series": "ai",
+   "title": "Nvidia・OpenAIなど4社、AIエージェント間のデータ受け渡しで連合",
+   "lead": [
+    "Nvidia・OpenAI・Microsoft・Notionが、AIエージェント同士で文脈やデータを受け渡す標準づくりの連合を作ったとBloombergが報道。",
+    "MetaはAIエージェント「Muse」をEUで公開し、OpenAIは未公開モデルが4次元ポアンカレ予想の滑らか版を反証したと主張（検証はこれから）。",
+    "FBIはAIで自動化した攻撃に注意喚起し、ARC-AGI-2では初の大賞。中国Moore Threadsは自社GPU2万基のクラスタを納入。"
+   ],
+   "items": [
+    {
+     "id": "20261208-ai-01",
+     "category": "モデル・製品",
+     "title": "Nvidia・OpenAI・Microsoft・Notion、AIエージェント間でデータを受け渡す標準づくりの連合",
+     "url": "https://qz.com/nvidia-openai-microsoft-consortium-ai-agents-120726",
+     "keywords": [
+      "AIエージェント",
+      "標準化",
+      "MCP",
+      "OpenAI",
+      "Nvidia"
+     ]
+    },
+    {
+     "id": "20261208-ai-02",
+     "category": "モデル・製品",
+     "title": "Meta、AIエージェント「Muse」をEUで提供開始",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/meta-brings-muse-ai-assistant-to-the-eu-upping-global-rivalry",
+     "keywords": [
+      "Meta",
+      "Muse",
+      "AIエージェント",
+      "EU",
+      "WhatsApp"
+     ]
+    },
+    {
+     "id": "20261208-ai-03",
+     "category": "研究",
+     "title": "OpenAI、未公開モデルが「4次元ポアンカレ予想」の滑らか版を反証したと主張　検証はこれから",
+     "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
+     "keywords": [
+      "OpenAI",
+      "数学",
+      "ポアンカレ予想",
+      "Lean",
+      "AI研究"
+     ]
+    },
+    {
+     "id": "20261208-ai-04",
+     "category": "規制・政策",
+     "title": "続報：FBI、AIで自動化したサイバー攻撃に注意喚起　防御側も自動化を",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+     "keywords": [
+      "FBI",
+      "サイバー攻撃",
+      "AIエージェント",
+      "Artex",
+      "AIセキュリティ"
+     ]
+    },
+    {
+     "id": "20261208-ai-05",
+     "category": "研究",
+     "title": "ARC Prize 2026、推論テスト「ARC-AGI-2」で初の大賞",
+     "url": "https://x.com/arcprize/status/2128934871607214359",
+     "keywords": [
+      "ARC-AGI",
+      "推論",
+      "ベンチマーク",
+      "AI研究"
+     ]
+    },
+    {
+     "id": "20261208-ai-06",
+     "category": "半導体・データセンター",
+     "title": "中国Moore Threads、自社GPU2万基を1つのAI学習クラスタに納入",
+     "url": "https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/",
+     "keywords": [
+      "Moore Threads",
+      "中国AI",
+      "GPU",
+      "データセンター",
+      "輸出規制"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-07-thermal",
    "date": "2026-12-07",
