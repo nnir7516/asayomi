@@ -1,0 +1,272 @@
+{
+ "id": "2026-12-09-ai",
+ "date": "2026-12-09",
+ "series": "ai",
+ "title": "米司法省、Nvidia製GPUの中国横流しで3人目を起訴",
+ "lead": [
+  "米司法省がNvidia製GPUを中国Megaspeed向けに横流しした疑いで3人目を起訴し、スロットキン上院議員は対中チップ輸出や最先端AI開発の一時停止を提案した。",
+  "Anthropicの書籍著作権和解で初回の支払いがBloomsburyに届き、MetaはAIがAI研究をこなせるかを測る評価を公開した。",
+  "冷却ではSamsungが米Modexusの約150億ドル買収を詰めていると報じられ、日本ではAirTrunkが約3兆円のデータセンター投資を打ち出した。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. 米司法省、Nvidia製GPUの中国横流しで3人目を起訴\n米司法省は12月8日、Nvidia製GPU搭載サーバー（約25億ドル分）を中国に流したとされる事件で、中国人経営者を被告に加えました。自社を隠れみのに、Megaspeedや中国の顧客向けの注文であることを隠した疑いです。Nvidia社員は起訴されていません。\n**なぜ重要か：** 輸出規制の抜け穴が刑事事件として具体化し、Nvidia株や規制強化の議論に直結しています。\n**確かさ：高**（司法省の公式発表と複数の大手報道）\n出典：[米司法省](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china)\n\n### 2. スロットキン上院議員、最先端AI開発などの一時停止を提案\n民主党のスロットキン上院議員は、最先端AIの開発、州が安全策を整えるまでのデータセンター新設、中国への最上位AIチップ輸出の3つを止める案を公表しました。上下両院合同のAI安全委員会の新設も求めています。\n**なぜ重要か：** 1月から両院の多数派となる民主党内で、AIを「止める」主張が具体的な政策になりました。\n**確かさ：中**（複数の報道。法案はまだない）\n出典：[Yahoo News（TIME独自取材）](https://www.yahoo.com/news/politics/articles/exclusive-slotkin-calls-pause-advanced-110000140.html)\n\n### 3. Anthropicの書籍著作権和解、英Bloomsburyに初回720万ポンド\n海賊版書籍をClaudeの学習に使ったとされる集団訴訟の和解（総額15億ドル）から、Bloomsburyが初回分を受け取りました。著者に渡し、残りは分割で受け取る見通しです。\n**なぜ重要か：** AI学習データの和解金が、実際に出版社や著者へ届き始めました。\n**確かさ：高**（Bloomsburyの発表を複数社が報道）\n出典：[Yahoo Finance UK](https://uk.finance.yahoo.com/news/bloomsbury-nets-initial-7-2m-091046354.html)\n\n### 4. Meta、「AIがAI研究所の仕事をできるか」を測る評価を公開\nMeta FAIRと米4大学は、事前学習からモデル提供まで29の作業をAIエージェントに任せる評価「Mini-Frontier-Lab」を公開しました。報道では、最良のエージェントでも目標に届いたのは試行の3.4%でした。\n**なぜ重要か：** AIがAIを改良する速さを、実際の研究作業で測る物差しになります。\n**確かさ：中**（リポジトリは確認、成績は二次報道のみ）\n出典：[GitHub](https://github.com/facebookresearch/Mini-Frontier-Lab)\n\n### 5. 未確認：Apple、AIエージェント向け「App Store」を社内で検討\nBloomberg報道によると、アプリを入れるとそのAIエージェントも入り、Siriが呼び出せる仕組みを検討しています。Appleは発表していません。\n**なぜ重要か：** エージェント時代にもApp Storeの収益モデルを守る方向性を示します。\n**確かさ：低**（Bloombergの単独報道）\n出典：[iPhone Wired](https://iphonewired.com/news/1200553/)\n\n## 注目：AI × データセンター・電力・冷却\n\n### Samsung、冷却大手の米Modexusを約150億ドルで買収へ最終調整と報道\nBloombergによると現金での買収を詰めており、実現すれば同社最大の買収です。Modexus株は7日に約33%上がりましたが、合意の発表はありません。\n**なぜ重要か：** AIサーバーの冷却が、半導体大手が巨額を投じる事業になっています。\n**確かさ：中**（Bloomberg報道を複数社が引用）\n出典：[24/7 Wall St.](https://247wallst.com/investing/2026/12/08/modexus-stock-jumps-33-as-samsung-nears-a-15-billion-deal)\n\n### AirTrunk、日本のデータセンターに約3兆円\n大阪・首都圏・地方で約900MWを増やす計画で、地方では「GX戦略地域」に沿って初期400MWに約9,000億円を充てます。\n**なぜ重要か：** 電力に余裕のある地方への分散という国の方針に、海外大手が応えています。\n**確かさ：高**（AirTrunkの公式発表）\n出典：[AirTrunk](https://airtrunk.com/ja/airtrunk%E3%80%81%E7%B4%844-5%E5%85%86%E5%86%86%E3%81%AE%E6%8A%95%E8%B3%87%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97%E3%81%AE%E4%B8%80%E7%92%B0%E3%81%A8%E3%81%97%E3%81%A6-%E6%97%A5/)\n\n## 今日のトレンド\nチップ横流しの摘発や「開発を止めよ」という政治の声が強まる一方、冷却やデータセンターへの巨額投資は続き、ブレーキとアクセルが同時に踏まれています。\n",
+ "items": [
+  {
+   "category": "規制・政策",
+   "title": "米司法省、Nvidia製GPUを中国Megaspeed向けに横流しした疑いで3人目を起訴",
+   "summary": "米司法省は12月8日、Nvidia製GPU搭載サーバーを中国に流したとされる事件の起訴状を差し替え、中国人経営者のシャオ氏を3人目の被告に加えた。同氏は自分の会社を隠れみのに、Megaspeedや中国の顧客向けの注文であることを隠したとされる。横流しの規模は約25億ドルとされ、Nvidia社員は起訴されていない。",
+   "why": "輸出規制の抜け穴が刑事事件として具体化し、Nvidia株や規制強化の議論に直結している。",
+   "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+   "source": "米司法省",
+   "keywords": [
+    "Nvidia",
+    "輸出規制",
+    "Megaspeed",
+    "中国AI",
+    "GPU"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "米司法省の公式発表と複数の大手報道で確認",
+    "checks": [
+     "一次情報：米司法省の発表",
+     "報道：CBS、TechCrunch、Axios、The Hillなどが同日に報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "今回の差し替え起訴状について、記事の内容と合うものはどれ？",
+     "choices": [
+      "Nvidiaの社員が主犯として起訴された",
+      "Megaspeed向けの注文であることを隠した疑いで経営者が新たに被告に加わった",
+      "中国政府が米国の企業を訴えた",
+      "Nvidiaが自主的に中国への出荷を再開した"
+     ],
+     "answer": 1,
+     "explain": "新たに加わったシャオ氏は自社を隠れみのに、Megaspeedや中国の顧客向けの注文であることを隠したとされます。Nvidia社員は起訴されていません。"
+    }
+   ],
+   "id": "20261209-ai-01"
+  },
+  {
+   "category": "規制・政策",
+   "title": "スロットキン上院議員、最先端AIの開発・データセンター新設・対中チップ輸出の一時停止を提案",
+   "summary": "民主党のスロットキン上院議員は、最先端AIの開発（自己改善を含む）、州が安全策を整えるまでのデータセンター新設、中国への最上位AIチップ輸出の3つを一時停止する案を公表した。原子力の監督にならった上下両院合同のAI安全委員会の新設も求めている。",
+   "why": "1月から両院の多数派となる民主党内で、AIを止める方向の主張が具体的な政策として出てきた。",
+   "url": "https://www.yahoo.com/news/politics/articles/exclusive-slotkin-calls-pause-advanced-110000140.html",
+   "source": "Yahoo News（TIME独自取材）",
+   "keywords": [
+    "AI規制",
+    "米議会",
+    "輸出規制",
+    "データセンター",
+    "AI安全"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "本人の提案を複数の報道機関が伝えているが、法案はまだ出ていない",
+    "checks": [
+     "一次情報：議員本人の政策提案（TIMEの取材）",
+     "報道：Benzinga、地方テレビ局など複数が報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "スロットキン議員の提案で、一時停止の対象に含まれないものはどれ？",
+     "choices": [
+      "最先端AIの開発",
+      "データセンターの新設",
+      "中国への最上位AIチップの輸出",
+      "スマートフォンのAI機能の販売"
+     ],
+     "answer": 3,
+     "explain": "提案は最先端AI開発、データセンター新設、対中の最上位チップ輸出の3つの一時停止です。"
+    }
+   ],
+   "id": "20261209-ai-02"
+  },
+  {
+   "category": "ビジネス・投資",
+   "title": "Anthropic、書籍の著作権和解金の初回支払い　英Bloomsburyに720万ポンド",
+   "summary": "英出版社Bloomsburyは、海賊版書籍をClaudeの学習に使ったとされる米国の集団訴訟の和解（総額15億ドル）から、初回の720万ポンドを受け取ったと明らかにした。受取額は著者に渡し、残りは今後の分割で受け取る見通し。",
+   "why": "AI学習データをめぐる和解が、実際のお金の流れとして出版社や著者に届き始めた。",
+   "url": "https://uk.finance.yahoo.com/news/bloomsbury-nets-initial-7-2m-091046354.html",
+   "source": "Yahoo Finance UK",
+   "keywords": [
+    "Anthropic",
+    "著作権",
+    "AI学習",
+    "和解",
+    "出版"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Bloomsburyの発表を複数の報道が伝えている",
+    "checks": [
+     "一次情報：Bloomsburyの発表",
+     "報道：LBC、Yahoo Finance UKなど複数"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Bloomsburyが受け取った720万ポンドの扱いとして記事に合うものは？",
+     "choices": [
+      "著者に渡し、残りは今後の分割で受け取る",
+      "全額を自社のAI開発に使う",
+      "Anthropicに返金する",
+      "裁判所に預けたまま使わない"
+     ],
+     "answer": 0,
+     "explain": "Bloomsburyは受取額を著者に渡すとし、今後の分割払いも見込んでいます。"
+    }
+   ],
+   "id": "20261209-ai-03"
+  },
+  {
+   "category": "研究",
+   "title": "Meta、「AIがAI研究所の仕事をできるか」を測る評価「Mini-Frontier-Lab」を公開",
+   "summary": "Meta FAIRと米4大学は、事前学習からモデル提供まで29のLLM学習作業をAIエージェントに任せる評価「Mini-Frontier-Lab」をMITライセンスで公開した。報道によると、最も良いエージェントでも目標水準に届いたのは試行の3.4%だった。",
+   "why": "AIが自らAIを改良する速さを、実際の研究作業で測る物差しになる。",
+   "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+   "source": "GitHub（facebookresearch）",
+   "keywords": [
+    "Meta",
+    "AIエージェント",
+    "ベンチマーク",
+    "AI研究",
+    "研究自動化"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "公開リポジトリは確認できたが、成績の数字は二次報道のみ",
+    "checks": [
+     "一次情報：GitHubのリポジトリを確認",
+     "報道：専門メディアやブログが3.4%を報道（Meta公式の成績表は未確認）"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Mini-Frontier-Labがエージェントに任せる作業として正しいものは？",
+     "choices": [
+      "スマホアプリの画面デザイン",
+      "事前学習からモデル提供までのLLM学習作業",
+      "株式の売買",
+      "病院の診断業務"
+     ],
+     "answer": 1,
+     "explain": "29の作業は事前学習・調整・エージェント構築・モデル提供など、AI研究所の日常業務です。"
+    }
+   ],
+   "id": "20261209-ai-04"
+  },
+  {
+   "category": "モデル・製品",
+   "title": "未確認：Apple、AIエージェント向けの「App Store」を社内で検討とBloomberg報道",
+   "summary": "BloombergのGurman氏によると、Appleはアプリを入れるとそのアプリのAIエージェントも入り、Siriが呼び出せる仕組みを社内で話し合っている。Appleは発表しておらず、実現するかは決まっていない。",
+   "why": "エージェント時代にもApp Storeの収益モデルを守ろうとするAppleの方向性を示す。",
+   "url": "https://iphonewired.com/news/1200553/",
+   "source": "iPhone Wired（Bloomberg報道の要約）",
+   "keywords": [
+    "Apple",
+    "AIエージェント",
+    "Siri",
+    "App Store"
+   ],
+   "credibility": {
+    "level": "低",
+    "summary": "Bloombergの単独報道で、Appleは発表していない",
+    "checks": [
+     "一次情報：なし",
+     "報道：Bloomberg（Power On）の報道を各メディアが引用"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "報道されたAppleの構想の中心はどれ？",
+     "choices": [
+      "iPhoneの販売をやめる",
+      "アプリのAIエージェントをSiriが呼び出せるようにする",
+      "App Storeを無料化する",
+      "Googleとの検索契約を打ち切る"
+     ],
+     "answer": 1,
+     "explain": "アプリを入れるとそのエージェントも入り、Siriが呼び出す仕組みが検討されていると報じられました。"
+    }
+   ],
+   "id": "20261209-ai-05"
+  },
+  {
+   "category": "半導体・データセンター",
+   "title": "Samsung、データセンター冷却の米Modexus（旧Modine）を約150億ドルで買収へ最終調整と報道",
+   "summary": "Bloombergによると、Samsungは現金で約150億ドル（負債込み）の買収を詰めており、実現すれば同社最大の買収になる。7日にModexus株は約33%上がったが、両社とも合意を発表していない。",
+   "why": "AIサーバーの冷却が、半導体大手が巨額を投じる中核事業になりつつある。",
+   "url": "https://247wallst.com/investing/2026/12/08/modexus-stock-jumps-33-as-samsung-nears-a-15-billion-deal",
+   "source": "24/7 Wall St.",
+   "keywords": [
+    "Samsung",
+    "Modexus",
+    "液冷",
+    "データセンター",
+    "M&A"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "Bloomberg報道を複数社が伝えているが、公式発表はない",
+    "checks": [
+     "一次情報：なし（両社とも未確認）",
+     "報道：Bloomberg、Seoul Economic Daily、24/7 Wall St.など"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "この買収報道について正しいものは？",
+     "choices": [
+      "両社はすでに正式に合意を発表した",
+      "まだ合意は発表されていないが、報道で株価が大きく上がった",
+      "SamsungがModexusに買収された",
+      "買収額は1億ドル程度とされる"
+     ],
+     "answer": 1,
+     "explain": "報道段階で両社は合意を発表していませんが、Modexus株は約33%上がりました。"
+    }
+   ],
+   "id": "20261209-ai-06"
+  },
+  {
+   "category": "日本の動き",
+   "title": "AirTrunk、日本のデータセンターに約3兆円　地方にも400MW",
+   "summary": "豪AirTrunkは、大阪・首都圏・地方で合わせて約900MWを増やすため約3兆円を投じる計画を発表した。地方では政府の「GX戦略地域」に沿い、初期400MWに約9,000億円を充てる。",
+   "why": "電力に余裕のある地方へデータセンターを分散させる国の方針に、海外大手が大きな額で応えている。",
+   "url": "https://airtrunk.com/ja/airtrunk%E3%80%81%E7%B4%844-5%E5%85%86%E5%86%86%E3%81%AE%E6%8A%95%E8%B3%87%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97%E3%81%AE%E4%B8%80%E7%92%B0%E3%81%A8%E3%81%97%E3%81%A6-%E6%97%A5/",
+   "source": "AirTrunk",
+   "keywords": [
+    "AirTrunk",
+    "データセンター",
+    "電力",
+    "GX",
+    "日本"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "AirTrunkの公式発表で確認",
+    "checks": [
+     "一次情報：AirTrunkの発表",
+     "報道：ZDNET Japan、ITmedia、マイナビなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "AirTrunkが地方のデータセンターで沿うとした政府の制度は？",
+     "choices": [
+      "GX戦略地域",
+      "国家戦略特区の観光枠",
+      "ふるさと納税",
+      "スーパーシティ構想"
+     ],
+     "answer": 0,
+     "explain": "地方の拠点は政府の「GX戦略地域」制度に沿って開発するとしています。"
+    }
+   ],
+   "id": "20261209-ai-07"
+  }
+ ]
+}

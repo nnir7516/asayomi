@@ -1,7 +1,110 @@
 {
  "version": 1,
- "updated": "2026-12-08T07:18:10+09:00",
+ "updated": "2026-12-09T07:18:15+09:00",
  "issues": [
+  {
+   "id": "2026-12-09-ai",
+   "date": "2026-12-09",
+   "series": "ai",
+   "title": "米司法省、Nvidia製GPUの中国横流しで3人目を起訴",
+   "lead": [
+    "米司法省がNvidia製GPUを中国Megaspeed向けに横流しした疑いで3人目を起訴し、スロットキン上院議員は対中チップ輸出や最先端AI開発の一時停止を提案した。",
+    "Anthropicの書籍著作権和解で初回の支払いがBloomsburyに届き、MetaはAIがAI研究をこなせるかを測る評価を公開した。",
+    "冷却ではSamsungが米Modexusの約150億ドル買収を詰めていると報じられ、日本ではAirTrunkが約3兆円のデータセンター投資を打ち出した。"
+   ],
+   "items": [
+    {
+     "id": "20261209-ai-01",
+     "category": "規制・政策",
+     "title": "米司法省、Nvidia製GPUを中国Megaspeed向けに横流しした疑いで3人目を起訴",
+     "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+     "keywords": [
+      "Nvidia",
+      "輸出規制",
+      "Megaspeed",
+      "中国AI",
+      "GPU"
+     ]
+    },
+    {
+     "id": "20261209-ai-02",
+     "category": "規制・政策",
+     "title": "スロットキン上院議員、最先端AIの開発・データセンター新設・対中チップ輸出の一時停止を提案",
+     "url": "https://www.yahoo.com/news/politics/articles/exclusive-slotkin-calls-pause-advanced-110000140.html",
+     "keywords": [
+      "AI規制",
+      "米議会",
+      "輸出規制",
+      "データセンター",
+      "AI安全"
+     ]
+    },
+    {
+     "id": "20261209-ai-03",
+     "category": "ビジネス・投資",
+     "title": "Anthropic、書籍の著作権和解金の初回支払い　英Bloomsburyに720万ポンド",
+     "url": "https://uk.finance.yahoo.com/news/bloomsbury-nets-initial-7-2m-091046354.html",
+     "keywords": [
+      "Anthropic",
+      "著作権",
+      "AI学習",
+      "和解",
+      "出版"
+     ]
+    },
+    {
+     "id": "20261209-ai-04",
+     "category": "研究",
+     "title": "Meta、「AIがAI研究所の仕事をできるか」を測る評価「Mini-Frontier-Lab」を公開",
+     "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+     "keywords": [
+      "Meta",
+      "AIエージェント",
+      "ベンチマーク",
+      "AI研究",
+      "研究自動化"
+     ]
+    },
+    {
+     "id": "20261209-ai-05",
+     "category": "モデル・製品",
+     "title": "未確認：Apple、AIエージェント向けの「App Store」を社内で検討とBloomberg報道",
+     "url": "https://iphonewired.com/news/1200553/",
+     "keywords": [
+      "Apple",
+      "AIエージェント",
+      "Siri",
+      "App Store"
+     ]
+    },
+    {
+     "id": "20261209-ai-06",
+     "category": "半導体・データセンター",
+     "title": "Samsung、データセンター冷却の米Modexus（旧Modine）を約150億ドルで買収へ最終調整と報道",
+     "url": "https://247wallst.com/investing/2026/12/08/modexus-stock-jumps-33-as-samsung-nears-a-15-billion-deal",
+     "keywords": [
+      "Samsung",
+      "Modexus",
+      "液冷",
+      "データセンター",
+      "M&A"
+     ]
+    },
+    {
+     "id": "20261209-ai-07",
+     "category": "日本の動き",
+     "title": "AirTrunk、日本のデータセンターに約3兆円　地方にも400MW",
+     "url": "https://airtrunk.com/ja/airtrunk%E3%80%81%E7%B4%844-5%E5%85%86%E5%86%86%E3%81%AE%E6%8A%95%E8%B3%87%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97%E3%81%AE%E4%B8%80%E7%92%B0%E3%81%A8%E3%81%97%E3%81%A6-%E6%97%A5/",
+     "keywords": [
+      "AirTrunk",
+      "データセンター",
+      "電力",
+      "GX",
+      "日本"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-08-ai",
    "date": "2026-12-08",
