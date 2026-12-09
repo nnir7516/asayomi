@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="sans-serif">
+<rect width="400" height="340" fill="#ffffff" />
+<text x="200" y="26" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">ダイヤモンド型：Nu数と圧損</text>
+<line x1="60" y1="260" x2="380" y2="260" stroke="#555" />
+<line x1="60" y1="60" x2="60" y2="260" stroke="#555" />
+<text x="60" y="280" font-size="16" text-anchor="middle" fill="#444">0</text>
+<text x="220" y="280" font-size="16" text-anchor="middle" fill="#444">3000</text>
+<text x="380" y="280" font-size="16" text-anchor="middle" fill="#444">6000</text>
+<text x="52" y="265" font-size="16" text-anchor="end" fill="#444">0</text>
+<text x="52" y="165" font-size="16" text-anchor="end" fill="#444">600</text>
+<line x1="60" y1="160" x2="380" y2="160" stroke="#ddd" />
+<text x="52" y="65" font-size="16" text-anchor="end" fill="#444">1200</text>
+<line x1="60" y1="60" x2="380" y2="60" stroke="#ddd" />
+<text x="220" y="304" font-size="16" text-anchor="middle" fill="#222">圧損 [Pa]</text>
+<text x="66" y="54" font-size="16" fill="#222">Nu</text>
+<circle cx="196.6" cy="178.8" r="5" fill="#1f5fa8" />
+<circle cx="156.1" cy="186.7" r="5" fill="#1f5fa8" />
+<circle cx="118.6" cy="198.0" r="5" fill="#1f5fa8" />
+<circle cx="108.7" cy="200.5" r="5" fill="#1f5fa8" />
+<circle cx="96.7" cy="208.7" r="5" fill="#1f5fa8" />
+<rect x="84.0" y="200.7" width="10" height="10" fill="#d35400" />
+<rect x="345.3" y="76.3" width="10" height="10" fill="#d35400" />
+<text x="338" y="76" font-size="16" text-anchor="end" fill="#d35400">単壁 c=8</text>
+<text x="74" y="244" font-size="16" fill="#d35400">単壁 c=2</text>
+<text x="190" y="160" font-size="16" fill="#1f5fa8">二重壁 8-2〜8-6</text>
+<rect x="60" y="318" width="10" height="10" fill="#d35400" /><text x="76" y="328" font-size="16" fill="#222">単壁</text>
+<circle cx="140" cy="323" r="5" fill="#1f5fa8" /><text x="150" y="328" font-size="16" fill="#222">二重壁（単位構造のCFD）</text>
+</svg>

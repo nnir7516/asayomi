@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" font-family="sans-serif">
+<rect width="400" height="290" fill="#ffffff" />
+<text x="200" y="26" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">加熱域ごとの平均温度の最大差</text>
+<line x1="150" y1="48" x2="150" y2="220" stroke="#888" stroke-width="1" />
+<text x="10" y="82" font-size="16" fill="#222">TPMSなし</text>
+<rect x="150" y="62" width="170" height="28" fill="#9aa5b1" />
+<text x="326" y="82" font-size="16" fill="#222">11.85 ℃</text>
+<text x="10" y="142" font-size="16" fill="#222">ジャイロイド</text>
+<rect x="150" y="122" width="9" height="28" fill="#d68910" />
+<text x="166" y="142" font-size="16" fill="#222">0.66 ℃（圧損517 Pa）</text>
+<text x="10" y="202" font-size="16" fill="#222">ダイヤモンド</text>
+<rect x="150" y="182" width="4" height="28" fill="#1f5fa8" />
+<text x="162" y="202" font-size="16" fill="#222">0.23 ℃（圧損636 Pa）</text>
+<text x="10" y="252" font-size="16" fill="#444">CFD解析、1/9モデル</text>
+<text x="10" y="276" font-size="16" fill="#444">チャック全体 30 LPM・3000 W 相当</text>
+</svg>

@@ -1,7 +1,36 @@
 {
  "version": 1,
- "updated": "2026-12-10T07:18:30+09:00",
+ "updated": "2026-12-10T07:19:45+09:00",
  "issues": [
+  {
+   "id": "2026-12-10-thermal",
+   "date": "2026-12-10",
+   "series": "thermal",
+   "title": "二重壁TPMSで12インチ・ウェハチャックの面内温度差を0.23℃に",
+   "lead": [
+    "積層造形でつくる「二重壁TPMS」を流路に使い、12インチのウェハ検査用チャックの温度ムラを抑える設計をCFDで検討した研究（2025年1月公開）。",
+    "TPMSなしで11.85℃あった加熱域間の平均温度差が、加熱域ごとに構造を変えた最適案で0.23℃（圧損636 Pa）まで縮まった。",
+    "流量の多い入口側は「冷えすぎない」構造、流量の少ない下流側は高伝熱の構造にする“局所流量に合わせた作り分け”が要点。実験検証はまだない。"
+   ],
+   "items": [
+    {
+     "id": "20261210-thermal-01",
+     "category": "半導体装置の熱",
+     "title": "積層造形の二重壁TPMSを用いた12インチ半導体ウェハチャックの温度均一化",
+     "url": "https://www.mdpi.com/1996-1944/18/1/211",
+     "keywords": [
+      "ウェハチャック",
+      "温度均一性",
+      "TPMS",
+      "積層造形",
+      "圧力損失",
+      "CFD"
+     ],
+     "paperId": "10.3390/ma18010211",
+     "titleOriginal": "Temperature Uniformity Control of 12-Inch Semiconductor Wafer Chuck Using Double-Wall TPMS in Additive Manufacturing"
+    }
+   ]
+  },
   {
    "id": "2026-12-10-ai",
    "date": "2026-12-10",
