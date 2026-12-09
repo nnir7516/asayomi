@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-10-ai",
+ "date": "2026-12-10",
+ "series": "ai",
+ "title": "NYタイムズ、GrokのSpaceX AI部門を著作権侵害で提訴",
+ "lead": [
+  "NYタイムズがSpaceXのAI部門を提訴し、Grokのモデル廃棄まで求めた。",
+  "GoogleはNano Banana 3を検索に搭載し、Anthropicは「AIで論文は増えない」という実験結果を公表した。",
+  "Tidalが完全AI生成曲の削除を始め、AIデータセンターではGiga Energyが4.65億ドルを調達した。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. NYタイムズ、SpaceXのAI部門を著作権侵害で提訴　Grokのモデル廃棄を要求\n米New York Timesは12月7日、旧xAIのSpaceX Super Intelligence（SpaceXSI）を北カリフォルニア連邦地裁に訴えた。数百万本の記事を無断でGrokの学習に使い、有料記事を回答で再現していると主張。損害賠償に加え、同社の記事を含むGrokのモデルと学習データの廃棄を求めている。\n\n**なぜ重要か：** OpenAI・Perplexityに続く3件目の大手AI訴訟で、「モデルそのものの廃棄」を求める点が争点になる。\n\n**確かさ：中**（TheWrapなど複数の報道が事件番号まで一致。訴状本体は未確認）\n\n出典：[TheWrap](https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/)\n\n### 2. Google、画像モデル「Nano Banana 3」を検索に搭載\nGoogleは12月8日、画像の生成・編集ができる「Nano Banana 3」を検索のAIモード、Google Lens、Geminiアプリで使えるようにした。透明背景や、写真の中の特定の物だけを直す編集に対応し、18歳以上のログイン利用者なら無料で使える。生成画像にはSynthIDの透かしとC2PAの来歴情報が付く。\n\n**なぜ重要か：** 世界で最も使われる検索窓から、誰でも高度な画像編集ができるようになる。\n\n**確かさ：中**（Googleの発表を伝える複数の報道で内容が一致）\n\n出典：[Search Engine Roundtable](https://www.seroundtable.com/nano-banana-3-google-search-42707.html)\n\n### 3. Anthropicの実験、AIコーディングで研究は「始めやすく」なるが論文は増えず\nAnthropicとMIT Sloanの研究者は、社会科学者400人に無作為にClaude Codeを配り、使わない群と比べた結果を公表した。新しい研究を始めた数は14%増えたが、論文の数の増加は約3.5%で偶然と区別できなかった。妨げはコードより、データ探しと執筆だったという。\n\n**なぜ重要か：** 「AIで研究者の生産性が上がる」という期待を、無作為化実験で確かめた数少ない例だ。\n\n**確かさ：高**（Anthropicの研究ページで公開。ただし著者にAnthropic社員を含む）\n\n出典：[Anthropic](https://www.anthropic.com/research/coding-agents-social-sciences)\n\n### 4. Tidal、完全にAIで作った曲の配信禁止を開始　約2,900万曲を削除へ\n音楽配信のTidalは12月9日から、完全にAIで生成された曲の受け付けを止め、既存曲の削除を始めた。削除対象は約2,900万曲とされ、過去90日に届いた曲の43%がAI生成と判定されたという。AIを補助に使った曲は引き続き認める。\n\n**なぜ重要か：** 先週のYouTubeの分配除外に続き、配信大手が「全面禁止」まで踏み込んだ。\n\n**確かさ：高**（Tidalの11月24日の発表を複数の報道が伝える。判定方法は非公開）\n\n出典：[Engadget](https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/)\n\n## 注目：AI × データセンター・電力・冷却\n\n### Giga Energy、AIデータセンター向けに4.65億ドルを調達\n電源と設備を一体で用意する「すぐ使えるAIデータセンター」を手がける米Giga Energyが4.65億ドルを調達した。拠点の規模を2027年末に1.2GW、2030年末に7.4GWまで広げる計画だ。\n\n**なぜ重要か：** 電源の確保が遅れの原因になる中、電力込みで短期間に建てる事業者にお金が集まっている。\n\n**確かさ：高**（同社のプレスリリースで確認）\n\n出典：[Yahoo Finance（プレスリリース）](https://finance.yahoo.com/technology/ai/articles/giga-energy-raises-465m-deliver-140000849.html)\n\n## 今日のトレンド\n\nAIが作ったものを「誰が・どこまで使ってよいか」をめぐり、訴訟と配信ルールの両面で線引きが一気に進んでいる。",
+ "items": [
+  {
+   "id": "20261210-ai-01",
+   "category": "規制・政策",
+   "title": "NYタイムズ、SpaceXのAI部門を著作権侵害で提訴　Grokのモデル廃棄を要求",
+   "summary": "New York Timesは12月7日、旧xAIのSpaceX Super Intelligenceを北カリフォルニア連邦地裁に提訴した。記事を無断でGrokの学習に使い、有料記事を回答で再現していると主張し、損害賠償とモデル・学習データの廃棄を求めている。",
+   "why": "OpenAI・Perplexityに続く大手AI訴訟で、モデルそのものの廃棄を求める点が争点になる。",
+   "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/",
+   "source": "TheWrap",
+   "keywords": [
+    "著作権",
+    "Grok",
+    "SpaceX",
+    "New York Times",
+    "訴訟"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "複数の報道が提訴日と事件番号まで一致して伝えている（訴状本体は未確認）",
+    "checks": [
+     "一次情報：訴状本体は未確認（事件番号5:26-cv-15533と報道）",
+     "報道：TheWrap、Tech Times、PPC Landなど複数社"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "NYタイムズがSpaceXのAI部門への訴えで、損害賠償のほかに求めたことは？",
+     "choices": [
+      "Grokの日本でのサービス停止",
+      "記事1本ごとの利用料契約の締結",
+      "同社の記事を含むGrokのモデルと学習データの廃棄",
+      "X（旧Twitter）での記事共有の禁止"
+     ],
+     "answer": 2,
+     "explain": "訴えは損害賠償と差し止めに加え、Timesの記事を取り込んだGrokのモデルと学習データの廃棄を求めている。"
+    }
+   ]
+  },
+  {
+   "id": "20261210-ai-02",
+   "category": "モデル・製品",
+   "title": "Google、画像モデル「Nano Banana 3」を検索に搭載",
+   "summary": "Googleは12月8日、画像の生成・編集モデル「Nano Banana 3」を検索のAIモード、Google Lens、Geminiアプリで使えるようにした。透明背景や特定の物だけを直す編集に対応し、18歳以上のログイン利用者は無料で使える。",
+   "why": "最も使われる検索窓から、誰でも高度な画像編集ができるようになる。",
+   "url": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html",
+   "source": "Search Engine Roundtable",
+   "keywords": [
+    "Google",
+    "Nano Banana",
+    "画像生成",
+    "AIモード"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "Googleの発表を伝える複数の報道で内容が一致",
+    "checks": [
+     "一次情報：Googleの発表文は直接未確認",
+     "報道：Search Engine Roundtable、Chrome Unboxed、PPC Landなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "検索に搭載されたNano Banana 3の特徴として記事に挙がっているものは？",
+     "choices": [
+      "透明背景や、写真の一部の物だけを直す編集ができる",
+      "有料プランの契約者だけが使える",
+      "動画を自動で作る機能が中心である",
+      "生成画像に透かしは付かない"
+     ],
+     "answer": 0,
+     "explain": "透明背景や物単位の編集に対応し、18歳以上のログイン利用者なら無料。生成画像にはSynthIDの透かしが付く。"
+    }
+   ]
+  },
+  {
+   "id": "20261210-ai-03",
+   "category": "研究",
+   "title": "Anthropicの実験、AIコーディングで研究は「始めやすく」なるが論文は増えず",
+   "summary": "AnthropicとMIT Sloanの研究者が、社会科学者400人に無作為にClaude Codeを配り比較した。新しい研究を始めた数は14%増えたが、論文の増加は約3.5%で偶然と区別できなかった。妨げはデータ探しと執筆だったという。",
+   "why": "AIで研究の生産性が上がるかを無作為化実験で確かめた数少ない例だ。",
+   "url": "https://www.anthropic.com/research/coding-agents-social-sciences",
+   "source": "Anthropic",
+   "keywords": [
+    "Anthropic",
+    "Claude Code",
+    "AIコーディング",
+    "研究生産性"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Anthropicの研究ページで論文が公開されている",
+    "checks": [
+     "一次情報：Anthropicのワーキングペーパー",
+     "報道：TheNextWeb、Unite.AI",
+     "注意：著者にAnthropic社員を含む"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "この実験で、研究の進み方を妨げた主な要因とされたのは？",
+     "choices": [
+      "AIの利用料の高さ",
+      "大学の倫理審査の遅れ",
+      "コードのバグの多さ",
+      "データ探しと論文の執筆"
+     ],
+     "answer": 3,
+     "explain": "研究の着手は増えたが、論文化を妨げたのはコードよりデータ探しと執筆だったとしている。"
+    }
+   ]
+  },
+  {
+   "id": "20261210-ai-04",
+   "category": "ビジネス・投資",
+   "title": "Tidal、完全にAIで作った曲の配信禁止を開始　約2,900万曲を削除へ",
+   "summary": "音楽配信のTidalは12月9日から、完全にAIで生成された曲の受け付けを止め、既存曲の削除を始めた。対象は約2,900万曲とされ、過去90日に届いた曲の43%がAI生成と判定されたという。AIを補助に使った曲は引き続き認める。",
+   "why": "YouTubeの分配除外に続き、配信大手が全面禁止まで踏み込んだ。",
+   "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/",
+   "source": "Engadget",
+   "keywords": [
+    "Tidal",
+    "AI生成音楽",
+    "音楽配信",
+    "著作権"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Tidalの11月24日の発表を複数の報道が伝えている",
+    "checks": [
+     "一次情報：Tidalの方針発表（11月24日）",
+     "報道：Engadget、DJ Mag、NMEなど",
+     "注意：判定方法は非公開で、削除数は報道で差がある"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Tidalの新しい方針で、引き続き配信が認められる曲は？",
+     "choices": [
+      "完全にAIで生成された曲",
+      "AIを補助として使って作った曲",
+      "AI生成と判定された曲すべて",
+      "配信事業者がまとめて届けたAI曲"
+     ],
+     "answer": 1,
+     "explain": "禁止されるのは完全にAIで生成した曲で、AIを補助に使った曲は認められる。"
+    }
+   ]
+  },
+  {
+   "id": "20261210-ai-05",
+   "category": "半導体・データセンター",
+   "title": "Giga Energy、AIデータセンター向けに4.65億ドルを調達",
+   "summary": "電源と設備を一体で用意するAIデータセンターを手がける米Giga Energyが4.65億ドルを調達した。拠点の規模を2027年末に1.2GW、2030年末に7.4GWまで広げる計画だ。",
+   "why": "電源確保が遅れの原因になる中、電力込みで短期に建てる事業者に資金が集まっている。",
+   "url": "https://finance.yahoo.com/technology/ai/articles/giga-energy-raises-465m-deliver-140000849.html",
+   "source": "Yahoo Finance（プレスリリース）",
+   "keywords": [
+    "データセンター",
+    "電力",
+    "資金調達",
+    "Giga Energy"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "同社のプレスリリースで確認",
+    "checks": [
+     "一次情報：Giga Energyのプレスリリース",
+     "報道：Quartz"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Giga Energyの事業の特徴として正しいものは？",
+     "choices": [
+      "AI半導体の設計",
+      "海底ケーブルの敷設",
+      "電源と設備を一体にしたAIデータセンターの提供",
+      "AIモデルの学習代行"
+     ],
+     "answer": 2,
+     "explain": "電源込みの「すぐ使える」AIデータセンターを提供し、電源確保の遅れを解消しようとしている。"
+    }
+   ]
+  }
+ ]
+}

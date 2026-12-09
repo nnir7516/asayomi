@@ -1,7 +1,81 @@
 {
  "version": 1,
- "updated": "2026-12-09T07:18:15+09:00",
+ "updated": "2026-12-10T07:18:30+09:00",
  "issues": [
+  {
+   "id": "2026-12-10-ai",
+   "date": "2026-12-10",
+   "series": "ai",
+   "title": "NYタイムズ、GrokのSpaceX AI部門を著作権侵害で提訴",
+   "lead": [
+    "NYタイムズがSpaceXのAI部門を提訴し、Grokのモデル廃棄まで求めた。",
+    "GoogleはNano Banana 3を検索に搭載し、Anthropicは「AIで論文は増えない」という実験結果を公表した。",
+    "Tidalが完全AI生成曲の削除を始め、AIデータセンターではGiga Energyが4.65億ドルを調達した。"
+   ],
+   "items": [
+    {
+     "id": "20261210-ai-01",
+     "category": "規制・政策",
+     "title": "NYタイムズ、SpaceXのAI部門を著作権侵害で提訴　Grokのモデル廃棄を要求",
+     "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/",
+     "keywords": [
+      "著作権",
+      "Grok",
+      "SpaceX",
+      "New York Times",
+      "訴訟"
+     ]
+    },
+    {
+     "id": "20261210-ai-02",
+     "category": "モデル・製品",
+     "title": "Google、画像モデル「Nano Banana 3」を検索に搭載",
+     "url": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html",
+     "keywords": [
+      "Google",
+      "Nano Banana",
+      "画像生成",
+      "AIモード"
+     ]
+    },
+    {
+     "id": "20261210-ai-03",
+     "category": "研究",
+     "title": "Anthropicの実験、AIコーディングで研究は「始めやすく」なるが論文は増えず",
+     "url": "https://www.anthropic.com/research/coding-agents-social-sciences",
+     "keywords": [
+      "Anthropic",
+      "Claude Code",
+      "AIコーディング",
+      "研究生産性"
+     ]
+    },
+    {
+     "id": "20261210-ai-04",
+     "category": "ビジネス・投資",
+     "title": "Tidal、完全にAIで作った曲の配信禁止を開始　約2,900万曲を削除へ",
+     "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/",
+     "keywords": [
+      "Tidal",
+      "AI生成音楽",
+      "音楽配信",
+      "著作権"
+     ]
+    },
+    {
+     "id": "20261210-ai-05",
+     "category": "半導体・データセンター",
+     "title": "Giga Energy、AIデータセンター向けに4.65億ドルを調達",
+     "url": "https://finance.yahoo.com/technology/ai/articles/giga-energy-raises-465m-deliver-140000849.html",
+     "keywords": [
+      "データセンター",
+      "電力",
+      "資金調達",
+      "Giga Energy"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-09-ai",
    "date": "2026-12-09",
