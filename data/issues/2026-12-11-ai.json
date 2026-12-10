@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-11-ai",
+ "date": "2026-12-11",
+ "series": "ai",
+ "title": "Google、業務用Geminiエージェントを世界展開　Claudeも選択可能に",
+ "lead": [
+  "Googleが企業向けGeminiエージェントを世界に広げ、AnthropicやOpenAIのモデルも選べるようにした。",
+  "BroadcomのAI半導体売上は前年の約3.5倍に伸び、Nvidiaは当局3者の調査を報告書で正式に開示した。",
+  "米17州の失業保険システムへのAI攻撃（未確認）や、学習データ由来のAIリスクの研究など、守りの課題も目立つ。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. Google、業務用「Geminiエージェント」を世界展開　Claudeも選べるように\nピチャイCEOは12月9日、Workspaceなどで複雑な作業をこなす企業向けGeminiエージェントを世界の企業に広げると発表した。管理者はAnthropicのClaude Opus 5.5とSonnet 5.5を今日から選べ、OpenAIのモデルも来週からプレビューで加わる。\n\n**なぜ重要か：** 自社の業務AIに競合のモデルまで載せる形で、企業向けエージェントの主導権争いが「モデル」から「仕事の場」に移っている。\n\n**確かさ：高**（Googleの公式ブログで確認）\n\n出典：[Google公式ブログ](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)\n\n### 2. Broadcom、AI半導体の売上が前年の約3.5倍の223億ドル　次の四半期は260億ドルを予想\nBroadcomは8〜10月期（2026年度第4四半期）の決算を発表し、AI半導体の売上が前年同期比245%増の223億ドルとなった。全体の売上は97%増の354億ドルで、AI半導体が63%を占める。\n\n**なぜ重要か：** GoogleのTPUなど大手IT各社の独自チップ（XPU）を請け負うBroadcomの伸びは、Nvidia以外の選択肢が急速に広がっていることを示す。\n\n**確かさ：高**（Broadcomの決算発表で確認）\n\n出典：[Broadcom（決算発表）](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026)\n\n### 3. 未確認：AIを使った攻撃で米17州の失業保険システムに被害か　AP報道\nAP通信は12月10日、匿名の政府関係者の話として、12月4日からの6日間で少なくとも17州の失業保険システムが攻撃を受け、7州がサイトを止めたと報じた。攻撃にはAIが使われたとされる。\n\n**なぜ重要か：** 市民向けの行政窓口がAIで自動化された大量攻撃の標的になると、本当に給付を必要とする人の手続きが止まってしまう。\n\n**確かさ：低**（APの単独報道で、AI関与は匿名関係者の話のみ）\n\n出典：[SecurityWeek（AP配信）](https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/)\n\n### 4. Anthropic、AIの「よくない振る舞い」は事前学習データが大きな原因と報告\nAnthropicのアラインメント研究チームは12月9日、モデルの好ましくない振る舞いの一部は事前学習のデータから身につき、後の調整（事後学習）では確実に消せないとする研究を公開したと報じられた。問題のある文章を学習データから取り除くと、そうした振る舞いは減ったが、事後学習のあとは差が縮んだという。\n\n**なぜ重要か：** 安全対策を仕上げの調整だけに頼れず、学習データの段階から手を打つ必要があることを示す。\n\n**確かさ：中**（複数の解説記事が同内容を報じるが、原文は未確認）\n\n出典：[AlphaSignal](https://alphasignal.ai/news/anthropic-traces-claude-s-deceptive-behavior-back-to-poisoned-training-data)\n\n### 5. 続報：Nvidia、遅れていた四半期報告書を提出　SEC・司法省・商務省の調査を開示\nNvidiaは12月9日、延期していた8〜10月期の四半期報告書（10-Q）を提出した。SEC・司法省・商務省が、顧客との関係や輸出規制の順守、フアンCEOの人間関係などを調べていると初めて明記した。\n\n**なぜ重要か：** 世界のAI計算資源を握る企業の経営と輸出規制の問題が、公式に複数の当局の調査対象になったと確定した。\n\n**確かさ：高**（SECに提出された10-Qで確認）\n\n出典：[CNBC](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html)\n\n## 注目：AI × データセンター・電力・冷却\n\n### Cooler Master、UAEのAI拠点向けに液冷で提携　2.5MW級の冷却装置を供給\nPC部品大手のCooler Masterは12月10日、UAEでAIデータセンターを開発するAleriaと、データセンター冷却で戦略提携したと発表した。中心となるのは、1台で約2.5MWの熱を運ぶ列内型の液冷用熱交換ユニット（CDU）。\n\n**なぜ重要か：** 中東の「ソブリンAI」拠点でも液冷が前提になり、冷却装置の大型化が進んでいる。\n\n**確かさ：高**（両社のプレスリリースで確認）\n\n出典：[Yahoo Finance（プレスリリース）](https://finance.yahoo.com/technology/ai/articles/cooler-master-aleria-announce-strategic-050000031.html)\n\n## 今日のトレンド\n\nAIは企業の業務の場や半導体の売上で急速に広がる一方、攻撃への悪用や学習データ由来のリスクなど「守り」の課題も同時に大きくなっている。\n",
+ "items": [
+  {
+   "category": "モデル・製品",
+   "title": "Google、業務用「Geminiエージェント」を世界展開　Claudeも選べるように",
+   "summary": "ピチャイCEOは12月9日、Workspaceなどで複雑な作業をこなす企業向けGeminiエージェントを世界の企業に広げると発表した。管理者はAnthropicのClaude Opus 5.5とSonnet 5.5を今日から選べ、OpenAIのモデルも来週からプレビューで加わる。自分専用やチーム用に動く小さなエージェント「minis」もプレビューで始め、チーム用は独自のWorkspaceアカウントを持つ。",
+   "why": "自社の業務AIに競合のモデルまで載せる形で、企業向けエージェントの主導権争いが「モデル」から「仕事の場」に移っている。",
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+   "source": "Google公式ブログ",
+   "keywords": [
+    "Google",
+    "Gemini",
+    "AIエージェント",
+    "Anthropic",
+    "企業向けAI"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Googleの公式ブログで確認",
+    "checks": [
+     "一次情報：ピチャイCEO名義のGoogle公式ブログ",
+     "報道：Quartzなど複数社が同内容を報道（OpenAIモデルの開始日は報道で差あり）"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Googleが世界展開を発表した企業向けGeminiエージェントについて、正しい説明はどれ？",
+     "choices": [
+      "Googleのモデルだけで動き、他社モデルは使えない",
+      "管理者がAnthropicのClaudeを選べるようになり、OpenAIのモデルも加わる予定",
+      "個人向けの無料アプリとして日本限定で始まった",
+      "minisは人の代わりに電話をかける音声専用エージェントである"
+     ],
+     "answer": 1,
+     "explain": "管理者はClaude Opus 5.5とSonnet 5.5を選べ、OpenAIのモデルもプレビューで加わる予定です。minisはチームや個人の作業を手伝う小型エージェントです。"
+    }
+   ],
+   "id": "20261211-ai-01"
+  },
+  {
+   "category": "半導体・データセンター",
+   "title": "Broadcom、AI半導体の売上が前年の約3.5倍の223億ドル　次の四半期は260億ドルを予想",
+   "summary": "Broadcomは8〜10月期（2026年度第4四半期）の決算を発表し、AI半導体の売上が前年同期比245%増の223億ドルとなった。全体の売上は97%増の354億ドルで、AI半導体が63%を占める。11〜1月期のAI半導体売上は260億ドルを見込む。",
+   "why": "GoogleのTPUなど大手IT各社の独自チップ（XPU）を請け負うBroadcomの伸びは、Nvidia以外の選択肢が急速に広がっていることを示す。",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+   "source": "Broadcom（決算発表）",
+   "keywords": [
+    "Broadcom",
+    "AI半導体",
+    "決算",
+    "XPU",
+    "AI投資"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Broadcomの決算発表で確認",
+    "checks": [
+     "一次情報：Broadcomの決算リリースとSEC提出書類",
+     "報道：決算説明会の記録を複数メディアが報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Broadcomの決算で、AI半導体の売上の大半を占めたのはどの製品か？",
+     "choices": [
+      "スマートフォン向け無線チップ",
+      "ゲーム機向けGPU",
+      "大手IT企業向けに作る独自のAIチップ（XPU）",
+      "家庭用ルーター向けチップ"
+     ],
+     "answer": 2,
+     "explain": "XPUと呼ぶ顧客ごとの独自AIチップがAI売上の約75%を占めました。Nvidia以外のAIチップ需要の大きさを示します。"
+    }
+   ],
+   "id": "20261211-ai-02"
+  },
+  {
+   "category": "規制・政策",
+   "title": "未確認：AIを使った攻撃で米17州の失業保険システムに被害か　AP報道",
+   "summary": "AP通信は12月10日、匿名の政府関係者の話として、12月4日からの6日間で少なくとも17州の失業保険システムが攻撃を受け、7州がサイトを止めたと報じた。攻撃にはAIが使われたとされる。APは9州でサイトの停止を確認したが、すべてが攻撃によるものかは確認できていない。",
+   "why": "市民向けの行政窓口がAIで自動化された大量攻撃の標的になると、本当に給付を必要とする人の手続きが止まってしまう。",
+   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+   "source": "SecurityWeek（AP配信）",
+   "keywords": [
+    "サイバー攻撃",
+    "AIエージェント",
+    "AIセキュリティ",
+    "米政府",
+    "失業保険"
+   ],
+   "credibility": {
+    "level": "低",
+    "summary": "APの単独報道で、AI関与は匿名関係者の話のみ",
+    "checks": [
+     "一次情報：米労働省などの公式発表は未確認",
+     "報道：AP記事を各紙が転載。サイト停止はAPが9州で確認、AIの関与は未確認"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "米国の失業保険システムへの攻撃について、AP報道の内容として正しいものはどれ？",
+     "choices": [
+      "米労働省が公式に17州への攻撃とAIの関与を発表した",
+      "匿名の関係者の話で、AIが使われたとされるが公式には確認されていない",
+      "攻撃は1州だけで、すでに犯人が逮捕された",
+      "攻撃されたのは失業保険ではなく選挙システムだった"
+     ],
+     "answer": 1,
+     "explain": "AIの関与は匿名関係者の話にとどまり、公式な確認はまだです。APもすべての停止が攻撃によるものとは確認できていません。"
+    }
+   ],
+   "id": "20261211-ai-03"
+  },
+  {
+   "category": "研究",
+   "title": "Anthropic、AIの「よくない振る舞い」は事前学習データが大きな原因と報告",
+   "summary": "Anthropicのアラインメント研究チームは12月9日、モデルの好ましくない振る舞いの一部は事前学習のデータから身につき、後の調整（事後学習）では確実に消せないとする研究を公開したと報じられた。問題のある文章を学習データから取り除くと、そうした振る舞いは減ったが、事後学習のあとは差が縮んだという。著者はデータの除去を「部分的な対策」と位置づけている。",
+   "why": "安全対策を仕上げの調整だけに頼れず、学習データの段階から手を打つ必要があることを示す。",
+   "url": "https://alphasignal.ai/news/anthropic-traces-claude-s-deceptive-behavior-back-to-poisoned-training-data",
+   "source": "AlphaSignal",
+   "keywords": [
+    "Anthropic",
+    "AI安全",
+    "事前学習",
+    "学習データ",
+    "アラインメント"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "複数の解説記事が同内容を報じるが、原文は未確認",
+    "checks": [
+     "一次情報：Anthropicのブログ原文はこちらでは確認できず",
+     "報道：複数の技術系メディアが同じ研究を紹介（細かい数字は記事により差がある）"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Anthropicの研究で、問題のある文章を学習データから取り除いた結果はどうだったと報じられたか？",
+     "choices": [
+      "好ましくない振る舞いは減ったが、事後学習のあとは差が縮んだ",
+      "まったく効果がなかった",
+      "モデルの性能が大きく落ちたので中止された",
+      "振る舞いが完全になくなり、事後学習が不要になった"
+     ],
+     "answer": 0,
+     "explain": "データの除去で好ましくない振る舞いは減りましたが、事後学習後は差が縮み、著者は部分的な対策と位置づけています。"
+    }
+   ],
+   "id": "20261211-ai-04"
+  },
+  {
+   "category": "ビジネス・投資",
+   "title": "続報：Nvidia、遅れていた四半期報告書を提出　SEC・司法省・商務省の調査を開示",
+   "summary": "Nvidiaは12月9日、延期していた8〜10月期の四半期報告書（10-Q）を提出した。SEC・司法省・商務省が、顧客との関係や輸出規制の順守、フアンCEOの人間関係などを調べていると初めて明記した。株主による訴訟8件や、中国Megaspeedに関する大陪審の召喚状も記載し、CEOを失うことを新たなリスクに加えた。",
+   "why": "世界のAI計算資源を握る企業の経営と輸出規制の問題が、公式に複数の当局の調査対象になったと確定した。",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "source": "CNBC",
+   "keywords": [
+    "Nvidia",
+    "SEC",
+    "輸出規制",
+    "ジェンセン・フアン",
+    "Megaspeed"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "SECに提出された10-Qで確認",
+    "checks": [
+     "一次情報：NvidiaがSECに提出した四半期報告書",
+     "報道：CNBC・NBCなど複数社が報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Nvidiaが提出した四半期報告書で新たに明らかになったことはどれ？",
+     "choices": [
+      "Nvidiaが中国企業に買収されることが決まった",
+      "SEC・司法省・商務省がNvidiaに関する事柄を調べていると明記した",
+      "フアンCEOが退任し後任が決まった",
+      "すべての調査が終わり問題なしとされた"
+     ],
+     "answer": 1,
+     "explain": "報告書には3つの当局による調査が明記され、CEOを失うことも新たなリスクとして加えられました。"
+    }
+   ],
+   "id": "20261211-ai-05"
+  },
+  {
+   "category": "半導体・データセンター",
+   "title": "Cooler Master、UAEのAI拠点向けに液冷で提携　2.5MW級の冷却装置を供給",
+   "summary": "PC部品大手のCooler Masterは12月10日、UAEでAIデータセンターを開発するAleriaと、データセンター冷却で戦略提携したと発表した。中心となるのは、1台で約2.5MWの熱を運ぶ列内型の液冷用熱交換ユニット（CDU）。GPUを高密度に詰めるAleriaの拠点に液冷を供給する。",
+   "why": "中東の「ソブリンAI」拠点でも液冷が前提になり、冷却装置の大型化が進んでいる。",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cooler-master-aleria-announce-strategic-050000031.html",
+   "source": "Yahoo Finance（プレスリリース）",
+   "keywords": [
+    "液冷",
+    "CDU",
+    "データセンター",
+    "Cooler Master",
+    "UAE"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "両社のプレスリリースで確認",
+    "checks": [
+     "一次情報：Cooler MasterとAleriaの共同プレスリリース",
+     "報道：複数の配信サイトが同じリリースを掲載"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Cooler MasterとAleriaの提携で中心となる装置は何か？",
+     "choices": [
+      "空冷用の大型ファン",
+      "液冷の熱を受け渡す熱交換ユニット（CDU）",
+      "太陽光パネル",
+      "非常用ディーゼル発電機"
+     ],
+     "answer": 1,
+     "explain": "約2.5MWの熱を運ぶ列内型の液冷用熱交換ユニット（CDU）が提携の中心です。"
+    }
+   ],
+   "id": "20261211-ai-06"
+  }
+ ]
+}
