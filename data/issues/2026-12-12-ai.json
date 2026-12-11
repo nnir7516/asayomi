@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-12-ai",
+ "date": "2026-12-12",
+ "series": "ai",
+ "title": "Anthropic、AIの危険度評価を引き上げ",
+ "lead": [
+  "Anthropicが自社AIのミスアライメントの危険度を「8月より高い」と見直し、AI研究自動化のリスクを「不確か」に変えた。",
+  "米下院で国防権限法の審議入りが否決され、対中AI半導体規制の年内成立が難しくなった。英国ではモデルの重みは侵害コピーではないとの控訴審判断。",
+  "九州電力などが発電所跡地でソブリンAIデータセンターを検討する一方、NscaleはAnthropic向け施設の工事を資金難で止める。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. Anthropic、ミスアライメントの危険度評価を引き上げ\nAnthropicは12月10日、8月のリスク報告書を更新した。AIが意図に反して破局的な害を起こすリスクは「低」のままだが、8月より高まったとした。AI研究の自動化リスクは「低」から「不確か」に変えた。\n\n- **なぜ重要か**：開発企業自身が最新モデルを見て見立てを上げたことは、開発ペースの議論に直接響く。\n- **確かさ：高**（公式発表）\n- 出典：[Anthropic](https://www.anthropic.com/news/risk-report-updates)\n\n### 2. 続報：米下院、国防権限法の審議入りを否決\n下院は12月10日、国防権限法（NDAA）を本会議にかける議事規則を197対224で否決した。中に入っていた対中AI半導体の規制3法案も止まった。主因は情報機関の監視権限をめぐる対立だった。\n\n- **なぜ重要か**：会期末は1月3日で、規制強化が来年に持ち越される可能性が高まった。\n- **確かさ：高**（採決記録と複数報道）\n- 出典：[CNBC](https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html)\n\n### 3. 英控訴院、モデルの重みは「侵害コピーではない」\nGetty ImagesがStability AIを訴えた裁判で、英控訴院は12月10日にGettyの控訴を棄却した。作品の複製を含まないモデルの重みは侵害コピーに当たらないと判断した。暗記の場合などは判断していない。\n\n- **なぜ重要か**：AIモデル自体が侵害品かという争点で、英国の上級審が開発側に沿う判断を示した。\n- **確かさ：中**（複数報道。判決文は未確認）\n- 出典：[The Decoder](https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy)\n\n### 4. 九州電力など、旧川内発電所跡地でソブリンAIデータセンターの実証を検討\n九州電力、東芝、ソニーネットワークコミュニケーションズは12月9日、鹿児島県薩摩川内市の発電所跡地で、国内で自律運用できるAIデータセンターの実証を検討すると発表した。中古GPUの再利用、複数チップの組み合わせ、量子技術のセキュリティを柱にする。\n\n- **なぜ重要か**：発電所跡地の送電網を生かし、国産のAI基盤を地方につくる一例になる。\n- **確かさ：高**（公式発表）\n- 出典：[九州電力](https://www.kyuden.co.jp/press/2026/h261209b-1.html)\n\n## 注目：AI × データセンター・電力・冷却\n\n### Nscale、Anthropic向けデータセンターの工事を段階的に停止\n英Nscaleは、Anthropic向けの米ウェストバージニア州「Monarch Compute Campus」の工事を段階的に止める。資金調達が未完了で、2027年1〜3月の完了後に再開する見込み。Bloombergは少なくとも300億ドルが必要と報じた。\n\n- **なぜ重要か**：資金の手当てが、電力や冷却と並ぶ制約になっている。\n- **確かさ：中**（会社側の説明を複数報道が伝える）\n- 出典：[DatacenterDynamics](https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/)\n\n## 今日のトレンドを一文で\nAIの「速さ」に対して、企業の自己評価、議会、裁判所、資金市場がそれぞれブレーキやルールの形を示した一日だった。\n",
+ "items": [
+  {
+   "id": "20261212-ai-01",
+   "category": "研究",
+   "title": "Anthropic、AIが人の意図から外れる「ミスアライメント」の危険度評価を引き上げ",
+   "summary": "Anthropicは12月10日、8月のリスク報告書の評価を更新した。AIが意図に反して破局的な害を起こすリスクは「低」のままだが、8月時点より高まったと説明した。AIがAI研究を自動化するリスクは「低」から「不確か」に変えた。",
+   "why": "開発企業自身が、最新の社内モデルを見て危険度の見立てを上げたことは、開発ペースの議論に直接影響する。",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "source": "Anthropic",
+   "keywords": [
+    "Anthropic",
+    "AI安全",
+    "アラインメント",
+    "研究自動化",
+    "フロンティアAI"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Anthropicの公式発表で確認",
+    "checks": [
+     "一次情報：Anthropicの公式ページ「Updating the alignment and AI R&D risk assessments」",
+     "報道：複数の技術メディアが同内容を報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Anthropicが今回、AI研究の自動化リスクの評価をどう変えたか？",
+     "choices": [
+      "「低」から「高」に引き上げた",
+      "「低」から「不確か」に変えた",
+      "「中」から「低」に下げた",
+      "評価をやめて非公開にした"
+     ],
+     "answer": 1,
+     "explain": "「低」とは言い切れなくなったが「中」「高」は言い過ぎとして、「不確か」に変えた。"
+    }
+   ]
+  },
+  {
+   "id": "20261212-ai-02",
+   "category": "規制・政策",
+   "title": "続報：米下院、国防権限法の審議入りを否決　対中AI半導体規制の年内成立に暗雲",
+   "summary": "米下院は12月10日、国防権限法（NDAA）を本会議にかけるための議事規則の採決で197対224で否決された。法案に入っていたMATCH法など対中AI半導体の輸出規制3法案も先に進めなくなった。否決の主因は、同時に扱う情報機関の監視権限をめぐる対立だった。",
+   "why": "議会の会期は1月3日で終わるため、半導体輸出規制の強化が来年に持ち越される可能性が高まった。",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "source": "CNBC",
+   "keywords": [
+    "輸出規制",
+    "AI半導体",
+    "米議会",
+    "NDAA",
+    "中国AI"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "下院の採決記録とCNBC・ロイターなどの報道で確認",
+    "checks": [
+     "一次情報：下院の採決結果（議事規則197対224）",
+     "報道：CNBC、ロイターなど複数社"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "12月10日の下院の採決で否決されたものは何か？",
+     "choices": [
+      "対中半導体規制法案そのもの",
+      "国防権限法の最終可決",
+      "国防権限法を本会議にかけるための議事規則",
+      "Nvidiaへの制裁決議"
+     ],
+     "answer": 2,
+     "explain": "否決されたのは審議入りのための議事規則で、規制法案自体への賛否投票ではない。"
+    }
+   ]
+  },
+  {
+   "id": "20261212-ai-03",
+   "category": "規制・政策",
+   "title": "英控訴院、Stability AIのモデルの重みは「侵害コピーではない」　Gettyの控訴棄却",
+   "summary": "英国の控訴院は12月10日、Getty ImagesがStability AIを訴えた裁判で、Gettyの控訴を棄却した。学習に写真を使っても、作品の複製を含まないモデルの重みは著作権法上の「侵害コピー」に当たらないと判断した。モデルが作品を丸暗記している場合などは判断していない。",
+   "why": "AIモデルそのものが著作権侵害品かという争点で、英国の上級審が初めて開発側に沿う判断を示した。",
+   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
+   "source": "The Decoder",
+   "keywords": [
+    "著作権",
+    "Stability AI",
+    "Getty Images",
+    "AI学習",
+    "英国"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "判決番号付きで複数の報道・法律事務所が伝えている（判決文は未確認）",
+    "checks": [
+     "一次情報：判決（[2026] EWCA Civ 1599）は直接確認できず",
+     "報道：The Decoder、Unite.AI、Lexologyなど複数"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "英控訴院の判断の範囲として正しいものは？",
+     "choices": [
+      "作品の複製を含まないモデルの重みは侵害コピーではない",
+      "AI学習はすべて著作権侵害にならない",
+      "モデルが作品を暗記していても侵害ではない",
+      "Stability AIに賠償を命じた"
+     ],
+     "answer": 0,
+     "explain": "作品の複製を含まないモデルに限った判断で、暗記の場合などは判断していない。"
+    }
+   ]
+  },
+  {
+   "id": "20261212-ai-04",
+   "category": "日本の動き",
+   "title": "九州電力・東芝・ソニー系、旧川内発電所跡地で「ソブリンAI」データセンターの実証を検討",
+   "summary": "九州電力、東芝、ソニーネットワークコミュニケーションズは12月9日、鹿児島県薩摩川内市の旧川内発電所跡地で、国内で自律的にAIを運用できる次世代データセンターの実証を検討すると発表した。中古GPUの再利用、GPU・TPU・NPUなど複数チップの組み合わせ、量子技術を使うセキュリティを柱にする。",
+   "why": "発電所跡地の送電網を生かして、国産のAI計算基盤を地方につくる動きの一例になる。",
+   "url": "https://www.kyuden.co.jp/press/2026/h261209b-1.html",
+   "source": "九州電力",
+   "keywords": [
+    "ソブリンAI",
+    "データセンター",
+    "九州電力",
+    "東芝",
+    "日本"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "九州電力の公式発表で確認",
+    "checks": [
+     "一次情報：九州電力のプレスリリース",
+     "報道：AI Watch、電波新聞、NHKなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "この実証の柱に含まれないものは？",
+     "choices": [
+      "中古GPUを再利用する資源循環",
+      "複数種類のチップを組み合わせる計算基盤",
+      "量子技術を使うセキュリティ",
+      "海外クラウドへの全面移行"
+     ],
+     "answer": 3,
+     "explain": "目的は国内で自律的にAIを運用することで、海外クラウドへの移行は逆の方向。"
+    }
+   ]
+  },
+  {
+   "id": "20261212-ai-05",
+   "category": "半導体・データセンター",
+   "title": "Nscale、Anthropic向けの米データセンター工事を段階的に停止　資金調達が未完了",
+   "summary": "英Nscaleは、Anthropicに計算資源を提供する予定の米ウェストバージニア州「Monarch Compute Campus」の工事を段階的に止めると明らかにした。資金調達がまだ完了しておらず、2027年1〜3月の調達完了後に再開する見込みとしている。Bloombergは、少なくとも300億ドルの調達が必要と報じた。",
+   "why": "巨額のAIデータセンター計画でも、資金の手当てが電力や冷却と並ぶ制約になっていることを示す。",
+   "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
+   "source": "DatacenterDynamics",
+   "keywords": [
+    "Nscale",
+    "Anthropic",
+    "データセンター",
+    "資金調達",
+    "AI投資"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "会社側の説明を複数の報道が伝えている（公式リリースは未確認）",
+    "checks": [
+     "一次情報：Nscaleの声明（報道経由）",
+     "報道：DCD、CNBC、Yahoo Financeなど複数"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Nscaleが工事を止める理由として説明したものは？",
+     "choices": [
+      "電力会社の送電が間に合わない",
+      "資金調達がまだ完了していない",
+      "Anthropicが契約を解除した",
+      "州の規制で建設が禁止された"
+     ],
+     "answer": 1,
+     "explain": "資金調達が未完了のためで、調達後に再開するとしている。"
+    }
+   ]
+  }
+ ]
+}

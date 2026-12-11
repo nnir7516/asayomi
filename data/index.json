@@ -1,7 +1,85 @@
 {
  "version": 1,
- "updated": "2026-12-11T07:17:47+09:00",
+ "updated": "2026-12-12T07:17:26+09:00",
  "issues": [
+  {
+   "id": "2026-12-12-ai",
+   "date": "2026-12-12",
+   "series": "ai",
+   "title": "Anthropic、AIの危険度評価を引き上げ",
+   "lead": [
+    "Anthropicが自社AIのミスアライメントの危険度を「8月より高い」と見直し、AI研究自動化のリスクを「不確か」に変えた。",
+    "米下院で国防権限法の審議入りが否決され、対中AI半導体規制の年内成立が難しくなった。英国ではモデルの重みは侵害コピーではないとの控訴審判断。",
+    "九州電力などが発電所跡地でソブリンAIデータセンターを検討する一方、NscaleはAnthropic向け施設の工事を資金難で止める。"
+   ],
+   "items": [
+    {
+     "id": "20261212-ai-01",
+     "category": "研究",
+     "title": "Anthropic、AIが人の意図から外れる「ミスアライメント」の危険度評価を引き上げ",
+     "url": "https://www.anthropic.com/news/risk-report-updates",
+     "keywords": [
+      "Anthropic",
+      "AI安全",
+      "アラインメント",
+      "研究自動化",
+      "フロンティアAI"
+     ]
+    },
+    {
+     "id": "20261212-ai-02",
+     "category": "規制・政策",
+     "title": "続報：米下院、国防権限法の審議入りを否決　対中AI半導体規制の年内成立に暗雲",
+     "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+     "keywords": [
+      "輸出規制",
+      "AI半導体",
+      "米議会",
+      "NDAA",
+      "中国AI"
+     ]
+    },
+    {
+     "id": "20261212-ai-03",
+     "category": "規制・政策",
+     "title": "英控訴院、Stability AIのモデルの重みは「侵害コピーではない」　Gettyの控訴棄却",
+     "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
+     "keywords": [
+      "著作権",
+      "Stability AI",
+      "Getty Images",
+      "AI学習",
+      "英国"
+     ]
+    },
+    {
+     "id": "20261212-ai-04",
+     "category": "日本の動き",
+     "title": "九州電力・東芝・ソニー系、旧川内発電所跡地で「ソブリンAI」データセンターの実証を検討",
+     "url": "https://www.kyuden.co.jp/press/2026/h261209b-1.html",
+     "keywords": [
+      "ソブリンAI",
+      "データセンター",
+      "九州電力",
+      "東芝",
+      "日本"
+     ]
+    },
+    {
+     "id": "20261212-ai-05",
+     "category": "半導体・データセンター",
+     "title": "Nscale、Anthropic向けの米データセンター工事を段階的に停止　資金調達が未完了",
+     "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
+     "keywords": [
+      "Nscale",
+      "Anthropic",
+      "データセンター",
+      "資金調達",
+      "AI投資"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-11-ai",
    "date": "2026-12-11",
