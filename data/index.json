@@ -1,7 +1,36 @@
 {
  "version": 1,
- "updated": "2026-12-12T07:17:26+09:00",
+ "updated": "2026-12-12T07:19:25+09:00",
  "issues": [
+  {
+   "id": "2026-12-12-thermal",
+   "date": "2026-12-12",
+   "series": "thermal",
+   "title": "2.7 kW級チップの0.5U冷却：噴流の当て方とフィン形状でホットスポット温度差を8 °Cから1.7 °Cへ",
+   "lead": [
+    "2739 W・ホットスポット445 W/cm²のAIチップを、板厚6 mmの噴流衝突型コールドプレートで冷やすCFD研究（台湾、2026年12月）。",
+    "フィンは面積を増やすほど良いわけではなく、噴流が底まで届く「複合フィン」がピンフィンより熱抵抗を37%下げた。",
+    "従来の直交流は下流ほど熱くなるが、分配戻り型の噴流ではホットスポット間の温度差が8.02 °Cから1.72 °Cに縮んだ。"
+   ],
+   "items": [
+    {
+     "id": "20261212-thermal-01",
+     "category": "液冷・コールドプレート",
+     "title": "0.5Uデータセンターサーバーの不均一発熱源に対する、噴流衝突型直接液冷の表面構造の影響の数値解析",
+     "url": "https://www.mdpi.com/2227-9717/14/24/4004",
+     "keywords": [
+      "噴流衝突冷却",
+      "コールドプレート",
+      "ホットスポット",
+      "スカイブフィン",
+      "圧力損失",
+      "CFD"
+     ],
+     "paperId": "10.3390/pr14244004",
+     "titleOriginal": "Numerical Investigation of Surface Structure Effects on Impingement Direct Liquid Cooling for Non-Uniform Heat Sources in 0.5U Data-Center Servers"
+    }
+   ]
+  },
   {
    "id": "2026-12-12-ai",
    "date": "2026-12-12",

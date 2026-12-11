@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="sans-serif">
+<rect width="400" height="300" fill="#ffffff" />
+<text x="200" y="22" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">H/d＝5での面積基準熱抵抗</text>
+<text x="10" y="50" font-size="16" fill="#475569">単位 cm²·K/W（小さいほど良い）</text>
+<line x1="110" y1="64" x2="110" y2="262" stroke="#334155" stroke-width="2" />
+<text x="10" y="92" font-size="16" fill="#0f172a">PF ピン</text><rect x="110" y="72" width="170" height="28" fill="#94a3b8" /><text x="288" y="92" font-size="16" fill="#0f172a">0.269</text><text x="10" y="140" font-size="16" fill="#0f172a">CF 複合</text><rect x="110" y="120" width="107" height="28" fill="#ea580c" /><text x="225" y="140" font-size="16" fill="#0f172a">0.169</text><text x="10" y="188" font-size="16" fill="#0f172a">CSF</text><rect x="110" y="168" width="108" height="28" fill="#94a3b8" /><text x="226" y="188" font-size="16" fill="#0f172a">0.170</text><text x="10" y="236" font-size="16" fill="#0f172a">OSF</text><rect x="110" y="216" width="160" height="28" fill="#94a3b8" /><text x="278" y="236" font-size="16" fill="#0f172a">0.253</text>
+<text x="10" y="288" font-size="16" fill="#475569">圧損は4種とも約1.31〜1.34 kPa</text>
+</svg>

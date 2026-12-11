@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="sans-serif">
+<rect width="400" height="300" fill="#ffffff" />
+<text x="200" y="22" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">ホットスポットの平均接合温度</text>
+<rect x="10" y="36" width="14" height="14" fill="#64748b" />
+<text x="30" y="49" font-size="16" fill="#0f172a">SV 従来の直交流</text>
+<rect x="200" y="36" width="14" height="14" fill="#ea580c" />
+<text x="220" y="49" font-size="16" fill="#0f172a">CF 噴流＋複合</text>
+<line x1="60" y1="60" x2="60" y2="246" stroke="#334155" stroke-width="2" />
+<text x="10" y="95" font-size="16" fill="#0f172a">HS1</text><rect x="60" y="66" width="67" height="22" fill="#64748b" /><text x="135" y="83" font-size="16" fill="#0f172a">95.3 °C</text><rect x="60" y="92" width="72" height="22" fill="#ea580c" /><text x="140" y="109" font-size="16" fill="#0f172a">95.7 °C</text><text x="10" y="159" font-size="16" fill="#0f172a">HS2</text><rect x="60" y="130" width="142" height="22" fill="#64748b" /><text x="210" y="147" font-size="16" fill="#0f172a">101.2 °C</text><rect x="60" y="156" width="94" height="22" fill="#ea580c" /><text x="162" y="173" font-size="16" fill="#0f172a">97.4 °C</text><text x="10" y="223" font-size="16" fill="#0f172a">HS3</text><rect x="60" y="194" width="168" height="22" fill="#64748b" /><text x="236" y="211" font-size="16" fill="#0f172a">103.3 °C</text><rect x="60" y="220" width="72" height="22" fill="#ea580c" /><text x="140" y="237" font-size="16" fill="#0f172a">95.7 °C</text>
+<text x="10" y="270" font-size="16" fill="#475569">棒は90 °C起点（差を見やすく）</text>
+<text x="10" y="292" font-size="16" fill="#475569">流れはHS1→HS3、入口40 °C</text>
+</svg>
