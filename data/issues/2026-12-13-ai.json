@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-13-ai",
+ "date": "2026-12-13",
+ "series": "ai",
+ "title": "OpenAI、新しい主力モデル「GPT-6.3 Astra」を公開",
+ "lead": [
+  "OpenAIが「GPT-6.3 Astra」を公開。音声と動画をそのまま理解でき、有料プランの利用上限は約3倍に。",
+  "Nvidiaは海外の地域クラウド向けGPUを自社で持ち続け、所在と利用者を点検する方式に切り替えると表明。",
+  "Microsoftは最先端AIの公開前に政府の安全試験を義務づける法律を要望。Googleは生成コンテンツの判定ツールを強化。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. OpenAI、新しい主力モデル「GPT-6.3 Astra」を公開\nOpenAIは12月11日（米国時間）、ChatGPT・Codex・API向けの新しい主力モデル「GPT-6.3 Astra」を公開しました。音声と動画を直接読み込めるようになり、Plus・Pro・Businessの利用上限は前のGPT-6.2 Astraの約3倍です。APIの価格は据え置きです。\n\n**なぜ重要か：** 評判が割れたGPT-6.2から約1か月での交代で、各社の主力モデルの入れ替わりがさらに速くなっています。\n\n**確かさ：中**（MacRumors・VentureBeatなど複数の報道で確認。OpenAI公式ページは今回確認できず）\n\n出典：[MacRumors](https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/)\n\n### 2. Nvidia、海外の地域クラウド向けGPUを「売らずに持ち続ける」方式へ\nNvidiaのジェンスン・フアンCEOは12月10日、米下院情報委員会の非公開の場で、地域クラウド事業者に渡すシステムの所有権を自社に残し、定期的に点検すると説明しました。最新世代のVera Rubinからこの方式を始めるとしています。中国への横流しへの批判を受けた対策です。\n\n**なぜ重要か：** 売り切りから「貸して見守る」形に変わり、輸出管理の実効性とNvidiaの収益の形の両方に影響します。\n\n**確かさ：中**（複数の報道が発言を伝える。Nvidiaの正式発表は未確認）\n\n出典：[GV Wire](https://gvwire.com/2026/12/10/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe/)\n\n### 3. Microsoft、最先端AIの公開前に政府の安全試験を義務づけるよう要望\nMicrosoftのブラッド・スミス社長は12月8日、最も高性能なAIモデルを公開前に政府が試験し、危険なら公開を止められる法律を2027年前半に成立させるよう議会に求めました。クラウド事業者による利用者の本人確認なども提案しています。\n\n**なぜ重要か：** 大手AI企業みずからが「自主的な約束では足りない」として、拘束力のある規制を求めた点が異例です。\n\n**確かさ：中**（Bloomberg系・GeekWireなど複数の報道で確認）\n\n出典：[GeekWire](https://geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases)\n\n### 4. Google、AI生成コンテンツの判定ツールを強化\nGoogleは12月10日、SynthID Detectorで画像・動画・音声のC2PA（来歴情報）を確認できるようにしました。Google Cloudでは、画像がAI生成かを調べる「Verify AI API」の一般提供も始めました（利用は申請制）。\n\n**なぜ重要か：** EUで生成コンテンツの表示義務が始まり、真偽を確かめる仕組みの需要が高まっています。\n\n**確かさ：高**（Googleの公式ブログで確認）\n\n出典：[Google公式ブログ](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector)\n\n## 注目：AI × データセンター・電力・冷却\n今回は、過去24時間に新しい大きな発表は見つかりませんでした。\n\n## 今日のトレンド\nモデルの性能競争が続く一方で、チップの行き先やモデルの公開前試験など「誰がどう管理するか」が議論の中心になりつつあります。",
+ "items": [
+  {
+   "id": "20261213-ai-01",
+   "category": "モデル・製品",
+   "title": "OpenAI、新しい主力モデル「GPT-6.3 Astra」を公開",
+   "summary": "OpenAIは12月11日、ChatGPT・Codex・API向けの新しい主力モデル「GPT-6.3 Astra」を公開した。音声と動画を直接読み込めるようになり、Plus・Pro・Businessの利用上限はGPT-6.2 Astraの約3倍。APIの価格は据え置き。",
+   "why": "評判が割れたGPT-6.2から約1か月での交代で、主力モデルの入れ替わりがさらに速くなっている。",
+   "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+   "source": "MacRumors",
+   "keywords": [
+    "OpenAI",
+    "GPT-6.3",
+    "マルチモーダル",
+    "ChatGPT"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "複数の報道で確認できたが、OpenAI公式ページは今回確認できなかった",
+    "checks": [
+     "一次情報：OpenAI公式ページは検索で見つからず",
+     "報道：MacRumors、VentureBeat、Quartz、Yahoo Financeなどが報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "GPT-6.3 Astraで初めてできるようになったとされることは？",
+     "choices": [
+      "API価格が半額になった",
+      "音声と動画を直接読み込めるようになった",
+      "無料ユーザーだけに先行提供された",
+      "オープンウェイトで公開された"
+     ],
+     "answer": 1,
+     "explain": "音声と動画を直接理解できるようになったのが大きな特徴。API価格は据え置きで、有料プランから提供されている。"
+    }
+   ]
+  },
+  {
+   "id": "20261213-ai-02",
+   "category": "半導体・データセンター",
+   "title": "Nvidia、海外の地域クラウド向けGPUを「売らずに持ち続ける」方式へ",
+   "summary": "フアンCEOは12月10日、米下院情報委員会の非公開の場で、地域クラウド事業者に渡すシステムの所有権を自社に残し、定期的に点検すると説明した。最新世代のVera Rubinから始めるという。中国への横流しへの批判を受けた対策。",
+   "why": "売り切りから「貸して見守る」形に変わり、輸出管理の実効性とNvidiaの収益の形の両方に影響する。",
+   "url": "https://gvwire.com/2026/12/10/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe/",
+   "source": "GV Wire",
+   "keywords": [
+    "Nvidia",
+    "輸出規制",
+    "GPU",
+    "クラウド"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "複数の報道が発言内容を伝えているが、Nvidiaの正式発表は確認できなかった",
+    "checks": [
+     "一次情報：Nvidiaの公式発表は未確認",
+     "報道：GV Wire、Business Insiderなど複数が報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Nvidiaが地域クラウド事業者向けに始めるとした方式は？",
+     "choices": [
+      "GPUの販売を全面的にやめる",
+      "中国企業向けの専用GPUを作る",
+      "システムの所有権を自社に残し、定期的に点検する",
+      "米国内のクラウド企業にだけ販売する"
+     ],
+     "answer": 2,
+     "explain": "所有権を自社に残すことで、どこに置かれ誰が使っているかを把握し、横流しを防ぐ狙い。"
+    }
+   ]
+  },
+  {
+   "id": "20261213-ai-03",
+   "category": "規制・政策",
+   "title": "Microsoft、最先端AIの公開前に政府の安全試験を義務づけるよう要望",
+   "summary": "Microsoftのブラッド・スミス社長は12月8日、最も高性能なAIモデルを公開前に政府が試験し、危険なら公開を止められる法律を2027年前半に成立させるよう議会に求めた。クラウド事業者による利用者の本人確認なども提案した。",
+   "why": "大手AI企業みずからが自主的な約束では足りないとして、拘束力のある規制を求めた点が異例。",
+   "url": "https://geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases",
+   "source": "GeekWire",
+   "keywords": [
+    "Microsoft",
+    "AI安全性",
+    "米国AI規制",
+    "公開前試験"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "複数の報道機関が同じ内容を伝えている",
+    "checks": [
+     "一次情報：Microsoftの白書・ブログは今回直接確認できず",
+     "報道：BNN Bloomberg、CTV、GeekWire、TechRepublicなどが報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "スミス社長が議会に求めた法律の中身として正しいものは？",
+     "choices": [
+      "高性能AIを公開前に政府が試験し、危険なら公開を止められるようにする",
+      "AI企業への課税を強化する",
+      "AIの研究開発を一時停止する",
+      "オープンソースAIを全面的に禁止する"
+     ],
+     "answer": 0,
+     "explain": "公開前の政府試験と、必要なら公開を止める権限を求めた。自主的な約束だけでは不十分という立場。"
+    }
+   ]
+  },
+  {
+   "id": "20261213-ai-04",
+   "category": "モデル・製品",
+   "title": "Google、AI生成コンテンツの判定ツールを強化　Verify AI APIを一般提供",
+   "summary": "Googleは12月10日、SynthID Detectorで画像・動画・音声のC2PA（来歴情報）を確認できるようにした。Google Cloudでは画像がAI生成かを調べるVerify AI APIの一般提供を始めた（利用は申請制）。",
+   "why": "EUで生成コンテンツの表示義務が始まり、真偽を確かめる仕組みの需要が高まっている。",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+   "source": "Google公式ブログ",
+   "keywords": [
+    "Google",
+    "SynthID",
+    "C2PA",
+    "ディープフェイク対策"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Googleの公式ブログで確認",
+    "checks": [
+     "一次情報：Google公式ブログ",
+     "報道：Android Authority、Unite.AIなどが報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "今回SynthID Detectorに加わった機能は？",
+     "choices": [
+      "文章の盗用を見つける機能",
+      "AIで画像を自動修正する機能",
+      "動画を自動で翻訳する機能",
+      "画像・動画・音声のC2PA来歴情報を確認する機能"
+     ],
+     "answer": 3,
+     "explain": "C2PAの来歴情報の確認が加わった。ただし署名は誰が付けたかを示すもので、写っている内容が本物かまでは保証しない。"
+    }
+   ]
+  }
+ ]
+}

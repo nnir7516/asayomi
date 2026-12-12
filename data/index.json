@@ -1,7 +1,68 @@
 {
  "version": 1,
- "updated": "2026-12-12T07:19:25+09:00",
+ "updated": "2026-12-13T07:17:57+09:00",
  "issues": [
+  {
+   "id": "2026-12-13-ai",
+   "date": "2026-12-13",
+   "series": "ai",
+   "title": "OpenAI、新しい主力モデル「GPT-6.3 Astra」を公開",
+   "lead": [
+    "OpenAIが「GPT-6.3 Astra」を公開。音声と動画をそのまま理解でき、有料プランの利用上限は約3倍に。",
+    "Nvidiaは海外の地域クラウド向けGPUを自社で持ち続け、所在と利用者を点検する方式に切り替えると表明。",
+    "Microsoftは最先端AIの公開前に政府の安全試験を義務づける法律を要望。Googleは生成コンテンツの判定ツールを強化。"
+   ],
+   "items": [
+    {
+     "id": "20261213-ai-01",
+     "category": "モデル・製品",
+     "title": "OpenAI、新しい主力モデル「GPT-6.3 Astra」を公開",
+     "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+     "keywords": [
+      "OpenAI",
+      "GPT-6.3",
+      "マルチモーダル",
+      "ChatGPT"
+     ]
+    },
+    {
+     "id": "20261213-ai-02",
+     "category": "半導体・データセンター",
+     "title": "Nvidia、海外の地域クラウド向けGPUを「売らずに持ち続ける」方式へ",
+     "url": "https://gvwire.com/2026/12/10/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe/",
+     "keywords": [
+      "Nvidia",
+      "輸出規制",
+      "GPU",
+      "クラウド"
+     ]
+    },
+    {
+     "id": "20261213-ai-03",
+     "category": "規制・政策",
+     "title": "Microsoft、最先端AIの公開前に政府の安全試験を義務づけるよう要望",
+     "url": "https://geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases",
+     "keywords": [
+      "Microsoft",
+      "AI安全性",
+      "米国AI規制",
+      "公開前試験"
+     ]
+    },
+    {
+     "id": "20261213-ai-04",
+     "category": "モデル・製品",
+     "title": "Google、AI生成コンテンツの判定ツールを強化　Verify AI APIを一般提供",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+     "keywords": [
+      "Google",
+      "SynthID",
+      "C2PA",
+      "ディープフェイク対策"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-12-thermal",
    "date": "2026-12-12",
