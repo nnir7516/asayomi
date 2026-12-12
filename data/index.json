@@ -1,7 +1,36 @@
 {
  "version": 1,
- "updated": "2026-12-13T07:17:57+09:00",
+ "updated": "2026-12-13T07:19:36+09:00",
  "issues": [
+  {
+   "id": "2026-12-13-thermal",
+   "date": "2026-12-13",
+   "series": "thermal",
+   "title": "液体金属×銅めっきダイヤモンドのTIM――熱伝導率86.9 W/(m·K)、だが125℃で2週間後には約27まで劣化",
+   "lead": [
+    "液体ガリウムに銅めっきダイヤモンドを50 vol%混ぜたTIMで、熱伝導率は純Ga（約29）の約3倍の86.9 W/(m·K)に達した。",
+    "CPU実機では市販グリス比で約14℃、純Ga比で約4℃チップ温度が下がった。",
+    "ただし125℃・大気中の放置ではCuGa₂生成と酸化で劣化し、336時間後に約27 W/(m·K)へ。銅ベースのコールドプレートに液体金属を使うなら界面バリアと封止が必須。"
+   ],
+   "items": [
+    {
+     "id": "20261213-thermal-01",
+     "category": "熱材料",
+     "title": "液体金属／銅めっきダイヤモンド複合TIMの熱特性と信頼性",
+     "url": "https://www.mdpi.com/2079-4991/16/21/1340",
+     "keywords": [
+      "TIM",
+      "液体金属",
+      "ダイヤモンドフィラー",
+      "金属間化合物",
+      "信頼性",
+      "熱伝導率"
+     ],
+     "paperId": "10.3390/nano16211340",
+     "titleOriginal": "Study on the Thermal Properties and Reliability of Liquid Metal/Copper-Coated Diamond Composite Thermal Interface Materials"
+    }
+   ]
+  },
   {
    "id": "2026-12-13-ai",
    "date": "2026-12-13",

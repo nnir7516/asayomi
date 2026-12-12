@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 345">
+<rect width="400" height="345" fill="#ffffff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">LM-CCD複合TIMの構造</text>
+<rect x="40" y="40" width="300" height="40" fill="#9aa5b1" />
+<text x="190" y="66" font-size="16" text-anchor="middle" fill="#111">CPUのふた（発熱側）</text>
+<rect x="40" y="80" width="300" height="120" fill="#cfd8e3" />
+<circle cx="80" cy="140" r="24" fill="#c06a2b" /><circle cx="80" cy="140" r="19" fill="#eef4fb" stroke="#7a8ca0" />
+<circle cx="135" cy="118" r="24" fill="#c06a2b" /><circle cx="135" cy="118" r="19" fill="#eef4fb" stroke="#7a8ca0" />
+<circle cx="140" cy="168" r="24" fill="#c06a2b" /><circle cx="140" cy="168" r="19" fill="#eef4fb" stroke="#7a8ca0" />
+<circle cx="192" cy="140" r="24" fill="#c06a2b" /><circle cx="192" cy="140" r="19" fill="#eef4fb" stroke="#7a8ca0" />
+<circle cx="246" cy="114" r="24" fill="#c06a2b" /><circle cx="246" cy="114" r="19" fill="#eef4fb" stroke="#7a8ca0" />
+<circle cx="250" cy="166" r="24" fill="#c06a2b" /><circle cx="250" cy="166" r="19" fill="#eef4fb" stroke="#7a8ca0" />
+<circle cx="302" cy="140" r="24" fill="#c06a2b" /><circle cx="302" cy="140" r="19" fill="#eef4fb" stroke="#7a8ca0" />
+<rect x="40" y="200" width="300" height="40" fill="#d9a066" />
+<text x="190" y="226" font-size="16" text-anchor="middle" fill="#111">ヒートシンク（銅ベース）</text>
+<line x1="365" y1="50" x2="365" y2="225" stroke="#d62728" stroke-width="4" />
+<polygon points="355,222 375,222 365,240" fill="#d62728" />
+<text x="378" y="150" font-size="16" fill="#d62728" writing-mode="tb">熱</text>
+<circle cx="56" cy="270" r="10" fill="#eef4fb" stroke="#7a8ca0" />
+<text x="74" y="276" font-size="16" fill="#222">ダイヤモンド（約150μm）</text>
+<rect x="46" y="292" width="20" height="10" fill="#c06a2b" />
+<text x="74" y="303" font-size="16" fill="#222">銅めっき（約1.9μm）</text>
+<rect x="46" y="316" width="20" height="16" fill="#cfd8e3" stroke="#7a8ca0" />
+<text x="74" y="330" font-size="16" fill="#222">液体Ga（母材）</text>
+<text x="230" y="330" font-size="16" fill="#222">試験時の層厚1mm</text>
+</svg>
