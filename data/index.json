@@ -1,7 +1,82 @@
 {
  "version": 1,
- "updated": "2026-12-13T07:19:36+09:00",
+ "updated": "2026-12-14T07:18:15+09:00",
  "issues": [
+  {
+   "id": "2026-12-14-ai",
+   "date": "2026-12-14",
+   "series": "ai",
+   "title": "トランプ大統領、AIでサイバー防御を強める覚書に署名",
+   "lead": [
+    "トランプ大統領が、AIで連邦政府のサイバー防御を強める覚書に署名。日本でも日立とSakana AIがインフラ防御で提携。",
+    "Googleは最長8時間の音声を扱える文字起こし専用モデル「Gemini Transcribe 1」を公開。",
+    "カリフォルニア州ではAIの自己改良に使う計算量を制限する法案、アリゾナ州ではSpaceXの6GW級拠点が前進。"
+   ],
+   "items": [
+    {
+     "id": "20261214-ai-01",
+     "category": "規制・政策",
+     "title": "トランプ大統領、AIで連邦政府のサイバー防御を強める覚書に署名",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+     "keywords": [
+      "米国AI政策",
+      "サイバーセキュリティ",
+      "AI防御",
+      "重要インフラ"
+     ]
+    },
+    {
+     "id": "20261214-ai-02",
+     "category": "モデル・製品",
+     "title": "Google、文字起こし専用モデル「Gemini Transcribe 1」を公開",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+     "keywords": [
+      "Google",
+      "音声認識",
+      "文字起こし",
+      "Gemini API"
+     ]
+    },
+    {
+     "id": "20261214-ai-03",
+     "category": "規制・政策",
+     "title": "カリフォルニア州で「AIがAIを作る」計算量に上限を設ける法案　元OpenAI・Anthropic社員も支援",
+     "url": "https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth",
+     "keywords": [
+      "米国AI規制",
+      "カリフォルニア州",
+      "計算資源",
+      "AI安全"
+     ]
+    },
+    {
+     "id": "20261214-ai-04",
+     "category": "日本の動き",
+     "title": "日立とSakana AI、社会インフラ向けのAIサイバー防御で提携",
+     "url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/",
+     "keywords": [
+      "日立製作所",
+      "Sakana AI",
+      "サイバーセキュリティ",
+      "重要インフラ",
+      "ソブリンAI"
+     ]
+    },
+    {
+     "id": "20261214-ai-05",
+     "category": "半導体・データセンター",
+     "title": "SpaceXの6GW級AI拠点、アリゾナ州の郡委員会が土地利用を承認",
+     "url": "https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+     "keywords": [
+      "SpaceX",
+      "データセンター",
+      "電力",
+      "乾式冷却",
+      "アリゾナ州"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-13-thermal",
    "date": "2026-12-13",
