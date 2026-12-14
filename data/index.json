@@ -1,7 +1,80 @@
 {
  "version": 1,
- "updated": "2026-12-14T07:19:27+09:00",
+ "updated": "2026-12-15T07:17:40+09:00",
  "issues": [
+  {
+   "id": "2026-12-15-ai",
+   "date": "2026-12-15",
+   "series": "ai",
+   "title": "韓国、国民向けの無料AI「AI for All」を今日から提供",
+   "lead": [
+    "韓国政府が国産AIを国民に無料で使わせる「AI for All」を12月15日に開始。SKテレコム・KT・Kakaoが運営する。",
+    "GoogleがAI学習データ大手Mercorとの取引を一時停止と報道。OpenAIはabc予想などの証明を主張する論文12本を公開。",
+    "G20マイアミ首脳会議でAIが議題に。データセンター冷却ではKarmanが3.2億ドルを調達。"
+   ],
+   "items": [
+    {
+     "id": "20261215-ai-01",
+     "category": "規制・政策",
+     "title": "韓国、国民向けの無料AI「AI for All」を今日から提供",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/south-korea-to-introduce-public-ai-service-on-december-15-minister-says-",
+     "keywords": [
+      "韓国",
+      "ソブリンAI",
+      "公共AIサービス",
+      "SKテレコム"
+     ]
+    },
+    {
+     "id": "20261215-ai-02",
+     "category": "ビジネス・投資",
+     "title": "Google、AI学習データ大手Mercorとの取引を一時停止と報道",
+     "url": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/",
+     "keywords": [
+      "Google",
+      "Mercor",
+      "学習データ",
+      "米中対立"
+     ]
+    },
+    {
+     "id": "20261215-ai-03",
+     "category": "研究",
+     "title": "OpenAI、「abc予想」の証明を含むと主張する数学論文12本を公開",
+     "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
+     "keywords": [
+      "OpenAI",
+      "数学",
+      "abc予想",
+      "Lean"
+     ]
+    },
+    {
+     "id": "20261215-ai-04",
+     "category": "規制・政策",
+     "title": "G20マイアミ首脳会議、AIが議題に　米国は「新たな規制機関はつくらない」路線",
+     "url": "https://globalnews.ca/news/12190310/carney-in-miami-g20-ai-summit/",
+     "keywords": [
+      "G20",
+      "AIガバナンス",
+      "米国AI政策",
+      "国際協調"
+     ]
+    },
+    {
+     "id": "20261215-ai-05",
+     "category": "半導体・データセンター",
+     "title": "Karman Industries、水を使わないデータセンター冷却で3.2億ドルを調達",
+     "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+     "keywords": [
+      "データセンター冷却",
+      "ヒートポンプ",
+      "資金調達",
+      "Karman Industries"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-14-thermal",
    "date": "2026-12-14",
