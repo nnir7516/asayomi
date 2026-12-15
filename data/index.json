@@ -1,7 +1,97 @@
 {
  "version": 1,
- "updated": "2026-12-15T07:17:40+09:00",
+ "updated": "2026-12-16T07:17:46+09:00",
  "issues": [
+  {
+   "id": "2026-12-16-ai",
+   "date": "2026-12-16",
+   "series": "ai",
+   "title": "OpenAIとGoogle、同じ日に「代わりに操作するAI」を一般向けに拡大",
+   "lead": [
+    "OpenAIはMacを動画で見ながら操作する「Skydive」を、Googleは無料のGeminiエージェントを米国など4か国で同じ日に始めた。",
+    "米上院では超党派で、商務省が危険な最先端AIの開発を最長30日止められる法案が出され、英CMAはMetaにWhatsAppから他社AIを締め出さないよう命じた。",
+    "日本政府はOpenAIとサイバー防御の覚書を結び、CloudflareはAI企業向けにCPU計算基盤の86億ドル超の契約を発表した。"
+   ],
+   "items": [
+    {
+     "id": "20261216-ai-01",
+     "category": "モデル・製品",
+     "title": "OpenAI、Macをリアルタイムで操作する「Skydive」を公開",
+     "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+     "keywords": [
+      "OpenAI",
+      "Skydive",
+      "コンピューター操作",
+      "AIエージェント",
+      "ChatGPT"
+     ]
+    },
+    {
+     "id": "20261216-ai-02",
+     "category": "モデル・製品",
+     "title": "Google、新しいGeminiエージェントを米国など4か国で無料に",
+     "url": "https://gemini.google/overview/agent/",
+     "keywords": [
+      "Google",
+      "Gemini",
+      "AIエージェント",
+      "無料提供"
+     ]
+    },
+    {
+     "id": "20261216-ai-03",
+     "category": "規制・政策",
+     "title": "米上院に超党派法案　商務省が危険な最先端AIの作業を最長30日止められる",
+     "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+     "keywords": [
+      "米国AI規制",
+      "米議会",
+      "商務省",
+      "フロンティアAI",
+      "AI安全"
+     ]
+    },
+    {
+     "id": "20261216-ai-04",
+     "category": "規制・政策",
+     "title": "英CMA、MetaにWhatsAppから他社AIエージェントを締め出さないよう暫定命令",
+     "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+     "keywords": [
+      "Meta",
+      "Muse",
+      "WhatsApp",
+      "競争法",
+      "AIエージェント"
+     ]
+    },
+    {
+     "id": "20261216-ai-05",
+     "category": "日本の動き",
+     "title": "日本政府、OpenAIとサイバー防御の覚書",
+     "url": "https://www.nikkei.com/article/DGXZQOUA1593X0V11C26A2000000/",
+     "keywords": [
+      "国家サイバー統括室",
+      "OpenAI",
+      "サイバーセキュリティ",
+      "AIセキュリティ",
+      "日本政府"
+     ]
+    },
+    {
+     "id": "20261216-ai-06",
+     "category": "半導体・データセンター",
+     "title": "Cloudflare、AI企業向けにCPU計算基盤で86億ドル超・7年の契約",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+     "keywords": [
+      "Cloudflare",
+      "CPU",
+      "データセンター",
+      "AIエージェント",
+      "AI投資"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-15-ai",
    "date": "2026-12-15",

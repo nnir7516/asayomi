@@ -1,0 +1,235 @@
+{
+ "id": "2026-12-16-ai",
+ "date": "2026-12-16",
+ "series": "ai",
+ "title": "OpenAIとGoogle、同じ日に「代わりに操作するAI」を一般向けに拡大",
+ "lead": [
+  "OpenAIはMacを動画で見ながら操作する「Skydive」を、Googleは無料のGeminiエージェントを米国など4か国で同じ日に始めた。",
+  "米上院では超党派で、商務省が危険な最先端AIの開発を最長30日止められる法案が出され、英CMAはMetaにWhatsAppから他社AIを締め出さないよう命じた。",
+  "日本政府はOpenAIとサイバー防御の覚書を結び、CloudflareはAI企業向けにCPU計算基盤の86億ドル超の契約を発表した。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. OpenAI、Macをリアルタイムで操作する「Skydive」を公開\nChatGPTのMac版アプリに、声や文字の指示で画面を見ながらMacを操作する「Skydive」が加わった。従来のように画面写真を何度も送るのではなく、画面を動画で流し続けるため、OpenAIは従来の操作機能より17倍速い（最速設定では26倍）としている。まずProとBusiness Premiumの利用者向けで、EEA・英国・スイスのPro利用者は対象外、Windows版は時期未定。\n\n**なぜ重要か**：AIがパソコンを「人と同じ速さ」で操作できるかどうかが、エージェント普及の分かれ目になっている。\n\n**確かさ：高**（OpenAI公式の告知と複数の報道で確認。速度の数字はOpenAI自身の測定）\n\n出典：[OpenAI Developer Community](https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315)\n\n### 2. Google、新しいGeminiエージェントを米国など4か国で無料に\nGoogleは12月14日、Geminiアプリの「Agent」タブで、メールや予定の整理、買い物などを代わりに進めるエージェントを始めた。米国・カナダ・豪州・韓国の18歳以上の個人アカウントなら無料で使えるが、回数の上限がある。他の国へは2027年初めに広げる予定。\n\n**なぜ重要か**：これまで有料プラン中心だったエージェント機能が無料に降りてきて、一般の人が日常的に使う段階に入る。\n\n**確かさ：高**（Google公式ページと複数の報道で確認）\n\n出典：[Google Gemini](https://gemini.google/overview/agent/)\n\n### 3. 米上院に超党派法案　商務省が危険な最先端AIの作業を最長30日止められる\n共和党のバンクス議員と民主党のキム議員が「Frontier Model Visibility Act」を提出した。年間売上5億ドル以上などの非公開モデル開発企業に、安全評価などの四半期報告と、重大な国家安全保障リスクの72時間以内の通報を求める。商務省は裁判所を通さずに一時停止を命じられる。オープンウェイトのモデルは対象外。\n\n**なぜ重要か**：「新しい規制機関はつくらない」米政権の下でも、既存の省庁に強い権限を持たせる案が超党派で出てきた。\n\n**確かさ：中**（議員側の発表を複数社が報道。法案の全文はまだ公開されていない）\n\n出典：[The Hill](https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/)\n\n### 4. 英CMA、MetaにWhatsAppから他社AIエージェントを締め出さないよう暫定命令\n英国の競争当局CMAは12月14日、調査が終わるまで、Metaに他社のAIエージェントを調査開始前と同じ条件でWhatsAppで使わせるよう命じた。Metaが自社エージェント「Muse」を優遇していないかを調べている。米国ではフロリダ州の司法長官も、Museが利用者のメッセージを無断で読んだとの報道を受けてMetaに召喚状を出した。\n\n**なぜ重要か**：メッセージアプリが「AIエージェントの入口」になる中で、プラットフォームの囲い込みとプライバシーの両面で規制が動き出した。\n\n**確かさ：高**（CMAの発表とフロリダ州司法長官の投稿で確認、複数の報道あり）\n\n出典：[The Next Web](https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures)\n\n### 5. 日本政府、OpenAIとサイバー防御の覚書\n国家サイバー統括室は12月15日、OpenAIとサイバーセキュリティ対策の覚書を結んだ。AIを悪用した攻撃の動きや、まだ知られていない脆弱性の情報を共有するほか、OpenAIが政府職員向けの研修にも協力する。\n\n**なぜ重要か**：AIを使った攻撃が各国で相次ぐ中、日本も海外のAI企業と組んで防御側にAIを取り込む。\n\n**確かさ：高**（日経・共同通信・テレビ朝日など複数社が報道。政府の発表に基づく）\n\n出典：[日本経済新聞](https://www.nikkei.com/article/DGXZQOUA1593X0V11C26A2000000/)\n\n## 注目：AI × データセンター・電力・冷却\n\n### Cloudflare、AI企業向けにCPU計算基盤で86億ドル超・7年の契約\nCloudflareは、名前を伏せた米国の大手AI企業と、7年間で86億ドルを超える契約を結んだと発表した。中身はGPUではなくCPUの計算基盤で、AIエージェントによる通信の急増を見込んだもの。約23億ドルの追加設備投資が必要になるとしている。\n\n**なぜ重要か**：エージェントの普及で、GPUだけでなくCPUや電力・設備の需要も大きく伸び始めている。\n\n**確かさ：高**（CloudflareのSEC提出資料で確認）\n\n出典：[Cloudflare 8-K（SEC）](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm)\n\n## 今日のトレンドを一文で\nAIが「代わりにパソコンやアプリを操作する」段階が一般向けに広がり、同時にその入口と安全をめぐる規制が米英で一気に動き出した。",
+ "items": [
+  {
+   "id": "20261216-ai-01",
+   "category": "モデル・製品",
+   "title": "OpenAI、Macをリアルタイムで操作する「Skydive」を公開",
+   "summary": "ChatGPTのMac版アプリに、声や文字の指示で画面を見ながらMacを操作する「Skydive」が加わった。画面写真を何度も送る代わりに画面を動画で流し続けるため、OpenAIは従来の操作機能より17倍速いとしている。まずProとBusiness Premium向けで、Windows版は時期未定。",
+   "why": "AIがパソコンを人と同じ速さで操作できるかどうかが、エージェント普及の分かれ目になっている。",
+   "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+   "source": "OpenAI Developer Community",
+   "keywords": [
+    "OpenAI",
+    "Skydive",
+    "コンピューター操作",
+    "AIエージェント",
+    "ChatGPT"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "OpenAI公式の告知と複数の報道で確認（速度はOpenAI自身の測定）",
+    "checks": [
+     "一次情報：OpenAI Developer Communityの公式告知",
+     "報道：MacRumors、SiliconANGLEなど複数社"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Skydiveが従来のChatGPTのコンピューター操作より速くなった主な理由は？",
+     "choices": [
+      "専用のAIチップをMacに追加したから",
+      "画面写真を繰り返し送る代わりに画面を動画で流し続けるから",
+      "操作をすべてクラウド上の仮想マシンで行うから",
+      "キーボード操作を省き音声だけに限ったから"
+     ],
+     "answer": 1,
+     "explain": "Skydiveはデスクトップの映像を動画としてモデルに流し続けるため、スクリーンショットを何度も送る従来方式より大幅に速いとOpenAIは説明している。"
+    }
+   ]
+  },
+  {
+   "id": "20261216-ai-02",
+   "category": "モデル・製品",
+   "title": "Google、新しいGeminiエージェントを米国など4か国で無料に",
+   "summary": "Googleは12月14日、Geminiアプリの「Agent」タブで、メールや予定の整理、買い物などを代わりに進めるエージェントを始めた。米国・カナダ・豪州・韓国の18歳以上の個人アカウントは無料で使えるが、回数の上限がある。他の国へは2027年初めに広げる予定。",
+   "why": "有料プラン中心だったエージェント機能が無料になり、一般の人が日常的に使う段階に入る。",
+   "url": "https://gemini.google/overview/agent/",
+   "source": "Google Gemini",
+   "keywords": [
+    "Google",
+    "Gemini",
+    "AIエージェント",
+    "無料提供"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "Google公式ページと複数の報道で確認",
+    "checks": [
+     "一次情報：Geminiの公式紹介ページ",
+     "報道：Droid Life、technology.orgなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "新しいGeminiエージェントの無料提供について正しいものは？",
+     "choices": [
+      "全世界の利用者がすぐに無制限で使える",
+      "企業向けアカウント限定で無料になった",
+      "米国・カナダ・豪州・韓国の個人アカウントで、上限付きで無料",
+      "日本が最初の提供国に選ばれた"
+     ],
+     "answer": 2,
+     "explain": "無料提供はまず4か国の18歳以上の個人アカウント向けで、利用回数の上限がある。他国へは2027年初めに広げる予定。"
+    }
+   ]
+  },
+  {
+   "id": "20261216-ai-03",
+   "category": "規制・政策",
+   "title": "米上院に超党派法案　商務省が危険な最先端AIの作業を最長30日止められる",
+   "summary": "バンクス議員（共和）とキム議員（民主）が「Frontier Model Visibility Act」を提出した。大手の非公開モデル開発企業に安全評価などの四半期報告と、重大な国家安全保障リスクの72時間以内の通報を求め、商務省が裁判所を通さず一時停止を命じられるようにする。オープンウェイトのモデルは対象外。",
+   "why": "新しい規制機関をつくらない米政権の下でも、既存の省庁に強い権限を持たせる案が超党派で出てきた。",
+   "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+   "source": "The Hill",
+   "keywords": [
+    "米国AI規制",
+    "米議会",
+    "商務省",
+    "フロンティアAI",
+    "AI安全"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "議員側の発表を複数社が報道。法案全文は未公開",
+    "checks": [
+     "一次情報：議員事務所の発表（法案全文は未公開）",
+     "報道：The Hill、WBIWなど複数社"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "この法案で対象外とされているのはどれ？",
+     "choices": [
+      "オープンウェイトのモデル",
+      "社内だけで使う未公開モデル",
+      "年間売上5億ドル以上の非公開モデル開発企業",
+      "国家安全保障リスクの通報"
+     ],
+     "answer": 0,
+     "explain": "法案は大手の非公開（クローズド）モデル開発企業が対象で、オープンウェイト・オープンソースのモデルは除外されている。社内向けの未公開モデルは対象に含まれる。"
+    }
+   ]
+  },
+  {
+   "id": "20261216-ai-04",
+   "category": "規制・政策",
+   "title": "英CMA、MetaにWhatsAppから他社AIエージェントを締め出さないよう暫定命令",
+   "summary": "英国の競争当局CMAは12月14日、調査が終わるまで他社のAIエージェントを調査開始前と同じ条件でWhatsAppで使わせるようMetaに命じた。Metaが自社エージェント「Muse」を優遇していないかを調べている。米フロリダ州の司法長官も、Museが利用者のメッセージを無断で読んだとの報道を受けてMetaに召喚状を出した。",
+   "why": "メッセージアプリがAIエージェントの入口になる中で、囲い込みとプライバシーの両面で規制が動き出した。",
+   "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+   "source": "The Next Web",
+   "keywords": [
+    "Meta",
+    "Muse",
+    "WhatsApp",
+    "競争法",
+    "AIエージェント"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "CMAの発表とフロリダ州司法長官の投稿で確認",
+    "checks": [
+     "一次情報：CMAの暫定措置の発表、フロリダ州司法長官のX投稿",
+     "報道：ロイター（U.S. News経由）、The Next Webなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "英CMAの暫定命令がMetaに求めたことは？",
+     "choices": [
+      "WhatsApp上でMeta自身のAIの提供をやめること",
+      "調査中は他社のAIエージェントを以前と同じ条件でWhatsAppで使わせること",
+      "Museで集めた利用者データをすべて削除すること",
+      "WhatsAppを英国で一時停止すること"
+     ],
+     "answer": 1,
+     "explain": "CMAは調査が終わるまで、他社のAIエージェントを調査開始前と同じ条件で動かせるようにすることを求めた。Meta自身のAI提供は止めていない。"
+    }
+   ]
+  },
+  {
+   "id": "20261216-ai-05",
+   "category": "日本の動き",
+   "title": "日本政府、OpenAIとサイバー防御の覚書",
+   "summary": "国家サイバー統括室は12月15日、OpenAIとサイバーセキュリティ対策の覚書を結んだ。AIを悪用した攻撃の動きや未知の脆弱性の情報を共有し、OpenAIは政府職員向けの研修にも協力する。",
+   "why": "AIを使った攻撃が各国で相次ぐ中、日本も海外のAI企業と組んで防御側にAIを取り込む。",
+   "url": "https://www.nikkei.com/article/DGXZQOUA1593X0V11C26A2000000/",
+   "source": "日本経済新聞",
+   "keywords": [
+    "国家サイバー統括室",
+    "OpenAI",
+    "サイバーセキュリティ",
+    "AIセキュリティ",
+    "日本政府"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "政府の発表に基づき複数の報道機関が伝えている",
+    "checks": [
+     "一次情報：国家サイバー統括室の発表（報道経由）",
+     "報道：日本経済新聞、共同通信、テレビ朝日など"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "政府とOpenAIの覚書の内容として正しいものは？",
+     "choices": [
+      "政府の全システムをOpenAIのクラウドに移す",
+      "OpenAIの国内データセンター建設を補助する",
+      "AI悪用の攻撃動向や未知の脆弱性の情報を共有し、職員研修でも協力する",
+      "国産LLMをOpenAIと共同開発する"
+     ],
+     "answer": 2,
+     "explain": "覚書は情報共有と人材育成が柱で、AIを悪用した攻撃の動向や未知の脆弱性を共有し、OpenAIが政府職員の研修に協力する。"
+    }
+   ]
+  },
+  {
+   "id": "20261216-ai-06",
+   "category": "半導体・データセンター",
+   "title": "Cloudflare、AI企業向けにCPU計算基盤で86億ドル超・7年の契約",
+   "summary": "Cloudflareは、名前を伏せた米国の大手AI企業と、7年間で86億ドルを超える契約を結んだと発表した。中身はGPUではなくCPUの計算基盤で、AIエージェントによる通信の急増を見込んだもの。約23億ドルの追加設備投資が必要になるとしている。",
+   "why": "エージェントの普及で、GPUだけでなくCPUや電力・設備の需要も伸び始めている。",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+   "source": "Cloudflare 8-K（SEC）",
+   "keywords": [
+    "Cloudflare",
+    "CPU",
+    "データセンター",
+    "AIエージェント",
+    "AI投資"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "CloudflareのSEC提出資料（8-K）で確認",
+    "checks": [
+     "一次情報：Cloudflareの8-K添付の発表文",
+     "報道：Bloomberg、The Next Webなど"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Cloudflareの今回の大型契約で提供するものは？",
+     "choices": [
+      "AI学習用のGPUクラスタ",
+      "AIエージェントの通信増を見込んだCPUの計算基盤",
+      "データセンター向けの発電設備",
+      "AIモデルそのもののライセンス"
+     ],
+     "answer": 1,
+     "explain": "顧客はAIエージェントによる通信の急増を見込んでおり、CloudflareはGPUではなくCPUの計算基盤を専用に提供する。"
+    }
+   ]
+  }
+ ]
+}
