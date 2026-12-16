@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330">
+<rect width="400" height="330" fill="#ffffff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">流速 3.7 m/s での比較（CFD）</text>
+<text x="20" y="56" font-size="16" fill="#222">熱抵抗 R_hs（K/W）小さいほど良い</text>
+<text x="20" y="196" font-size="16" fill="#222">圧損 Δp（Pa）小さいほど良い</text>
+<text x="82" y="88" font-size="16" text-anchor="end" fill="#222">PF-6</text>
+<rect x="90" y="70" width="185" height="24" fill="#7f8c8d" />
+<text x="281" y="88" font-size="16" fill="#222">0.84</text>
+<text x="82" y="122" font-size="16" text-anchor="end" fill="#222">TO-3D</text>
+<rect x="90" y="104" width="187" height="24" fill="#c9772e" />
+<text x="283" y="122" font-size="16" fill="#222">0.85</text>
+<text x="82" y="156" font-size="16" text-anchor="end" fill="#222">TO-3DR</text>
+<rect x="90" y="138" width="191" height="24" fill="#1a7f5a" />
+<text x="287" y="156" font-size="16" fill="#222">0.87</text>
+<text x="82" y="228" font-size="16" text-anchor="end" fill="#222">PF-6</text>
+<rect x="90" y="210" width="152" height="24" fill="#7f8c8d" />
+<text x="248" y="228" font-size="16" fill="#222">34.5</text>
+<text x="82" y="262" font-size="16" text-anchor="end" fill="#222">TO-3D</text>
+<rect x="90" y="244" width="203" height="24" fill="#c9772e" />
+<text x="299" y="262" font-size="16" fill="#222">46.2</text>
+<text x="82" y="296" font-size="16" text-anchor="end" fill="#222">TO-3DR</text>
+<rect x="90" y="278" width="124" height="24" fill="#1a7f5a" />
+<text x="220" y="296" font-size="16" fill="#222">28.1</text>
+</svg>

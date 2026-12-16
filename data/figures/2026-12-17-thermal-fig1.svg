@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#ffffff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">試験部の断面（流れ方向に見る）</text>
+<rect x="80" y="50" width="240" height="192" fill="#eaf3fb" stroke="#333" stroke-width="2" />
+<rect x="104" y="240" width="192" height="16" fill="#9aa3ad" stroke="#333" />
+<g fill="#c9772e">
+<rect x="104" y="60" width="192" height="180" fill="#f3d9bd" stroke="#c9772e" stroke-dasharray="5 4" />
+<rect x="116" y="62" width="14" height="178" /><rect x="156" y="62" width="14" height="178" /><rect x="196" y="62" width="14" height="178" /><rect x="236" y="62" width="14" height="178" /><rect x="276" y="62" width="14" height="178" />
+</g>
+<rect x="122" y="136" width="156" height="24" fill="#ffffff" stroke="#c9772e" /><text x="200" y="154" font-size="16" text-anchor="middle" fill="#222">設計領域 40 mm角</text>
+<line x1="80" y1="266" x2="320" y2="266" stroke="#333" /><line x1="80" y1="260" x2="80" y2="272" stroke="#333" /><line x1="320" y1="260" x2="320" y2="272" stroke="#333" />
+<text x="200" y="288" font-size="16" text-anchor="middle" fill="#222">流路の幅 50 mm（高さ 40 mm）</text>
+<text x="40" y="150" font-size="16" text-anchor="middle" fill="#1a5fa0">すき間</text>
+<text x="40" y="170" font-size="16" text-anchor="middle" fill="#1a5fa0">5 mm</text>
+<text x="360" y="150" font-size="16" text-anchor="middle" fill="#1a5fa0">すき間</text>
+<text x="360" y="170" font-size="16" text-anchor="middle" fill="#1a5fa0">5 mm</text>
+<text x="200" y="46" font-size="16" text-anchor="middle" fill="#1a5fa0">上のすき間 約2 mm</text>
+<text x="330" y="236" font-size="16" fill="#c0392b">25 W</text>
+<text x="330" y="254" font-size="16" fill="#c0392b">↑底面</text>
+</svg>
