@@ -1,7 +1,98 @@
 {
  "version": 1,
- "updated": "2026-12-17T07:18:58+09:00",
+ "updated": "2026-12-18T07:17:33+09:00",
  "issues": [
+  {
+   "id": "2026-12-18-ai",
+   "date": "2026-12-18",
+   "series": "ai",
+   "title": "米4州、OpenAI・Anthropicなどに最先端AIの開発一時停止を求め提訴",
+   "lead": [
+    "米4州の司法長官が、OpenAI・Anthropicなどに最先端AIの開発一時停止を求めて提訴した。",
+    "GoogleはFTCに10億ドルを払って和解し、サイバー防御専用の「Gemini Titanium」を限られた相手に公開した。",
+    "商務長官はNvidia製GPUの中国流出で上院から追及され、Anthropicには170億ドルの借り入れ報道（未確認）が出た。"
+   ],
+   "items": [
+    {
+     "id": "20261218-ai-01",
+     "category": "規制・政策",
+     "title": "米4州、OpenAI・Anthropicなどに最先端AIの開発一時停止を求め提訴",
+     "url": "https://www.nbcnews.com/tech/tech-news/four-states-sue-halt-major-tech-companies-developing-dangerous-ai-rcna614484",
+     "keywords": [
+      "米国AI規制",
+      "訴訟",
+      "フロンティアAI",
+      "AI安全",
+      "州司法長官"
+     ]
+    },
+    {
+     "id": "20261218-ai-02",
+     "category": "規制・政策",
+     "title": "続報：Google、FTCに10億ドルで和解　学校はAIなしの検索を選べるように",
+     "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
+     "keywords": [
+      "Google",
+      "FTC",
+      "教育AI",
+      "子どものプライバシー",
+      "Gemini"
+     ]
+    },
+    {
+     "id": "20261218-ai-03",
+     "category": "モデル・製品",
+     "title": "Google、サイバー防御専用モデル「Gemini Titanium」を限定公開",
+     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+     "keywords": [
+      "Google",
+      "Gemini Titanium",
+      "AIセキュリティ",
+      "サイバーセキュリティ",
+      "脆弱性"
+     ]
+    },
+    {
+     "id": "20261218-ai-04",
+     "category": "規制・政策",
+     "title": "ラトニック商務長官、Nvidia製GPUの中国流出で上院公聴会　超党派から厳しい追及",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+     "keywords": [
+      "輸出規制",
+      "Nvidia",
+      "米議会",
+      "中国AI",
+      "Megaspeed"
+     ]
+    },
+    {
+     "id": "20261218-ai-05",
+     "category": "ビジネス・投資",
+     "title": "未確認：Anthropic、Nvidia製GPU購入へ約170億ドルの借り入れを協議とBloomberg報道",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic",
+     "keywords": [
+      "Anthropic",
+      "Nvidia",
+      "AI投資",
+      "GPU",
+      "資金調達"
+     ]
+    },
+    {
+     "id": "20261218-ai-06",
+     "category": "半導体・データセンター",
+     "title": "Mistral AI、パリ近郊の計算基盤拡張に政府保証つきで2.29億ユーロを借り入れ",
+     "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+     "keywords": [
+      "Mistral AI",
+      "データセンター",
+      "ソブリンAI",
+      "資金調達",
+      "フランス"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-17-thermal",
    "date": "2026-12-17",
