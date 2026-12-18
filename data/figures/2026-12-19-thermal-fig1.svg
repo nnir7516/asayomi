@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="sans-serif">
+<rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+<text x="200" y="26" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">ろう付け継手の断面（模式）</text>
+<rect x="10" y="40" width="380" height="44" fill="#cfd8e3" stroke="#555" />
+<text x="20" y="68" font-size="16" fill="#222">Al 6061-T6（母材）</text>
+<text x="380" y="68" font-size="16" fill="#222" text-anchor="end">約70 HV</text>
+<rect x="10" y="84" width="380" height="34" fill="#f4b183" stroke="#555" />
+<text x="20" y="107" font-size="16" fill="#222">Al側界面層 約22.6μm</text>
+<text x="380" y="107" font-size="16" fill="#222" text-anchor="end">約211 HV</text>
+<rect x="10" y="118" width="380" height="60" fill="#fff2cc" stroke="#555" />
+<text x="20" y="142" font-size="16" fill="#222">ろう材部 Zn-15Al</text>
+<text x="20" y="166" font-size="16" fill="#222">すき間 0.1mm</text>
+<text x="380" y="154" font-size="16" fill="#222" text-anchor="end">約131 HV</text>
+<rect x="10" y="178" width="380" height="34" fill="#e2a46b" stroke="#555" />
+<text x="20" y="201" font-size="16" fill="#222">Cu側界面層 約2μm</text>
+<text x="380" y="201" font-size="16" fill="#222" text-anchor="end">約111 HV</text>
+<rect x="10" y="212" width="380" height="44" fill="#e8b48a" stroke="#555" />
+<text x="20" y="240" font-size="16" fill="#222">純銅（母材）</text>
+<text x="380" y="240" font-size="16" fill="#222" text-anchor="end">約51 HV</text>
+<text x="200" y="282" font-size="16" text-anchor="middle" fill="#222">430℃・振幅12μm・20kHz・20秒</text>
+<text x="200" y="308" font-size="16" text-anchor="middle" fill="#555">厚さは模式的・硬さはろう付けまま</text>
+</svg>

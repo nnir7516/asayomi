@@ -1,7 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-19T07:17:52+09:00",
+ "updated": "2026-12-19T07:20:13+09:00",
  "issues": [
+  {
+   "id": "2026-12-19-thermal",
+   "date": "2026-12-19",
+   "series": "thermal",
+   "title": "フラックスなしの超音波ろう付けで作るCu/Al継手――加熱後の組織・硬さ・熱特性",
+   "lead": [
+    "Zn-15Alろう材を使い、430℃でフラックスなしの超音波ろう付けを行うと、Cu/Al継手は接合率97.3%、せん断強さ95.24MPaになった。",
+    "300℃以下の熱処理で新しい相は見つからず、Al側界面層の厚さ約22.6μmは変わらなかった。熱伝導率は全体として上がる傾向だった。",
+    "ただし熱サイクル、気密、熱処理後の強度は調べていない。水冷板に使うには、継手を含めた熱抵抗の実測と信頼性試験が必要。"
+   ],
+   "items": [
+    {
+     "id": "20261219-thermal-01",
+     "category": "流路・製造",
+     "title": "段階的な熱処理による、超音波ろう付けCu/Al複合ヒートシンクの組織変化と熱特性の向上",
+     "url": "https://www.mdpi.com/2075-4701/16/5/517",
+     "keywords": [
+      "ろう付け",
+      "異種金属接合",
+      "金属間化合物",
+      "Cu/Al複合ヒートシンク",
+      "熱処理"
+     ],
+     "paperId": "10.3390/met16050517",
+     "titleOriginal": "Microstructure Evolution and Thermal Performance Enhancement of Ultrasonically Brazed Cu/Al Composite Heat Sinks via Gradient Heat Treatment"
+    }
+   ]
+  },
   {
    "id": "2026-12-19-ai",
    "date": "2026-12-19",

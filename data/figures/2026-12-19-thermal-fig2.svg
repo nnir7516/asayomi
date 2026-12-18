@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="sans-serif">
+<rect x="0" y="0" width="400" height="300" fill="#ffffff" />
+<line x1="60" y1="250.0" x2="360" y2="250.0" stroke="#ddd" /><text x="54" y="255.0" font-size="16" text-anchor="end" fill="#333">100</text><line x1="60" y1="205.0" x2="360" y2="205.0" stroke="#ddd" /><text x="54" y="210.0" font-size="16" text-anchor="end" fill="#333">130</text><line x1="60" y1="160.0" x2="360" y2="160.0" stroke="#ddd" /><text x="54" y="165.0" font-size="16" text-anchor="end" fill="#333">160</text><line x1="60" y1="115.0" x2="360" y2="115.0" stroke="#ddd" /><text x="54" y="120.0" font-size="16" text-anchor="end" fill="#333">190</text><line x1="60" y1="70.0" x2="360" y2="70.0" stroke="#ddd" /><text x="54" y="75.0" font-size="16" text-anchor="end" fill="#333">220</text>
+<line x1="60" y1="250" x2="360" y2="250" stroke="#333" stroke-width="1.5" />
+<line x1="60" y1="60" x2="60" y2="250" stroke="#333" stroke-width="1.5" />
+<text x="60" y="270" font-size="16" text-anchor="middle" fill="#333">0</text><text x="160" y="270" font-size="16" text-anchor="middle" fill="#333">100</text><text x="260" y="270" font-size="16" text-anchor="middle" fill="#333">200</text><text x="360" y="270" font-size="16" text-anchor="middle" fill="#333">300</text>
+<text x="210" y="293" font-size="16" text-anchor="middle" fill="#222">熱処理温度（℃）</text>
+<text x="16" y="160" font-size="16" text-anchor="middle" fill="#222" transform="rotate(-90 16 160)">硬さ HV0.025</text>
+<polyline points="85,84.1 115,84.4 130,84.7 160,90.5 210,84.1 260,84.2 310,87.9 360,120.2" fill="none" stroke="#d9822b" stroke-width="3" /><circle cx="85" cy="84.1" r="4" fill="#d9822b" /><circle cx="115" cy="84.4" r="4" fill="#d9822b" /><circle cx="130" cy="84.7" r="4" fill="#d9822b" /><circle cx="160" cy="90.5" r="4" fill="#d9822b" /><circle cx="210" cy="84.1" r="4" fill="#d9822b" /><circle cx="260" cy="84.2" r="4" fill="#d9822b" /><circle cx="310" cy="87.9" r="4" fill="#d9822b" /><circle cx="360" cy="120.2" r="4" fill="#d9822b" />
+<polyline points="85,204.2 115,204.0 130,202.3 160,165.5 210,167.2 260,168.0 310,185.2 360,135.2" fill="none" stroke="#2b6cb0" stroke-width="3" /><circle cx="85" cy="204.2" r="4" fill="#2b6cb0" /><circle cx="115" cy="204.0" r="4" fill="#2b6cb0" /><circle cx="130" cy="202.3" r="4" fill="#2b6cb0" /><circle cx="160" cy="165.5" r="4" fill="#2b6cb0" /><circle cx="210" cy="167.2" r="4" fill="#2b6cb0" /><circle cx="260" cy="168.0" r="4" fill="#2b6cb0" /><circle cx="310" cy="185.2" r="4" fill="#2b6cb0" /><circle cx="360" cy="135.2" r="4" fill="#2b6cb0" />
+<text x="150" y="70" font-size="16" fill="#d9822b" font-weight="bold">Al側界面</text>
+<text x="180" y="200" font-size="16" fill="#2b6cb0" font-weight="bold">ろう材中央</text>
+<text x="85" y="74" font-size="16" text-anchor="middle" fill="#d9822b">211</text>
+<text x="85" y="226" font-size="16" text-anchor="middle" fill="#2b6cb0">131</text>
+<text x="366" y="118" font-size="16" fill="#d9822b">187</text>
+<text x="366" y="146" font-size="16" fill="#2b6cb0">177</text>
+</svg>
