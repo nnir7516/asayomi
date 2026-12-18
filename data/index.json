@@ -1,7 +1,72 @@
 {
  "version": 1,
- "updated": "2026-12-18T07:17:33+09:00",
+ "updated": "2026-12-19T07:17:52+09:00",
  "issues": [
+  {
+   "id": "2026-12-19-ai",
+   "date": "2026-12-19",
+   "series": "ai",
+   "title": "Google、低価格の新モデル「Gemini Helium」を公開",
+   "lead": [
+    "Googleが同じ価格でより速く安く使える新モデル「Gemini Helium」を公開し、1か月前のHydrogenを置き換えた。",
+    "AnthropicはClaudeが出した生物学の仮説集を公開し、検証に最大1億ドルを助成。MistralはNvidiaと作ったMistral 5を公開した。",
+    "Micronは売上636億ドルの過去最高決算で、AI向けメモリHBMは2027年分まで完売と発表した。"
+   ],
+   "items": [
+    {
+     "id": "20261219-ai-01",
+     "category": "モデル・製品",
+     "title": "Google、低価格の新モデル「Gemini Helium」を公開　1か月前のHydrogenを置き換え",
+     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+     "keywords": [
+      "Google",
+      "Gemini",
+      "Gemini Helium",
+      "AIの価格競争",
+      "コーディングAI"
+     ]
+    },
+    {
+     "id": "20261219-ai-02",
+     "category": "研究",
+     "title": "Anthropic、Claudeが出した生物学の仮説集「Claude Conjectures」を公開　検証に最大1億ドルの助成",
+     "url": "https://www.anthropic.com/conjectures",
+     "keywords": [
+      "Anthropic",
+      "Claude",
+      "AI for Science",
+      "生物学",
+      "研究助成"
+     ]
+    },
+    {
+     "id": "20261219-ai-03",
+     "category": "モデル・製品",
+     "title": "Mistral AI、Nvidiaと開発した「Mistral 5」の2モデルをオープンウェイトで先行公開",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "keywords": [
+      "Mistral AI",
+      "Nvidia",
+      "オープンウェイト",
+      "LLM",
+      "混合エキスパート"
+     ]
+    },
+    {
+     "id": "20261219-ai-04",
+     "category": "半導体・データセンター",
+     "title": "Micron、売上が前年の約4.7倍の636億ドル　2027年分のHBMは完売",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+     "keywords": [
+      "Micron",
+      "HBM",
+      "AIメモリ",
+      "決算",
+      "半導体"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-18-ai",
    "date": "2026-12-18",
