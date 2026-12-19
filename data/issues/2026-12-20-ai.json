@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-20-ai",
+ "date": "2026-12-20",
+ "series": "ai",
+ "title": "OpenAI、ChatGPTでカメラ映像を見ながら話せる新音声モデル「GPT-Live-1.2」",
+ "lead": [
+  "OpenAIが新音声モデル「GPT-Live-1.2」を公開。ChatGPTのスマホアプリで、カメラ映像や画面を見せながら話せるようになった。",
+  "Metaも音声対話モデル「Muse Realtime Voice」を開発者に開放。リアルタイム音声AIの競争が価格面にも広がっている。",
+  "Samsungはテキサスの半導体投資を最大1,330億ドルに拡大。ルイジアナ州ではMetaのAI拠点向けにガス火力7基が承認された。"
+ ],
+ "body": "## 主要ニュース\n\n### 1. OpenAI、ChatGPTでカメラ映像を見ながら話せる「GPT-Live-1.2」\nOpenAIは12月18日、音声と映像を同時に扱える新しい音声モデル「GPT-Live-1.2」を公開した。ChatGPTのiOS・Androidアプリでは、スマホのカメラ映像や画面を見せながら、AIと話し続けられる。有料プラン（Plus・Pro・Business・Enterprise）が対象で、無料・Goプランには音声だけの軽量版「GPT-Live-1.2 Quip」が使われる。APIでも提供し、声は40種類に増えた。\n\n**なぜ重要か：** 「見て・聞いて・話す」を1つのモデルで同時に行う形が、一般の利用者に広がる。\n\n**確かさ：高**（OpenAIの公式発表で確認。複数の報道も同じ内容）\n出典：[OpenAI](https://openai.com/index/introducing-gpt-live-1-2/)\n\n### 2. Meta、音声対話モデル「Muse Realtime Voice」を開発者に開放\nMetaは12月17日、AIアシスタント「Muse」で使う音声対話モデルを、Meta Model APIで開発者に開放した。200種類以上の声から選べ、料金は1分あたり0.02ドル。LiveKitやPipecatといった音声エージェント用の開発ツールからも使える。\n\n**なぜ重要か：** 性能はGoogleのGemini Liveに及ばないとされるが、安さで勝負しており、音声AIの値下げ競争が進みそうだ。\n\n**確かさ：中**（Metaの開発者向け告知を伝える報道が複数あるが、公式ページは直接確認できていない）\n出典：[TestingCatalog](https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/)\n\n### 3. Samsung、テキサスの半導体投資を最大1,330億ドルに拡大\nSamsungは、米テキサス州テイラーでの半導体投資を、これまでの370億ドル超から最大1,330億ドルに増やす計画を示した。2ナノ以下の先端工場を3つ追加し、その分に約750億ドルを充てる。Teslaが顧客として決まっている。\n\n**なぜ重要か：** AI向け先端半導体を米国内で作る動きが、TSMCに続いてSamsungでも大きく進む。\n\n**確かさ：中**（韓国の大手紙やCNBCなど複数社が報道。「最大」の数字で、確定した支出ではない）\n出典：[Korea JoongAng Daily](https://www.koreajoongangdaily.com/business/samsung-commits-133-billion-to-texas-chip-expansion-as-tsmc-tesla-ramp-up-competition/13027722)\n\n## 注目：AI × データセンター・電力・冷却\n\n### ルイジアナ州、MetaのAI拠点向けにガス火力7基（約5.2GW）を承認\nルイジアナ州の公益事業委員会は12月16日、電力会社Entergy Louisianaが申請していた天然ガス火力発電所7基（合計約5.2GW）の建設を承認した。電力はMetaの5GW級AIデータセンター「Hyperion」に送られる。委員会の担当者は、最悪の場合でも電気料金を払う住民に4.8億ドルの利益があると分析した。\n\n**なぜ重要か：** 巨大AI拠点の電力を、新しいガス火力でまかなう流れがはっきりしてきた。\n\n**確かさ：中**（Utility DiveやDCDなど複数の業界紙が報道。委員会の文書は直接確認できていない）\n出典：[Utility Dive](https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/)\n\n## 今日のトレンド\nAIは文字から「リアルタイムで見て話す」段階に入り、それを支える半導体工場と電力への投資もさらに大きくなっている。",
+ "items": [
+  {
+   "id": "20261220-ai-01",
+   "category": "モデル・製品",
+   "title": "OpenAI、ChatGPTでカメラ映像を見ながら話せる新音声モデル「GPT-Live-1.2」",
+   "summary": "OpenAIは12月18日、音声と映像を同時に扱える音声モデル「GPT-Live-1.2」を公開した。ChatGPTのスマホアプリで、カメラ映像や画面を見せながら話せる。有料プランが対象で、無料・Goプランには音声だけの軽量版が使われる。",
+   "why": "「見て・聞いて・話す」を1つのモデルで同時に行う形が、一般の利用者に広がる。",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "source": "OpenAI",
+   "keywords": [
+    "OpenAI",
+    "ChatGPT",
+    "GPT-Live",
+    "音声AI",
+    "マルチモーダル"
+   ],
+   "credibility": {
+    "level": "高",
+    "summary": "OpenAIの公式発表で確認",
+    "checks": [
+     "一次情報：OpenAIの公式ブログ「Introducing GPT-Live-1.2」",
+     "報道：Yahoo Tech、Android Headlinesなど複数社が同じ内容を報道"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "GPT-Live-1.2でChatGPTに加わった主な機能はどれ？",
+     "choices": [
+      "長い動画ファイルを自動で編集する機能",
+      "パソコンを自動操作する機能",
+      "カメラ映像や画面を見せながらAIと話せる機能",
+      "文章から動画を作る機能"
+     ],
+     "answer": 2,
+     "explain": "GPT-Live-1.2は音声と映像を同時に扱え、スマホのカメラ映像や画面を見せながら会話できます。"
+    }
+   ]
+  },
+  {
+   "id": "20261220-ai-02",
+   "category": "モデル・製品",
+   "title": "Meta、音声対話モデル「Muse Realtime Voice」を開発者に開放",
+   "summary": "Metaは12月17日、AIアシスタント「Muse」で使う音声対話モデルを、Meta Model APIで開発者に開放した。200種類以上の声から選べ、料金は1分あたり0.02ドル。LiveKitやPipecatからも使える。",
+   "why": "性能より安さで勝負しており、音声AIの値下げ競争が進みそうだ。",
+   "url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
+   "source": "TestingCatalog",
+   "keywords": [
+    "Meta",
+    "Muse",
+    "音声AI",
+    "API価格"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "Metaの開発者向け告知を複数の報道が伝えているが、公式ページは直接確認できていない",
+    "checks": [
+     "一次情報：Meta for Developersの告知（報道経由で確認）",
+     "報道：TestingCatalog、Unite.AIなど複数社"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Muse Realtime Voiceについて、記事が伝える特徴はどれ？",
+     "choices": [
+      "性能はGemini Liveに及ばないとされるが、価格が安い",
+      "Gemini Liveより性能も価格も上",
+      "Meta社内だけで使い、外部には公開しない",
+      "文字起こし専用で、話すことはできない"
+     ],
+     "answer": 0,
+     "explain": "ベンチマークではGoogleのGemini Liveに及ばないとされますが、1分0.02ドルという安さを打ち出しています。"
+    }
+   ]
+  },
+  {
+   "id": "20261220-ai-03",
+   "category": "半導体・データセンター",
+   "title": "Samsung、テキサスの半導体投資を最大1,330億ドルに拡大　先端工場を3つ追加",
+   "summary": "Samsungは、米テキサス州テイラーでの半導体投資を、これまでの370億ドル超から最大1,330億ドルに増やす計画を示した。2ナノ以下の先端工場を3つ追加し、約750億ドルを充てる。Teslaが顧客として決まっている。",
+   "why": "AI向け先端半導体を米国内で作る動きが、TSMCに続いてSamsungでも大きく進む。",
+   "url": "https://www.koreajoongangdaily.com/business/samsung-commits-133-billion-to-texas-chip-expansion-as-tsmc-tesla-ramp-up-competition/13027722",
+   "source": "Korea JoongAng Daily",
+   "keywords": [
+    "Samsung",
+    "半導体",
+    "米国投資",
+    "2ナノ",
+    "テキサス"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "韓国の大手紙やCNBCなど複数社が報道（数字は上限）",
+    "checks": [
+     "一次情報：Samsungの発表文は直接確認できていない",
+     "報道：Korea JoongAng Daily、Korea Times、CNBC（他紙経由）など複数社"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Samsungのテキサス投資拡大の中身として正しいものは？",
+     "choices": [
+      "既存工場を閉じて韓国に戻す",
+      "メモリ工場を1つだけ追加する",
+      "データセンターを買収する",
+      "2ナノ以下の先端工場を3つ追加する"
+     ],
+     "answer": 3,
+     "explain": "投資額を最大1,330億ドルに増やし、テイラーに2ナノ以下の先端工場を3つ加える計画です。"
+    }
+   ]
+  },
+  {
+   "id": "20261220-ai-04",
+   "category": "半導体・データセンター",
+   "title": "ルイジアナ州、MetaのAI拠点向けにガス火力7基（約5.2GW）を承認",
+   "summary": "ルイジアナ州の公益事業委員会は12月16日、Entergy Louisianaの天然ガス火力発電所7基（合計約5.2GW）の建設を承認した。電力はMetaの5GW級AIデータセンター「Hyperion」に送られる。委員会の担当者は、最悪の場合でも住民に4.8億ドルの利益があると分析した。",
+   "why": "巨大AI拠点の電力を、新しいガス火力でまかなう流れがはっきりしてきた。",
+   "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+   "source": "Utility Dive",
+   "keywords": [
+    "Meta",
+    "データセンター電力",
+    "天然ガス火力",
+    "Entergy"
+   ],
+   "credibility": {
+    "level": "中",
+    "summary": "複数の業界紙が報道。委員会の文書は直接確認できていない",
+    "checks": [
+     "一次情報：ルイジアナ州公益事業委員会の決定（文書は未確認）",
+     "報道：Utility Dive、DatacenterDynamics"
+    ]
+   },
+   "quiz": [
+    {
+     "q": "ルイジアナ州が承認した計画で、MetaのAI拠点の電力をまかなうのは？",
+     "choices": [
+      "小型原子炉",
+      "新しい天然ガス火力発電所",
+      "洋上風力発電",
+      "既存の石炭火力の延命"
+     ],
+     "answer": 1,
+     "explain": "Entergy Louisianaの天然ガス火力7基（約5.2GW）が承認され、MetaのHyperionに電力を送ります。"
+    }
+   ]
+  }
+ ]
+}
