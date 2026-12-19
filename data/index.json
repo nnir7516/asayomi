@@ -1,7 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-20T07:18:08+09:00",
+ "updated": "2026-12-20T07:19:34+09:00",
  "issues": [
+  {
+   "id": "2026-12-20-thermal",
+   "date": "2026-12-20",
+   "series": "thermal",
+   "title": "Si/ダイヤモンド接合界面を0.98 nmまで薄くし、界面熱コンダクタンス200 MW/(m²·K)を達成",
+   "lead": [
+    "チップ直近にダイヤモンドを貼るヒートスプレッダは、Siとの界面熱抵抗が性能を左右する。",
+    "Si側だけを活性化する室温接合と1000 °Cアニールで中間層を4.88→0.98 nmにし、界面熱コンダクタンスが69.9→200.7 MW/(m²·K)に上がった。",
+    "薄さに加えてSi–C結合による振動の橋渡しが効いたとされるが、査読前で試験体も少なく、実装への適用は今後の課題。"
+   ],
+   "items": [
+    {
+     "id": "20261220-thermal-01",
+     "category": "熱材料",
+     "title": "サブナノメートルの中間層がフォノンの橋渡しをし、接合Si/ダイヤモンド界面の熱コンダクタンスを高める",
+     "url": "https://arxiv.org/abs/2612.19670",
+     "keywords": [
+      "ダイヤモンド",
+      "ヒートスプレッダ",
+      "界面熱抵抗",
+      "表面活性化接合",
+      "TDTR"
+     ],
+     "paperId": "arXiv:2612.19670",
+     "titleOriginal": "Subnanometer interlayer bridges phonons and enhances interfacial thermal conductance across bonded Si/diamond"
+    }
+   ]
+  },
   {
    "id": "2026-12-20-ai",
    "date": "2026-12-20",

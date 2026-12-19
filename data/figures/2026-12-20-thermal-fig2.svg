@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 255">
+<rect width="400" height="255" fill="#ffffff" />
+<text x="20" y="26" font-size="18" fill="#222">界面熱コンダクタンス [MW/(m²·K)]</text>
+<text x="20" y="62" font-size="16" fill="#333">既報のSAB接合の最高値</text>
+<rect x="20" y="70" width="160" height="28" fill="#9aa5b1" />
+<text x="188" y="90" font-size="16" fill="#222">約133</text>
+<text x="20" y="132" font-size="16" fill="#333">本研究：接合直後</text>
+<rect x="20" y="140" width="84" height="28" fill="#f0ad4e" />
+<text x="112" y="160" font-size="16" fill="#222">69.9</text>
+<text x="20" y="202" font-size="16" fill="#333">本研究：1000 °C・2時間アニール後</text>
+<rect x="20" y="210" width="241" height="28" fill="#d9534f" />
+<text x="269" y="230" font-size="16" fill="#222">200.7</text>
+</svg>
