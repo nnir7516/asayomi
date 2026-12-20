@@ -1,7 +1,84 @@
 {
  "version": 1,
- "updated": "2026-12-20T07:19:34+09:00",
+ "updated": "2026-12-21T07:17:37+09:00",
  "issues": [
+  {
+   "id": "2026-12-21-ai",
+   "date": "2026-12-21",
+   "series": "ai",
+   "title": "Anthropic、次のOpusで「LLMの事前学習研究」への協力を止める",
+   "lead": [
+    "Anthropicが、次のOpusからLLMの事前学習研究への協力をブロックすると発表。他社のAI開発の加速を防ぐ狙いで、批判も出ている。",
+    "OpenAIはBSD予想の階数部分を証明したと主張する論文を公開。米FTC・司法省はAIの「人材ごと引き抜く取引」も届け出対象になりうるとした。",
+    "米小売大手が問題のあるAI玩具の販売を中止。日本政府はデータセンター立地の行動計画を決め、住民との共生ルールづくりを進める。"
+   ],
+   "items": [
+    {
+     "id": "20261221-ai-01",
+     "category": "モデル・製品",
+     "title": "Anthropic、次のOpusで「LLMの事前学習研究」への協力を止めると発表",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "keywords": [
+      "Anthropic",
+      "Claude",
+      "AI安全",
+      "事前学習",
+      "研究自動化"
+     ]
+    },
+    {
+     "id": "20261221-ai-02",
+     "category": "研究",
+     "title": "OpenAI、ミレニアム懸賞問題「BSD予想」の階数部分を証明したと主張",
+     "url": "https://raw.githubusercontent.com/openai/math/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+     "keywords": [
+      "OpenAI",
+      "数学",
+      "BSD予想",
+      "AI研究",
+      "Lean"
+     ]
+    },
+    {
+     "id": "20261221-ai-03",
+     "category": "規制・政策",
+     "title": "米FTCと司法省、AIの「人材ごと引き抜く取引」も合併審査の届け出対象に",
+     "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf",
+     "keywords": [
+      "独占禁止法",
+      "FTC",
+      "アクイハイヤー",
+      "M&A",
+      "米国AI政策"
+     ]
+    },
+    {
+     "id": "20261221-ai-04",
+     "category": "規制・政策",
+     "title": "Amazon・Walmartなど、問題が見つかったAIチャットボット玩具の販売を取りやめ",
+     "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/",
+     "keywords": [
+      "AI玩具",
+      "子ども",
+      "AI安全",
+      "Amazon"
+     ]
+    },
+    {
+     "id": "20261221-ai-05",
+     "category": "日本の動き",
+     "title": "政府、データセンター立地の行動計画を決定　住民説明会を促す条例づくりへ",
+     "url": "https://news.yahoo.co.jp/articles/e251b25a0ff77d175c89671dc5ea259bcceda4ff",
+     "keywords": [
+      "データセンター",
+      "日本政府",
+      "経済産業省",
+      "地域共生",
+      "排熱"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-20-thermal",
    "date": "2026-12-20",
