@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330">
+<rect width="400" height="330" fill="#ffffff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">流量600 mL/minでの比較</text>
+<text x="105" y="52" font-size="16" text-anchor="middle" fill="#222">熱伝達率 h</text>
+<text x="105" y="72" font-size="16" text-anchor="middle" fill="#555">（kW/m²K）</text>
+<text x="295" y="52" font-size="16" text-anchor="middle" fill="#222">圧力損失 ΔP</text>
+<text x="295" y="72" font-size="16" text-anchor="middle" fill="#555">（Pa）</text>
+<line x1="20" y1="250" x2="190" y2="250" stroke="#333" />
+<line x1="210" y1="250" x2="380" y2="250" stroke="#333" />
+<rect x="40" y="84" width="56" height="166" fill="#1f6fb2" /><rect x="112" y="117" width="56" height="133" fill="#8fb8de" />
+<text x="68" y="76" font-size="16" text-anchor="middle" fill="#222">33.2</text>
+<text x="140" y="109" font-size="16" text-anchor="middle" fill="#222">26.5</text>
+<rect x="230" y="83" width="56" height="167" fill="#1f6fb2" /><rect x="302" y="94" width="56" height="156" fill="#8fb8de" />
+<text x="258" y="75" font-size="16" text-anchor="middle" fill="#222">3342</text>
+<text x="330" y="86" font-size="16" text-anchor="middle" fill="#222">3115</text>
+<text x="68" y="272" font-size="16" text-anchor="middle" fill="#222">1 mm</text>
+<text x="140" y="272" font-size="16" text-anchor="middle" fill="#222">5 mm</text>
+<text x="258" y="272" font-size="16" text-anchor="middle" fill="#222">1 mm</text>
+<text x="330" y="272" font-size="16" text-anchor="middle" fill="#222">5 mm</text>
+<text x="105" y="300" font-size="16" text-anchor="middle" fill="#c0392b">−20.18%</text>
+<text x="295" y="300" font-size="16" text-anchor="middle" fill="#2e7d32">−6.80%</text>
+<text x="200" y="324" font-size="16" text-anchor="middle" fill="#555">横軸：流路の深さ</text>
+</svg>

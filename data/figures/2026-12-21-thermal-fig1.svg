@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330">
+<rect width="400" height="330" fill="#ffffff" />
+<text x="200" y="24" font-size="18" text-anchor="middle" font-weight="bold" fill="#222">流路の深さと主流の通り道</text>
+<text x="100" y="52" font-size="16" text-anchor="middle" fill="#222">浅い（深さ1 mm）</text>
+<text x="300" y="52" font-size="16" text-anchor="middle" fill="#222">深い（深さ5 mm）</text>
+
+<rect x="30" y="64" width="140" height="22" fill="#cfd8e3" stroke="#556" />
+<text x="100" y="81" font-size="16" text-anchor="middle" fill="#223">マニホールド</text>
+<rect x="30" y="86" width="140" height="36" fill="#e8f4fb" stroke="#556" />
+<path d="M50 70 L50 112 L150 112 L150 70" fill="none" stroke="#1f6fb2" stroke-width="4" />
+<polygon points="44,72 56,72 50,62" fill="#1f6fb2" transform="rotate(180 50 67)" />
+<polygon points="144,72 156,72 150,62" fill="#1f6fb2" />
+<rect x="30" y="122" width="140" height="14" fill="#d9822b" />
+
+<rect x="230" y="64" width="140" height="22" fill="#cfd8e3" stroke="#556" />
+<text x="300" y="81" font-size="16" text-anchor="middle" fill="#223">マニホールド</text>
+<rect x="230" y="86" width="140" height="120" fill="#e8f4fb" stroke="#556" />
+<path d="M250 70 L250 120 Q300 150 350 120 L350 70" fill="none" stroke="#1f6fb2" stroke-width="4" />
+<polygon points="244,72 256,72 250,62" fill="#1f6fb2" transform="rotate(180 250 67)" />
+<polygon points="344,72 356,72 350,62" fill="#1f6fb2" />
+<ellipse cx="300" cy="182" rx="48" ry="16" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6 4" />
+<rect x="230" y="206" width="140" height="14" fill="#d9822b" />
+
+<text x="100" y="160" font-size="16" text-anchor="middle" fill="#1f6fb2">主流が底面の近く</text>
+<text x="100" y="182" font-size="16" text-anchor="middle" fill="#1f6fb2">を通る</text>
+<text x="300" y="244" font-size="16" text-anchor="middle" fill="#c0392b">底面近くに遅い</text>
+<text x="300" y="264" font-size="16" text-anchor="middle" fill="#c0392b">再循環域（点線）</text>
+<rect x="40" y="292" width="22" height="12" fill="#d9822b" />
+<text x="70" y="304" font-size="16" fill="#222">発熱面（底面）</text>
+<line x1="210" y1="298" x2="240" y2="298" stroke="#1f6fb2" stroke-width="4" />
+<text x="248" y="304" font-size="16" fill="#222">主流</text>
+</svg>
