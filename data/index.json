@@ -1,7 +1,97 @@
 {
  "version": 1,
- "updated": "2026-12-22T07:17:50+09:00",
+ "updated": "2026-12-23T07:17:29+09:00",
  "issues": [
+  {
+   "id": "2026-12-23-ai",
+   "date": "2026-12-23",
+   "series": "ai",
+   "title": "対中半導体規制の法案が米議会を通過、日本の装置メーカーにも影響か",
+   "lead": [
+    "対中半導体規制の法案が米下院を331対0で通過し、大統領の判断待ちに。日本の装置メーカーにも影響が及ぶ可能性がある。",
+    "OpenAIはサイバー防御向け「GPT-6.2 Cyber」を審査済みの相手だけに提供。欧州委員会はNvidiaのHugging Face買収を審査する。",
+    "Mujinが268億円を調達。空調大手Traneは、データセンター向け放熱装置のBACを67.5億ドルで買収する。"
+   ],
+   "items": [
+    {
+     "id": "20261223-ai-01",
+     "category": "規制・政策",
+     "title": "続報：対中半導体規制の法案、米議会を通過　日本の装置メーカーにも影響か",
+     "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+     "keywords": [
+      "輸出規制",
+      "AI半導体",
+      "MATCH法",
+      "Nvidia",
+      "東京エレクトロン"
+     ]
+    },
+    {
+     "id": "20261223-ai-02",
+     "category": "モデル・製品",
+     "title": "OpenAI、サイバー防御向け「GPT-6.2 Cyber」を審査済みの専門家に限定提供",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+     "keywords": [
+      "OpenAI",
+      "GPT-6.2 Cyber",
+      "サイバー防御",
+      "AI安全"
+     ]
+    },
+    {
+     "id": "20261223-ai-03",
+     "category": "規制・政策",
+     "title": "欧州委員会、Nvidiaによる約129億ドルのHugging Face買収を審査へ",
+     "url": "https://www.brusselstimes.com/2459809/eu-commission-takes-control-of-nvidias-ai-deal-with-hugging-face",
+     "keywords": [
+      "Nvidia",
+      "Hugging Face",
+      "欧州委員会",
+      "買収審査",
+      "オープンモデル"
+     ]
+    },
+    {
+     "id": "20261223-ai-04",
+     "category": "モデル・製品",
+     "title": "中国Moonshot、低価格の軽量モデル「Kimi K3.2 Flash」　国産チップにも対応",
+     "url": "https://nglobenews.com/en/article/china-moonshot-kimi-k32-flash-chinese-chips-2026-12-22",
+     "keywords": [
+      "Moonshot AI",
+      "Kimi K3.2 Flash",
+      "中国AI",
+      "API価格",
+      "華為"
+     ]
+    },
+    {
+     "id": "20261223-ai-05",
+     "category": "日本の動き",
+     "title": "ロボット知能化のMujin、268億円を調達　デンソーなどが出資",
+     "url": "https://www.zaikei.co.jp/releases/3778207/",
+     "keywords": [
+      "Mujin",
+      "フィジカルAI",
+      "ロボット",
+      "資金調達",
+      "デンソー"
+     ]
+    },
+    {
+     "id": "20261223-ai-06",
+     "category": "半導体・データセンター",
+     "title": "空調大手Trane、放熱装置のBaltimore Aircoilを67.5億ドルで買収へ",
+     "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx",
+     "keywords": [
+      "Trane",
+      "データセンター",
+      "冷却",
+      "冷却塔",
+      "買収"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-22-ai",
    "date": "2026-12-22",
