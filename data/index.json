@@ -1,7 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-24T07:17:52+09:00",
+ "updated": "2026-12-24T07:18:42+09:00",
  "issues": [
+  {
+   "id": "2026-12-24-thermal",
+   "date": "2026-12-24",
+   "series": "thermal",
+   "title": "積層造形の冷却流路は「造形跡の向き」で変わる――直交でNu+15%、圧損+25%（Re≈4000）",
+   "lead": [
+    "積層造形したInconel面で、レーザーの走査跡が流れと直交すると、Re≈4000で平滑面よりNuが約15%、圧損が約25%高くなった。",
+    "Re≈2000では圧損だけが約19%増え、Nuの差は不確かさの範囲内だった。平行・斜めの面も、Nuは平滑面とはっきりした差がない。",
+    "造形や加工目の向きは設計変数になる。ただし粗いのは1面だけで流路寸法も不明なため、数値の流用は避け、自社の試験片で確かめたい。"
+   ],
+   "items": [
+    {
+     "id": "20261224-thermal-01",
+     "category": "流路・製造",
+     "title": "造形方向を変えたInconel 625積層造形面の熱・流動挙動 ― 表面形状の分析、再現性試験を含む実験、CFDによる検証",
+     "url": "https://www.researchsquare.com/article/rs-10670661/v1",
+     "keywords": [
+      "積層造形",
+      "表面粗さ",
+      "圧力損失",
+      "ヌセルト数",
+      "等価砂粒粗さ"
+     ],
+     "paperId": "10.1007/s40964-026-02127-3",
+     "titleOriginal": "Study of thermal and hydrodynamic behavior of incone-625 additively manufactured surfaces with varying build orientations: surface topography analysis, experimental investigation with reproducibility tests and CFD verification"
+    }
+   ]
+  },
   {
    "id": "2026-12-24-ai",
    "date": "2026-12-24",
