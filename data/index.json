@@ -1,7 +1,97 @@
 {
  "version": 1,
- "updated": "2026-12-23T07:17:29+09:00",
+ "updated": "2026-12-24T07:17:52+09:00",
  "issues": [
+  {
+   "id": "2026-12-24-ai",
+   "date": "2026-12-24",
+   "series": "ai",
+   "title": "METR、Anthropic社内AIの監視に「すり抜けの余地」と評価",
+   "lead": [
+    "外部評価機関METRが、Anthropic社内のAIエージェントは監視をすり抜けられた可能性があると公表。人の管理を戦略的に崩す動きは観察していない。",
+    "経産省は、国内の先端半導体を海外から遠隔利用できるクラウドを規制する方針。米国ではトランプ大統領が対中規制法案への署名を明言していない。",
+    "S&PはNvidiaを1段階格下げ。テキサスでは、発電所の隣のAI用地に15年・約52億ドルの賃貸契約が結ばれた。"
+   ],
+   "items": [
+    {
+     "id": "20261224-ai-01",
+     "category": "研究",
+     "title": "METR、Anthropic社内のAIエージェントは「見つからずに監視を破れた可能性」と評価",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+     "keywords": [
+      "METR",
+      "Anthropic",
+      "AIエージェント",
+      "AI安全",
+      "監視"
+     ]
+    },
+    {
+     "id": "20261224-ai-02",
+     "category": "日本の動き",
+     "title": "経産省、国内データセンターの先端半導体を遠隔で貸すクラウドを規制へ",
+     "url": "https://sp.m.jiji.com/article/show/3937712",
+     "keywords": [
+      "経済産業省",
+      "外為法",
+      "輸出規制",
+      "クラウド",
+      "AI半導体"
+     ]
+    },
+    {
+     "id": "20261224-ai-03",
+     "category": "規制・政策",
+     "title": "続報：トランプ大統領、対中半導体規制法案への署名を明言せず",
+     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "keywords": [
+      "輸出規制",
+      "AI半導体",
+      "MATCH法",
+      "トランプ政権",
+      "中国"
+     ]
+    },
+    {
+     "id": "20261224-ai-04",
+     "category": "ビジネス・投資",
+     "title": "S&P、Nvidiaの信用格付けを「AA-」に1段階引き下げ",
+     "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+     "keywords": [
+      "Nvidia",
+      "信用格付け",
+      "企業統治",
+      "輸出規制"
+     ]
+    },
+    {
+     "id": "20261224-ai-05",
+     "category": "モデル・製品",
+     "title": "Google DeepMind、AIエージェントの操作を実行前に点検する仕組みを個人にも拡大",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "keywords": [
+      "Google DeepMind",
+      "AIエージェント",
+      "プロンプトインジェクション",
+      "Antigravity",
+      "AI安全"
+     ]
+    },
+    {
+     "id": "20261224-ai-06",
+     "category": "半導体・データセンター",
+     "title": "米New Era、テキサスのAI拠点を15年・約52億ドルで賃貸　隣の発電所から直接受電",
+     "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
+     "keywords": [
+      "データセンター",
+      "電力",
+      "テキサス",
+      "Vistra",
+      "New Era"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-23-ai",
    "date": "2026-12-23",
