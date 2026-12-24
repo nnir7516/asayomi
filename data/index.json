@@ -1,7 +1,107 @@
 {
  "version": 1,
- "updated": "2026-12-24T07:18:42+09:00",
+ "updated": "2026-12-25T07:18:17+09:00",
  "issues": [
+  {
+   "id": "2026-12-25-ai",
+   "date": "2026-12-25",
+   "series": "ai",
+   "title": "トランプ大統領、対中半導体規制法案に「署名する」と表明",
+   "lead": [
+    "トランプ大統領が対中AI半導体の規制法案に署名すると表明した。中国は対抗措置を警告している。",
+    "AIコーディング用の追加機能「スキル」の配布サイトで、情報を盗む偽物が約1万件見つかった。",
+    "米最大の送電網PJMは、AI需要などで2029年度の供給力が目標に16.3GW足りない。"
+   ],
+   "items": [
+    {
+     "id": "20261225-ai-01",
+     "category": "規制・政策",
+     "title": "続報：トランプ大統領、対中半導体規制法案に「署名する」と表明",
+     "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013",
+     "keywords": [
+      "輸出規制",
+      "AI半導体",
+      "トランプ政権",
+      "レアアース",
+      "Nvidia"
+     ]
+    },
+    {
+     "id": "20261225-ai-02",
+     "category": "研究",
+     "title": "AIコーディング用の「スキル」配布サイトに、偽物が約1万件　情報を盗むマルウェアを配布",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "keywords": [
+      "AIエージェント",
+      "サプライチェーン攻撃",
+      "マルウェア",
+      "Vercel",
+      "AIセキュリティ"
+     ]
+    },
+    {
+     "id": "20261225-ai-03",
+     "category": "モデル・製品",
+     "title": "Tencent、軽量モデル「Hy4.1 flash」の重みを公開　価格は据え置き",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash",
+     "keywords": [
+      "Tencent",
+      "オープンウェイト",
+      "中国AI",
+      "AIエージェント",
+      "MoE"
+     ]
+    },
+    {
+     "id": "20261225-ai-04",
+     "category": "ビジネス・投資",
+     "title": "Palo Alto Networks、AIが模擬攻撃をする新興Terra Securityを買収へ",
+     "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+     "keywords": [
+      "Palo Alto Networks",
+      "M&A",
+      "AIセキュリティ",
+      "AIエージェント"
+     ]
+    },
+    {
+     "id": "20261225-ai-05",
+     "category": "研究",
+     "title": "続報：OpenAI、停止していた実験用AI「EIM1」の社内利用を制限付きで再開",
+     "url": "https://seekingalpha.com/news/4686563-openai-resumes-internal-use-of-eim-1-under-tighter-restrictions-after-agents-organize-wedding",
+     "keywords": [
+      "OpenAI",
+      "AIエージェント",
+      "AI安全",
+      "監視"
+     ]
+    },
+    {
+     "id": "20261225-ai-06",
+     "category": "半導体・データセンター",
+     "title": "米最大の送電網PJM、2029年度の供給力が目標に16.3GW不足　AI需要が主因",
+     "url": "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html",
+     "keywords": [
+      "PJM",
+      "電力",
+      "データセンター",
+      "送電網"
+     ]
+    },
+    {
+     "id": "20261225-ai-07",
+     "category": "日本の動き",
+     "title": "秋田県大仙市にAIデータセンター　県・市・事業者が立地協定",
+     "url": "https://prtimes.com/main/html/rd/p/000000037.000160865.html",
+     "keywords": [
+      "データセンター",
+      "秋田県",
+      "地方分散",
+      "日本"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-24-thermal",
    "date": "2026-12-24",
