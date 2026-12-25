@@ -1,7 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-26T07:18:10+09:00",
+ "updated": "2026-12-26T07:19:10+09:00",
  "issues": [
+  {
+   "id": "2026-12-26-thermal",
+   "date": "2026-12-26",
+   "series": "thermal",
+   "title": "銅ナノワイヤのテープでチップを冷却板に接合、温度差はグリスの約4分の1",
+   "lead": [
+    "CERNが、銅ナノワイヤを両面に生やしたテープで、チップと放熱板を接合する方法を試した。",
+    "30 W・3秒の加熱で、焼結接合の温度差は0.81℃。放熱グリスの3.03℃、熱伝導テープの12.51℃より小さかった。",
+    "ただし10 MPa超の荷重が必要で、繰り返し測定と温度サイクル試験はこれから。水冷板に使うなら、変形と反りの確認が先になる。"
+   ],
+   "items": [
+    {
+     "id": "20261226-thermal-01",
+     "category": "熱材料",
+     "title": "高密度モジュールの熱管理を高める、ナノワイヤを使った熱接続",
+     "url": "https://arxiv.org/abs/2612.16526",
+     "keywords": [
+      "TIM",
+      "銅ナノワイヤ",
+      "焼結接合",
+      "接触熱抵抗",
+      "コールドプレート"
+     ],
+     "paperId": "arXiv:2612.16526",
+     "titleOriginal": "Nanowire-Based Thermal Interconnects for Enhanced Thermal Management in High-Density Modules"
+    }
+   ]
+  },
   {
    "id": "2026-12-26-ai",
    "date": "2026-12-26",
