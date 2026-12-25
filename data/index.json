@@ -1,7 +1,111 @@
 {
  "version": 1,
- "updated": "2026-12-25T07:18:17+09:00",
+ "updated": "2026-12-26T07:18:10+09:00",
  "issues": [
+  {
+   "id": "2026-12-26-ai",
+   "date": "2026-12-26",
+   "series": "ai",
+   "title": "政府、2027年度予算案でAI・半導体・ロボットに2兆円",
+   "lead": [
+    "政府が過去最大の2027年度予算案を決定し、AI・半導体・ロボットに2兆円を計上した。",
+    "Sakana AIが国の事業に採択され、言語モデルと世界モデルを一から開発する。支援は最大220億円。",
+    "Microsoftの分析で、AIを使って金融機関25か所を狙う攻撃の利用料は約30ドルと推定された。"
+   ],
+   "items": [
+    {
+     "id": "20261226-ai-01",
+     "category": "日本の動き",
+     "title": "政府、2027年度予算案を決定　AI・半導体・ロボットに2兆円",
+     "url": "https://www.tokyo-np.co.jp/article/537507",
+     "keywords": [
+      "日本政府",
+      "予算",
+      "フィジカルAI",
+      "AI半導体",
+      "ロボット"
+     ]
+    },
+    {
+     "id": "20261226-ai-02",
+     "category": "日本の動き",
+     "title": "Sakana AI、国産フィジカルAIの開発事業に採択　国が最大220億円を支援",
+     "url": "https://sakana.ai/nedo-sawara/",
+     "keywords": [
+      "Sakana AI",
+      "NEDO",
+      "世界モデル",
+      "フィジカルAI",
+      "ソブリンAI"
+     ]
+    },
+    {
+     "id": "20261226-ai-03",
+     "category": "研究",
+     "title": "Microsoft、攻撃者とAIの会話を分析　金融機関25か所を狙う費用は約30ドル",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+     "keywords": [
+      "Microsoft",
+      "AIセキュリティ",
+      "AIエージェント",
+      "サイバー攻撃",
+      "ARTEX"
+     ]
+    },
+    {
+     "id": "20261226-ai-04",
+     "category": "モデル・製品",
+     "title": "ChatGPTとCodexに音の生成機能　効果音・環境音・BGM・音声を文章から作成",
+     "url": "https://mediasat.info/en/2026/12/25/openai-brings-sound-effects-music-and-speech-to-chatgpt/",
+     "keywords": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "音声AI",
+      "音楽生成"
+     ]
+    },
+    {
+     "id": "20261226-ai-05",
+     "category": "ビジネス・投資",
+     "title": "SK hynix、外部のAI・半導体ファンドに最大100億ドルを拠出へ",
+     "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+     "keywords": [
+      "SK hynix",
+      "AI投資",
+      "HBM",
+      "韓国",
+      "ファンド"
+     ]
+    },
+    {
+     "id": "20261226-ai-06",
+     "category": "半導体・データセンター",
+     "title": "未確認：ソフトバンクG、米データセンター子会社SB Energyの上場を保留とBloomberg報道",
+     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+     "keywords": [
+      "ソフトバンクグループ",
+      "SB Energy",
+      "データセンター",
+      "電力",
+      "IPO"
+     ]
+    },
+    {
+     "id": "20261226-ai-07",
+     "category": "規制・政策",
+     "title": "ニューヨーク州、36MW以上のデータセンター新設を2027年末ごろまで停止する法律",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+     "keywords": [
+      "データセンター",
+      "ニューヨーク州",
+      "モラトリアム",
+      "電力",
+      "再生可能エネルギー"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-25-ai",
    "date": "2026-12-25",
