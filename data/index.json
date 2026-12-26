@@ -1,7 +1,83 @@
 {
  "version": 1,
- "updated": "2026-12-26T07:19:10+09:00",
+ "updated": "2026-12-27T07:17:48+09:00",
  "issues": [
+  {
+   "id": "2026-12-27-ai",
+   "date": "2026-12-27",
+   "series": "ai",
+   "title": "韓国関税庁から86万人分の情報流出か　AI悪用の疑い",
+   "lead": [
+    "韓国関税庁の申告サイトから約86万人分の情報が流出した可能性。同庁はAIの悪用を疑う。",
+    "インド政府が、AI専用の法律が必要かを問う意見募集を始めた。締め切りは1月31日。",
+    "中国Ant Groupが軽量モデルの重みを公開し、CohereはAleph Alphaとの統合を完了した。"
+   ],
+   "items": [
+    {
+     "id": "20261227-ai-01",
+     "category": "規制・政策",
+     "title": "韓国関税庁の申告サイトに不正アクセス　86万人分の情報流出か、AI悪用の疑い",
+     "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site",
+     "keywords": [
+      "韓国",
+      "サイバー攻撃",
+      "AIセキュリティ",
+      "個人情報"
+     ]
+    },
+    {
+     "id": "20261227-ai-02",
+     "category": "規制・政策",
+     "title": "インド政府、AI専用の法律が必要かを問う意見募集を開始",
+     "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+     "keywords": [
+      "インド",
+      "AI規制",
+      "AIエージェント",
+      "AI安全"
+     ]
+    },
+    {
+     "id": "20261227-ai-03",
+     "category": "モデル・製品",
+     "title": "中国Ant Group、軽量モデル「Ling-3.3-flash」の重みを公開　中国製チップにも対応",
+     "url": "https://www.qbitai.com/2026/12/519715.html",
+     "keywords": [
+      "Ant Group",
+      "Ling",
+      "中国AI",
+      "オープンウェイト",
+      "AI半導体"
+     ]
+    },
+    {
+     "id": "20261227-ai-04",
+     "category": "ビジネス・投資",
+     "title": "カナダのCohere、独Aleph Alphaとの統合を完了　「ソブリンAI」で米大手に対抗",
+     "url": "https://ca.finance.yahoo.com/news/cohere-completes-merger-germanys-aleph-205612624.html",
+     "keywords": [
+      "Cohere",
+      "Aleph Alpha",
+      "M&A",
+      "ソブリンAI",
+      "企業向けAI"
+     ]
+    },
+    {
+     "id": "20261227-ai-05",
+     "category": "半導体・データセンター",
+     "title": "MetaのAI拠点向け送電線をめぐり、電力会社が地権者14人を提訴",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
+     "keywords": [
+      "Meta",
+      "Entergy",
+      "データセンター",
+      "送電網",
+      "電力"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-26-thermal",
    "date": "2026-12-26",
