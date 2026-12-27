@@ -1,7 +1,83 @@
 {
  "version": 1,
- "updated": "2026-12-27T07:19:05+09:00",
+ "updated": "2026-12-28T07:17:46+09:00",
  "issues": [
+  {
+   "id": "2026-12-28-ai",
+   "date": "2026-12-28",
+   "series": "ai",
+   "title": "SK hynix、次世代AIメモリー「HBM4E」の量産を前倒しで開始",
+   "lead": [
+    "SK hynixがAI半導体向けの次世代メモリー「HBM4E」の量産を、予定より早く始めた。",
+    "AIを使った攻撃の報道が相次ぐ。中国では決済会社50社超が侵入され（未確認）、北朝鮮は米国の対話AIを悪用。",
+    "文科省が学校向け生成AIガイドラインの改定素案を示し、「依存」のリスクを加えた。"
+   ],
+   "items": [
+    {
+     "id": "20261228-ai-01",
+     "category": "半導体・データセンター",
+     "title": "SK hynix、次世代AIメモリー「HBM4E」の量産を開始　予定より前倒し",
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+     "keywords": [
+      "SK hynix",
+      "HBM",
+      "AI半導体",
+      "メモリー",
+      "韓国"
+     ]
+    },
+    {
+     "id": "20261228-ai-02",
+     "category": "規制・政策",
+     "title": "未確認：中国の決済会社50社超の口座にAIを使った侵入　財新報道",
+     "url": "https://finance.caixin.com/2026-12-26/102519369.html",
+     "keywords": [
+      "中国",
+      "サイバー攻撃",
+      "AIセキュリティ",
+      "決済"
+     ]
+    },
+    {
+     "id": "20261228-ai-03",
+     "category": "規制・政策",
+     "title": "北朝鮮の暗号資産窃盗「FaceStealer」、米国の対話AIをほぼ全工程で利用とWSJ報道",
+     "url": "https://www.jpost.com/international/article-919428",
+     "keywords": [
+      "北朝鮮",
+      "サイバー攻撃",
+      "AIセキュリティ",
+      "暗号資産",
+      "ディープフェイク"
+     ]
+    },
+    {
+     "id": "20261228-ai-04",
+     "category": "日本の動き",
+     "title": "文科省、学校向け生成AIガイドラインの改定素案　「依存」のリスクを追記",
+     "url": "https://www.mext.go.jp/content/20261223-mxt_shuukyo01-000054295_006_02.pdf",
+     "keywords": [
+      "文部科学省",
+      "教育",
+      "生成AI",
+      "ガイドライン"
+     ]
+    },
+    {
+     "id": "20261228-ai-05",
+     "category": "半導体・データセンター",
+     "title": "続報：NscaleのAnthropic向けデータセンター、停止前に鉄骨の一部が倒壊　州当局が確認",
+     "url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/",
+     "keywords": [
+      "Nscale",
+      "Anthropic",
+      "データセンター",
+      "建設",
+      "資金調達"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-27-thermal",
    "date": "2026-12-27",
