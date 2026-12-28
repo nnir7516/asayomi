@@ -1,7 +1,98 @@
 {
  "version": 1,
- "updated": "2026-12-28T07:18:43+09:00",
+ "updated": "2026-12-29T07:18:14+09:00",
  "issues": [
+  {
+   "id": "2026-12-29-ai",
+   "date": "2026-12-29",
+   "series": "ai",
+   "title": "トランプ大統領、対中半導体規制法案に署名せず　1月1日に自動成立へ",
+   "lead": [
+    "トランプ大統領が対中半導体規制法案への署名を見送り、法案は1月1日に自動成立する見通し。",
+    "OpenAIとAnthropicの現・元研究者7人が「安全基準が緩められた」と証言したとロイターが報道。両社は反論。",
+    "攻撃と防御の両面でAIが焦点に。シンガポールが情報流出でのAI悪用を公表し、GoogleはGeminiの暗号解読を制限。"
+   ],
+   "items": [
+    {
+     "id": "20261229-ai-01",
+     "category": "規制・政策",
+     "title": "続報：トランプ大統領、対中半導体規制法案に署名せず　1月1日に自動成立へ",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "keywords": [
+      "輸出規制",
+      "AI半導体",
+      "トランプ政権",
+      "Nvidia",
+      "中国"
+     ]
+    },
+    {
+     "id": "20261229-ai-02",
+     "category": "規制・政策",
+     "title": "続報：OpenAIとAnthropicの現・元研究者7人、「安全基準が緩められた」と証言　ロイター報道",
+     "url": "https://money.usnews.com/investing/news/articles/2026-12-28/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
+     "keywords": [
+      "OpenAI",
+      "Anthropic",
+      "AI安全",
+      "訴訟",
+      "州司法長官"
+     ]
+    },
+    {
+     "id": "20261229-ai-03",
+     "category": "規制・政策",
+     "title": "シンガポール当局、相次ぐ情報流出に攻撃用AI「ARTEX」などが使われたと発表",
+     "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657",
+     "keywords": [
+      "シンガポール",
+      "ARTEX",
+      "サイバー攻撃",
+      "AIエージェント",
+      "AIセキュリティ"
+     ]
+    },
+    {
+     "id": "20261229-ai-04",
+     "category": "モデル・製品",
+     "title": "Google、Geminiに暗号解読を防ぐ専用の安全対策　OpenAIとAnthropicに続く",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "keywords": [
+      "Google",
+      "Gemini",
+      "暗号",
+      "AIセキュリティ",
+      "耐量子暗号"
+     ]
+    },
+    {
+     "id": "20261229-ai-05",
+     "category": "ビジネス・投資",
+     "title": "Nvidiaのフアン氏「最先端のAIモデル企業になる」　次のNemotron 4で言語分野も追う",
+     "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html",
+     "keywords": [
+      "Nvidia",
+      "ジェンセン・フアン",
+      "Nemotron",
+      "オープンウェイト",
+      "AIモデル"
+     ]
+    },
+    {
+     "id": "20261229-ai-06",
+     "category": "日本の動き",
+     "title": "東京・昭島の巨大データセンター計画、住民8人が差し止めを求め提訴",
+     "url": "https://www.tokyo-np.co.jp/article/537539",
+     "keywords": [
+      "データセンター",
+      "昭島市",
+      "日本GLP",
+      "訴訟",
+      "住民合意"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-28-thermal",
    "date": "2026-12-28",
