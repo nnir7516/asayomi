@@ -1,7 +1,96 @@
 {
  "version": 1,
- "updated": "2026-12-30T07:17:41+09:00",
+ "updated": "2026-12-31T08:58:14+09:00",
  "issues": [
+  {
+   "id": "2026-12-31-ai",
+   "date": "2026-12-31",
+   "series": "ai",
+   "title": "Gemini 4のコードが流出　Alphabetが重大事案として米当局に報告",
+   "lead": [
+    "AlphabetがGemini 4のコード流出を重大事案として報告した。モデルの重みが含まれるかは明らかにしていない。",
+    "米下院は2月9日にAI大手5社のトップを呼ぶ。中国ではMoore Threadsが256基構成のGPUシステム、Alibabaが新しい音声AIを発表した。",
+    "米NRGは、AIデータセンター向けに1.2GWのガス火力発電所をテキサス州に新設する。"
+   ],
+   "items": [
+    {
+     "id": "20261231-ai-01",
+     "category": "規制・政策",
+     "title": "Alphabet、Gemini 4のコード流出を「重大なサイバー事案」として米当局に報告",
+     "url": "https://www.stocktitan.net/sec-filings/GOOG/8-k-alphabet-inc-reports-material-event-8156e929be1a.html",
+     "keywords": [
+      "Google",
+      "Gemini 4",
+      "AIセキュリティ",
+      "情報流出"
+     ]
+    },
+    {
+     "id": "20261231-ai-02",
+     "category": "規制・政策",
+     "title": "AI大手5社のトップ、2月9日に米下院でそろって証言へ",
+     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+     "keywords": [
+      "AI規制",
+      "米議会",
+      "OpenAI",
+      "Anthropic",
+      "AI安全"
+     ]
+    },
+    {
+     "id": "20261231-ai-03",
+     "category": "半導体・データセンター",
+     "title": "中国Moore Threads、GPU256基を束ねた「MTT C256」を発表　37TBのメモリーを一体で利用",
+     "url": "https://www.ithome.com/1/048/933.htm",
+     "keywords": [
+      "Moore Threads",
+      "GPU",
+      "中国AI",
+      "液冷",
+      "輸出規制"
+     ]
+    },
+    {
+     "id": "20261231-ai-04",
+     "category": "モデル・製品",
+     "title": "Alibaba、音声AI「Qwen-Audio-4」を公開　聞きながら話せる対話など3モデル",
+     "url": "https://www.qbitai.com/2026/12/520085.html",
+     "keywords": [
+      "Alibaba",
+      "Qwen",
+      "音声AI",
+      "中国AI"
+     ]
+    },
+    {
+     "id": "20261231-ai-05",
+     "category": "ビジネス・投資",
+     "title": "未確認：Oracle、OpenAIの自社半導体「Jalapeño」購入へ最大160億ドルを借り入れ",
+     "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24",
+     "keywords": [
+      "Oracle",
+      "OpenAI",
+      "Broadcom",
+      "AI半導体",
+      "資金調達"
+     ]
+    },
+    {
+     "id": "20261231-ai-06",
+     "category": "半導体・データセンター",
+     "title": "米NRG、AI向けに1.2GWのガス火力を新設へ　約32億ドル、15年契約",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm",
+     "keywords": [
+      "データセンター",
+      "電力",
+      "ガス火力",
+      "テキサス州",
+      "NRG Energy"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-30-ai",
    "date": "2026-12-30",
