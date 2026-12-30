@@ -1,7 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-31T08:58:14+09:00",
+ "updated": "2026-12-31T08:59:19+09:00",
  "issues": [
+  {
+   "id": "2026-12-31-thermal",
+   "date": "2026-12-31",
+   "series": "thermal",
+   "title": "ろう付け前の波板をレーザーで測る ― ±30 µmの公差を判定できるか",
+   "lead": [
+    "ろう付けプレート熱交換器の波板の深さを、レーザーの自動測定機でどこまで正確に測れるかを調べた実験です。",
+    "公差±30 µmに対し、測定の拡張不確かさは約3.7 µmで、国際規格に基づく基準に合格しました。一律の補正を加えると、計算上は約3.0 µmに下がります。",
+    "残る誤差の主因は、繰り返しのばらつきではなく測る場所ごとの差でした。板の置き直しは試しておらず、測定機メーカーの関係者が著者に入っています。"
+   ],
+   "items": [
+    {
+     "id": "20261231-thermal-01",
+     "category": "流路・製造",
+     "title": "ろう付けプレート熱交換器の板を測る光学測定システムの、用途に即した計量的検証と測定能力の評価",
+     "url": "https://doi.org/10.3390/metrology0004715757",
+     "keywords": [
+      "ろう付け",
+      "プレート熱交換器",
+      "公差",
+      "寸法測定",
+      "測定の不確かさ"
+     ],
+     "paperId": "10.3390/metrology0004715757",
+     "titleOriginal": "Task-Specific Metrological Validation and Capability Assessment of an Optical Measurement System for Brazed Plate Heat Exchanger Plates"
+    }
+   ]
+  },
   {
    "id": "2026-12-31-ai",
    "date": "2026-12-31",
