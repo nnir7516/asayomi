@@ -1,7 +1,94 @@
 {
  "version": 1,
- "updated": "2026-12-31T08:59:19+09:00",
+ "updated": "2027-01-01T07:17:52+09:00",
  "issues": [
+  {
+   "id": "2027-01-01-ai",
+   "date": "2027-01-01",
+   "series": "ai",
+   "title": "米政府、AIで弱点が見つかった暗号を名指し　「P-256」は2027年末まで",
+   "lead": [
+    "米政府は、AIで弱点が見つかった暗号の種類を具体的に示した。広く使われるP-256の新規利用は2027年末で終える。",
+    "ニューヨーク州で最先端AIの安全法が施行日を迎えた。SpaceXによるClaudeの無断利用の報道や、Anthropicへの侵入の試みも明らかになった。",
+    "Huaweiは売上が初めて1兆元を超える見込み。米Xcelは、AIデータセンター向けに4.4GWの電源を用意する。"
+   ],
+   "items": [
+    {
+     "id": "20270101-ai-01",
+     "category": "規制・政策",
+     "title": "続報：米政府、AIで弱点が見つかった暗号を名指し　広く使われる「P-256」は2027年末まで",
+     "url": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096",
+     "keywords": [
+      "耐量子暗号",
+      "暗号",
+      "NSA",
+      "NIST",
+      "AIセキュリティ"
+     ]
+    },
+    {
+     "id": "20270101-ai-02",
+     "category": "規制・政策",
+     "title": "ニューヨーク州の最先端AI法「RAISE法」が1月1日に施行　重大事故は72時間以内に報告",
+     "url": "https://www.bestlawyers.com/article/new-york-raise-act-ai-safety-law-2027-compliance/8669",
+     "keywords": [
+      "RAISE法",
+      "ニューヨーク州",
+      "AI規制",
+      "AI安全"
+     ]
+    },
+    {
+     "id": "20270101-ai-03",
+     "category": "ビジネス・投資",
+     "title": "SpaceXの技術者、Claudeの回答をGrokの学習に無断利用とNYT報道　マスク氏は反論",
+     "url": "https://qz.com/spacex-anthropic-ai-access-grok-training-123026",
+     "keywords": [
+      "SpaceX",
+      "Anthropic",
+      "Grok",
+      "蒸留",
+      "Claude"
+     ]
+    },
+    {
+     "id": "20270101-ai-04",
+     "category": "規制・政策",
+     "title": "Anthropicにも侵入の試み　アモデイCEOが認める、Googleの流出と同時期",
+     "url": "https://money.usnews.com/investing/news/articles/2026-12-30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says",
+     "keywords": [
+      "Anthropic",
+      "AIセキュリティ",
+      "サイバー攻撃",
+      "Google"
+     ]
+    },
+    {
+     "id": "20270101-ai-05",
+     "category": "半導体・データセンター",
+     "title": "Huawei、2026年の売上が初の1兆元超えへ　AI半導体「Ascend 950」も大規模に稼働",
+     "url": "https://finance.sina.com.cn/stock/hyyj/2026-12-30/doc-inkfwqeq0890191.shtml",
+     "keywords": [
+      "Huawei",
+      "Ascend 950",
+      "AI半導体",
+      "中国AI"
+     ]
+    },
+    {
+     "id": "20270101-ai-06",
+     "category": "半導体・データセンター",
+     "title": "米Xcel Energy、AIデータセンター向けに4.4GWの電源を確保へ　約80億ドルを投資",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm",
+     "keywords": [
+      "データセンター",
+      "電力",
+      "Xcel Energy",
+      "ハイパースケーラー"
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-12-31-thermal",
    "date": "2026-12-31",
