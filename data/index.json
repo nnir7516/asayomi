@@ -1,7 +1,97 @@
 {
  "version": 1,
- "updated": "2027-01-01T07:17:52+09:00",
+ "updated": "2027-01-02T07:18:05+09:00",
  "issues": [
+  {
+   "id": "2027-01-02-ai",
+   "date": "2027-01-02",
+   "series": "ai",
+   "title": "Anthropicは題名を誤送信、ChatGPTはコードを無断送信　AIアプリの情報管理に不備",
+   "lead": [
+    "AnthropicはClaudeのチャット名などを委託先に誤送信、ChatGPTのデスクトップアプリも設定に反してコードを送信していた。",
+    "バージニア州はAIで加速するサイバー攻撃に非常事態を宣言。SpaceXのAI部門は「Grok 5」を限定公開した。",
+    "OpenAIは「大リーマン予想」などの証明を主張（未検証）。韓国の半導体輸出はAI投資で過去最高となった。"
+   ],
+   "items": [
+    {
+     "id": "20270102-ai-01",
+     "category": "規制・政策",
+     "title": "Anthropic、Claudeのチャット名などを不正対策の外部企業に誤送信　全委託先を点検へ",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+     "keywords": [
+      "Anthropic",
+      "Claude",
+      "プライバシー",
+      "個人情報",
+      "Sift"
+     ]
+    },
+    {
+     "id": "20270102-ai-02",
+     "category": "モデル・製品",
+     "title": "ChatGPTのデスクトップアプリ、設定でオフにしてもコードをOpenAIに送信　不具合と認め停止",
+     "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+     "keywords": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "プライバシー",
+      "AIコーディング"
+     ]
+    },
+    {
+     "id": "20270102-ai-03",
+     "category": "規制・政策",
+     "title": "続報：バージニア州、AIで加速するサイバー攻撃に非常事態を宣言　12月だけで5州目",
+     "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+     "keywords": [
+      "サイバー攻撃",
+      "AIセキュリティ",
+      "バージニア州",
+      "非常事態宣言"
+     ]
+    },
+    {
+     "id": "20270102-ai-04",
+     "category": "モデル・製品",
+     "title": "SpaceXのAI部門、「Grok 5」を限定ベータで公開　第三者評価は前モデルの34から60へ",
+     "url": "https://www.datacamp.com/blog/grok-5",
+     "keywords": [
+      "Grok 5",
+      "SpaceX",
+      "xAI",
+      "API価格",
+      "LLM"
+     ]
+    },
+    {
+     "id": "20270102-ai-05",
+     "category": "研究",
+     "title": "未確認：OpenAI、リーマン予想を広げた「大リーマン予想」などの証明を主張　論文群を一括公開",
+     "url": "https://github.com/openai/math/blob/main/history.md",
+     "keywords": [
+      "OpenAI",
+      "数学",
+      "リーマン予想",
+      "ナビエ・ストークス方程式",
+      "AI研究"
+     ]
+    },
+    {
+     "id": "20270102-ai-06",
+     "category": "半導体・データセンター",
+     "title": "韓国の12月の半導体輸出、前年の約3.6倍で過去最高　AIデータセンター投資が押し上げ",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+     "keywords": [
+      "韓国",
+      "半導体輸出",
+      "メモリー",
+      "データセンター",
+      "AI投資"
+     ]
+    }
+   ]
+  },
   {
    "id": "2027-01-01-ai",
    "date": "2027-01-01",
